@@ -12,4 +12,4 @@ The ritual sample averaged **3.94 signs per word**, remarkably close to the Disc
 
 The ritual sample contained only 128 words. Similar averages alone cannot identify the language or show that the text on the Disc served a ritual purpose.
 
-*Sources* · Phaistos Disc Independent Research (2026), *Historical investigation*, par. 6308 · Frostbyrne (2026), [Cretan Hieroglyphic under statistical controls](https://github.com/Frostbyrne/cretan-hieroglyphic-tested) · JKatzwinkel, repository maintainer, [Corpus of Egyptian Texts for the AED, Ancient Egyptian Dictionary](https://github.com/JKatzwinkel/aed-tei)
+*Sources* · Phaistos Disc Independent Research (2026), *Historical investigation*, par. 6308. See also pars. 1395–1444 · Frostbyrne (2026), [Cretan Hieroglyphic under statistical controls](https://github.com/Frostbyrne/cretan-hieroglyphic-tested) · JKatzwinkel, repository maintainer, [Corpus of Egyptian Texts for the AED, Ancient Egyptian Dictionary](https://github.com/JKatzwinkel/aed-tei)

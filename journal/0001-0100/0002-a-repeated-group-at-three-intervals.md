@@ -12,4 +12,4 @@ In the proposed arrangement, lines 5 and 7 share a pattern. Their third groups, 
 
 Moving the first line boundary also moves the recurring groups within the lines. The pattern depends on where the count starts, and the shared record gives no independent test of that choice.
 
-*Sources* · Phaistos Disc Independent Research (2026), *Historical investigation*, par. 6306 · Marianna P. Ridderstad (2010), [Lunisolar Calendrical Symbolism on the Phaistos Disk, Appendix 2](https://omnika.org/texts/919) · Wikipedia contributors, [Phaistos Disc](https://en.wikipedia.org/wiki/Phaistos_Disc)
+*Sources* · Phaistos Disc Independent Research (2026), *Historical investigation*, par. 6306. See also pars. 554–691 · Marianna P. Ridderstad (2010), [Lunisolar Calendrical Symbolism on the Phaistos Disk, Appendix 2](https://omnika.org/texts/919) · Wikipedia contributors, [Phaistos Disc](https://en.wikipedia.org/wiki/Phaistos_Disc)

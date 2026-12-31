@@ -12,4 +12,4 @@ Setting A1 aside leaves exactly **60 groups**. Side A then contributes ten lines
 
 An exact division by three says little about what A1 means. Calling it a heading remains a hypothesis, as does the idea that the groups form lines of verse.
 
-*Sources* · Phaistos Disc Independent Research (2026), *Historical investigation*, par. 6306 · Marianna P. Ridderstad (2010), [Lunisolar Calendrical Symbolism on the Phaistos Disk, Appendix 2](https://omnika.org/texts/919) · Wikipedia contributors, [Phaistos Disc](https://en.wikipedia.org/wiki/Phaistos_Disc)
+*Sources* · Phaistos Disc Independent Research (2026), *Historical investigation*, par. 6306. See also pars. 554–691 · Marianna P. Ridderstad (2010), [Lunisolar Calendrical Symbolism on the Phaistos Disk, Appendix 2](https://omnika.org/texts/919) · Wikipedia contributors, [Phaistos Disc](https://en.wikipedia.org/wiki/Phaistos_Disc)
