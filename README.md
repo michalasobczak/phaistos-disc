@@ -168,24 +168,24 @@ We grouped the research topics into blocks of 100 rounds, following the numberin
 
 | Rounds | Main topics |
 | --- | --- |
-| 1–100 | Transcription of the Disc, rhythm, repetitions and the first dictionaries |
-| 101–200 | Photographs, damage to A8 and comparisons with Cretan scripts |
-| 201–300 | Refrains, recipients of gifts and attempts to read both faces with one key |
-| 301–400 | Names from Knossos, word meanings and verb forms |
-| 401–500 | Zakros, accounting vocabulary, hymns and Akkadian texts |
-| 501–600 | Workshops, wool, oil and ways of combining syllables |
-| 601–700 | Dedications, the speech of priests, lists and instructions |
-| 701–800 | Oblique strokes, lists of people, name endings and ritual texts |
-| 801–900 | Word stems, sentence structure and comparisons across eight languages |
-| 901–1000 | Shepherds, land, Demeter and matching entire utterances |
-| 1001–1100 | Greek poetry, word boundaries and reconstructions of earlier languages |
-| 1101–1200 | Egyptian texts, people’s roles, cut marks and the order of stamping |
-| 1201–1300 | Reading direction, grammar and different signs with the same sound |
-| 1301–1400 | Tests on known texts, Cyprus, sign geometry and incised marks |
-| 1401–1500 | Photographs of artifacts, word division and predicting endings |
-| 1501–1600 | Linear A formulas, sets of ten signs and damaged passages |
-| 1601–1700 | Rowers, Cretan towns, the Lady of the Labyrinth and the Poseidon hypothesis |
-| 1701–1702 | Seven linked words and a test of the Poseidon hypothesis |
+| [1–100](journal/0001-0100) | Transcription of the Disc, rhythm, repetitions and the first dictionaries |
+| [101–200](journal/0101-0200) | Photographs, damage to A8 and comparisons with Cretan scripts |
+| [201–300](journal/0201-0300) | Refrains, recipients of gifts and attempts to read both faces with one key |
+| [301–400](journal/0301-0400) | Names from Knossos, word meanings and verb forms |
+| [401–500](journal/0401-0500) | Zakros, accounting vocabulary, hymns and Akkadian texts |
+| [501–600](journal/0501-0600) | Workshops, wool, oil and ways of combining syllables |
+| [601–700](journal/0601-0700) | Dedications, the speech of priests, lists and instructions |
+| [701–800](journal/0701-0800) | Oblique strokes, lists of people, name endings and ritual texts |
+| [801–900](journal/0801-0900) | Word stems, sentence structure and comparisons across eight languages |
+| [901–1000](journal/0901-1000) | Shepherds, land, Demeter and matching entire utterances |
+| [1001–1100](journal/1001-1100) | Greek poetry, word boundaries and reconstructions of earlier languages |
+| [1101–1200](journal/1101-1200) | Egyptian texts, people’s roles, cut marks and the order of stamping |
+| [1201–1300](journal/1201-1300) | Reading direction, grammar and different signs with the same sound |
+| [1301–1400](journal/1301-1400) | Tests on known texts, Cyprus, sign geometry and incised marks |
+| [1401–1500](journal/1401-1500) | Photographs of artifacts, word division and predicting endings |
+| [1501–1600](journal/1501-1600) | Linear A formulas, sets of ten signs and damaged passages |
+| [1601–1700](journal/1601-1700) | Rowers, Cretan towns, the Lady of the Labyrinth and the Poseidon hypothesis |
+| [1701–1702](journal/1701-1800) | Seven linked words and a test of the Poseidon hypothesis |
 
 ### How much computation did we perform?
 
