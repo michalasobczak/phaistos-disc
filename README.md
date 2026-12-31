@@ -35,7 +35,7 @@ We found **80 pairs** of words that fit A1 and B8. Adding A6 left **11 triples**
 
 ## 1. What exactly did we count?
 
-> With the core fixed, **all 2,349,576 highest-scoring keys** give **E-RE-TA**, “rowers,” in A3 and B20. Each of these keys matches 26 of the 60 groups in the basic dictionary. Without E-RE-TA, the maximum falls to 25.
+> We first counted the word combinations that fit four selected groups. We then kept their nine stamp values fixed and counted how many groups one key could match across both faces. We excluded A8, the only damaged group, leaving 60 of 61.
 
 ### How do the two dictionaries differ?
 
@@ -48,20 +48,6 @@ The **expanded dictionary** contains 5,311 forms. We added 1,659 spellings that 
 Suppose we try **A-ME-A** for stamps `07–45–07` in B24. The middle of A6 must then read A-ME. The dictionary contains no word of the form `?-A-ME-?`, so the program tries the next word in B24. Each question mark stands for one syllable.
 
 Reading A1, B8, A6 and B24 from the center, we find the same single set of four words in both dictionaries. Reading from the rim, we find none. These four groups form the **core of the reading**. We assigned one syllable to each of their nine stamps, for example **18 = PO**. We kept these assignments on both faces of the Disc.
-
-### Which spellings recur most often?
-
-Of the 61 groups, we left out A8 because it is damaged. For each dictionary we selected every key that matched the largest possible number of groups. Outside the core, only three spellings appear in more than 90% of these keys in both searches. All three use **stamp 29 for TA**.
-
-| Group and spelling | Basic · 26 of 60 groups<br>Keys | Share | Expanded · 29 of 60 groups<br>Keys | Share |
-| --- | ---: | ---: | ---: | ---: |
-| All keys at the maximum | 2,349,576 | 100% | 63,857 | 100% |
-| A3 and B20 · E-RE-TA | 2,349,576 | 100% | 60,540 | 94.81% |
-| B19 · DA-O-TA | 2,305,507 | 98.12% | 60,540 | 94.81% |
-| A4 · PU-TA-TA | 2,218,216 | 94.41% | 60,540 | 94.81% |
-| **All three spellings together** | **2,174,147** | **92.53%** | **60,540** | **94.81%** |
-
-With the expanded dictionary, 3,317 keys (5.19%) give **E-RE-KE** in A3 and B20. The only surviving example on clay breaks off after KE (KN Bk 801.2). The percentages measure agreement among keys in this model.
 
 ## 2. How does the program find a key?
 
@@ -136,7 +122,11 @@ Other groups supply at most one syllable.
 
 **B11 · “Gracious.”** For the prayer, we take Ra-ku-ro to be a name that expresses a wish. The literary rendering conveys the rowers’ plea for Poseidon’s favor. On PY En 659.15, the name Ra-ku-ro appears in the genitive and identifies a landholder. The core gives us JO. Taking RA from B1 narrows the choice from 97 words to five. Adding RO from PA-RO-SU in A9 leaves RA-KU-RO-JO.
 
-**A3 and B20 · “rowers.”** In A3 the priest prays for the rowers. In B20 the rowers themselves ask to be saved. Four words in the basic dictionary fit `E-RE-?`. On PY An 724.1, E-RE-TA means “rowers,” and in lines 4 and 6 E-RE-E means “to row.” Choosing **29 = TA** rules out DI-WI-JE-WE in B29, which would require **29 = WE**. DI-WI-JE-WE occurs alongside Poseidon’s name on eleven tablets from Pylos.
+**A3 and B20 · “rowers.”** In A3 the priest prays for the rowers. In B20 the rowers themselves ask to be saved. Four words in the basic dictionary fit `E-RE-?`. On PY An 724.1, E-RE-TA means “rowers,” and in lines 4 and 6 E-RE-E means “to row.”
+
+With the core fixed, **29 = TA** gives up to **26 matches** in the basic dictionary. Any other value gives at most **25**. A3 and B20 contain the same three stamps, so this one spelling earns two points. [Count each distinct sequence only once](journal/1601-1700/1697-rowers-on-both-faces.md), and other values for stamp 29 can tie for first place.
+
+Choosing **29 = TA** rules out DI-WI-JE-WE in B29, which would require **29 = WE**. DI-WI-JE-WE occurs alongside Poseidon’s name on eleven tablets from Pylos.
 
 **A24 · “tripods.”** A vessel sign and the number 2 appear beside TI-RI-PO-DE on PY Ta 641.1. In the line “Sacred tripods stand,” the word “sacred” is a conjecture for the neighboring group A25. Only PO comes from the core. Eleven words in the basic dictionary fit A24.
 
