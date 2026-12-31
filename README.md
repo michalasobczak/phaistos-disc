@@ -55,6 +55,8 @@ Reading A1, B8, A6 and B24 from the center, we find the same single set of four 
 
 > A key assigns syllables to stamps. If we set 07 = E, we read every impression of stamp 07 as E. No other stamp in that key can stand for E.
 
+Run `python3 scripts/find_core.py` from the repository root to reproduce the four-group search with both dictionaries. The [program and instructions](scripts/README.md) include a step-by-step trace and a test in the opposite direction.
+
 ### Flowchart of the backtracking search
 
 The program chooses the group with the shortest list of compatible words. It tries them one at a time, carrying the syllable values over to the other groups. Once every group has a word, the program records the key. After finding a solution or reaching the end of a list, it undoes the last choice and tries the next word. It stops when there are no more choices to revisit.
