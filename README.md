@@ -2,7 +2,9 @@
 
 <h1 align="center">Poseidon on the Phaistos Disc?</h1>
 
-<p align="center"><em>A proposed reading of four linked groups of signs using dictionary matching</em></p>
+<p align="center"><em>“Your priest prays for rowers (...) May all return from afar”</em></p>
+
+<p align="center">A proposed reading of four linked groups of signs using dictionary matching</p>
 
 <p align="center">
   <strong>Michał Sobczak</strong><br>
