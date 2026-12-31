@@ -41,9 +41,9 @@ We found **80 pairs** of words that fit A1 and B8. Adding A6 left **11 triples**
 
 ### How do the two dictionaries differ?
 
-The **basic dictionary** contains 3,652 forms preserved in full. We found 3,311 forms of Mycenaean Greek written in Linear B in the DĀMOS database and 359 Linear A forms in pyaegean. The syllable values used for Linear A are conventional. We counted the 18 forms shared by both lists only once.
+The [**basic dictionary**](data/basic.tsv) contains 3,652 forms preserved in full. We found 3,311 forms of Mycenaean Greek written in Linear B in the DĀMOS database and 359 Linear A forms in pyaegean. The syllable values used for Linear A are conventional. We counted the 18 forms shared by both lists only once.
 
-The **expanded dictionary** contains 5,311 forms. We added 1,659 spellings that are damaged, uncertain or restored by editors. Three tablets from Pylos (PY Ad 697, Na 1052 and Na 1357) preserve `E-RE[`. The bracket marks a break after RE. The word may have been longer.
+The **expanded dictionary** combines the basic list with [1,659 additional spellings](data/additional.tsv), giving **5,311 distinct forms**. The additions include damaged or uncertain readings, editorial restorations and cases where the word boundaries are unclear. Three tablets from Pylos (PY Ad 697, Na 1052 and Na 1357) preserve `E-RE[`. The bracket marks a break after RE. The word may have been longer. The [data notes](data/README.md) explain how we counted the forms and where to find each example.
 
 ### How does the program choose words?
 
@@ -190,3 +190,7 @@ We grouped the research topics into blocks of 100 rounds, following the numberin
 ### How much computation did we perform?
 
 Over more than two weeks of continuous analysis, we performed more than two quadrillion computations (2,000 trillion) across 1,702 trials.
+
+---
+
+[License](LICENSE.md) · [Dictionary sources](data/README.md#sources-and-preparation)

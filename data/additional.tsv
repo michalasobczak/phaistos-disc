@@ -1,0 +1,1660 @@
+form	labels	linear_a	linear_b	example	row	position	recorded	note	source
+A-AROM-TE	3	1	0	HT96a	1	5	A-AROM-TE	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-DA	2	1	0	TY3a	14	1	A-DA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-DA-RA-KO	4	0	1	KN X-(-) 793	1	4	a-da-ra-ko[	break	https://damos.hf.uio.no/726
+A-DA-RO	3	1	0	ARKH5	3	1	A-DA-RO	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-DA-WO-NE	4	0	1	KN B-(2) 164	4	2	ạ-ḍạ-wo-ne[	break,uncertain	https://damos.hf.uio.no/155
+A-DE-RA2	3	0	1	KN Ap(1) 639	22	2	ạ-de-ra2	uncertain	https://damos.hf.uio.no/582
+A-DI-JE-WO	4	0	2	KN Dq(5) 5520	1	2	]a-di-je-wo	break	https://damos.hf.uio.no/1856
+A-DI-KI-TE	4	1	0	PKZa12	1	3	A-DI-KI-TE	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-DI-KI-TE-TE	5	1	0	PKZa11	1	3	A-DI-KI-TE-TE	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-DI-NE	3	1	0	KH83	2	1	A-DI-NE	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-DU-NI-TA-NA	5	1	0	ARKH5	1	1	A-DU-NI-TA-NA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-DU-RE	3	1	0	KH4	1	1	A-DU-RE	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-DWE-E	3	0	1	TH Wu(-) 99	5	1	a-dwe-ẹ	uncertain	https://damos.hf.uio.no/5537
+A-E	2	0	2	KN Xd(-) 116	1	4	a-e[	break	https://damos.hf.uio.no/112
+A-E-TI-TO	4	0	1	PY Fr(3) 1200	1	3	a-e-ti-to[	break	https://damos.hf.uio.no/4629
+A-I	2	1	0	HT115b	6	1	A-I	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-I-QE-WE	4	0	1	PY Eo(-) 471	2	12	a-i-q̣ẹ-we	uncertain	https://damos.hf.uio.no/4574
+A-I-QE-WO	4	0	2	PY En(-) 659	12	2	a-ị-qe-wo	uncertain	https://damos.hf.uio.no/4561
+A-JE-SA	3	1	0	IOZa<1>	1	1	A-JE-SA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-KA-DE	3	0	2	KN Bk(-) 799	6	6	a-ḳạ-de	uncertain	https://damos.hf.uio.no/732
+A-KA-DE-I	4	0	2	TH Fq(-) 240	8	2	]a-ḳạ-de-i	break,uncertain	https://damos.hf.uio.no/5243
+A-KA-ME-NE	4	0	1	KN Sc(6) 82	1	1	a-ka-me-ne[	break	https://damos.hf.uio.no/78
+A-KA-NU-ZA-TI	5	1	0	KNZc7	1	1	A-KA-NU-ZA-TI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-KA-SA-NO	4	0	1	PY Jn(1) 415	5	2	a-ka-ṣạ-no	uncertain	https://damos.hf.uio.no/4685
+A-KA-SA-NO-QE	5	0	1	KN As(1) 602	4	4	a-ka-sa-no[-qe	break	https://damos.hf.uio.no/550
+A-KA-SI-JO-NE	5	0	1	PY Jn(1) 389	1	2	ạ-ka-si-jo-ne	uncertain	https://damos.hf.uio.no/4683
+A-KA-TA	3	1	0	KN32a	3	1	A-KA-TA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-KE-I	3	0	1	PY An(3) 661	10	3	⌟a-ke-i	editorial	https://damos.hf.uio.no/4356
+A-KE-RE-U	4	0	3	PY An(3) 661	11	2	ạ-ke[-re-]u	break,uncertain	https://damos.hf.uio.no/4356
+A-KE-RE-WA-QE	5	0	1	PY Vn(1) 493	11	4	a-ke-re-wa-q̣ẹ	uncertain	https://damos.hf.uio.no/5037
+A-KE-SI-JA	4	0	1	KN Ap(1) 637	1	2	ạ-ke-si-ja	uncertain	https://damos.hf.uio.no/580
+A-KE-TE	3	0	1	PY Jn(1) 832	9	6	a-ḳẹ-te	uncertain	https://damos.hf.uio.no/4697
+A-KE-TI-RI	4	0	1	MY Oe(-) 119	1	2	a-ke-ti-ri[	break	https://damos.hf.uio.no/5593
+A-KI	2	0	1	KN Bk(-) 804	2	10	a-ki[	break	https://damos.hf.uio.no/737
+A-KI-RI	3	0	1	PY Mb(1) 1363	1	1	]ạ-ki-ri	break,uncertain	https://damos.hf.uio.no/4740
+A-KI-RI-JO	4	0	1	PY Mb(1) 1387	1	1	]ạ-ki-ri-jo	break,uncertain	https://damos.hf.uio.no/4751
+A-KO	2	0	2	PY Cn(3) 485	1	3	]ạ-ḳọ[	break,uncertain	https://damos.hf.uio.no/4392
+A-KO-A-NE	4	1	0	PKZa11	2	6	A-KO-A-NE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-KO-RO-DA-MO-JO	6	0	1	KN B-(1) 1025	2	5	a-ko-ro-ḍạ-mo-jo	uncertain	https://damos.hf.uio.no/935
+A-KO-RO-WE-I	5	0	1	KN Ch(-) 7100	1	1	]a-ko-ro-we-i	break	https://damos.hf.uio.no/2199
+A-KO-SO-NE-QE	5	0	1	PY Vn(-) 10	3	2	a-ko-so-ne-q̣ẹ	uncertain	https://damos.hf.uio.no/5031
+A-KO-WE-I-JA	5	0	1	KN L-(-) 1649	5	1	]a-ko-we-i-ja	break	https://damos.hf.uio.no/1425
+A-KU-DI-RI	4	0	1	KN Sc(6) 112	1	1	a-ku-di-ri[	break	https://damos.hf.uio.no/108
+A-KU-NA-I	4	0	1	KN Ce(-) 139	1	2	a-ku-ṇạ-i	uncertain	https://damos.hf.uio.no/133
+A-KU-RI-JO	4	0	1	KN As(1) 609	3	8	a-ku-ri-j̣ọ[	break,uncertain	https://damos.hf.uio.no/556
+A-KU-TU-RU-WO	5	0	1	KN Fh(-) 364	1	4	a-ku-tu-ru-wo[	break	https://damos.hf.uio.no/345
+A-MA-RA-NE	4	1	0	SKZb1	1	1	A-MA-RA-NE	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-ME	2	0	2	KN X-(-) 5529	1	3	a-ṃẹ[	break,uncertain	https://damos.hf.uio.no/1864
+A-ME-AROM	3	1	0	KH53	1	1	A-ME-AROM	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-MI	2	2	0	KH102	1	1	A-MI	unstated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-MI-JA	3	0	1	PY Vn(1) 865	8	4	a-mi-ja[	break	https://damos.hf.uio.no/5039
+A-MI-NI-SI	4	0	4	KN Fh(-) 5442	1	1	a-]mi-ni-ṣị[	break,uncertain	https://damos.hf.uio.no/1808
+A-MI-NWA	3	0	1	KN V-(3) 482	2	4	a-mi-nwa[	break	https://damos.hf.uio.no/446
+A-MI-SI-JA	4	0	1	KN L-(5) 513	4	1	⟦a-mi-si-ja	erasure	https://damos.hf.uio.no/469
+A-MO-TA-RO-KO	5	0	1	TH Fq(-) 236	7	2	a-ṃọ-ta-ro-ko	uncertain	https://damos.hf.uio.no/5240
+A-MU-TA-WO-QE	5	0	1	KN Vf(-) 756	1	6	a-mu-ta-wo-q̣ẹ[	break,uncertain	https://damos.hf.uio.no/690
+A-NA	2	1	0	HT126a	2	1	A-NA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-NA-KA-TE	4	0	1	PY Un(-) 219	7	2	ạ-na-ka-te	uncertain	https://damos.hf.uio.no/5004
+A-NA-NU-SI-JA-SE	6	1	0	HTZb159	1	1	A-NA-NU-SI-JA-SE	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-NA-PE-WE	4	0	1	KN Xd(5) 7570	1	1	a-na-pe-we[	break	https://damos.hf.uio.no/2497
+A-NA-QO-TA	4	0	1	KN B-(-) 798	5	2	ạ-na-qo-ta	uncertain	https://damos.hf.uio.no/731
+A-NE	2	2	1	PKZa12	4	2	A-NE	excluded,internal	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-NI-JA-E-E-RO-PA-JO-QE-RO-SA	11	0	1	PY Ub(-) 1315	4	13	a-ni-ja-e-e-ro-pa-jo-qe-ro-ṣạ	uncertain	https://damos.hf.uio.no/4996
+A-NI-O-KO	4	0	1	KN V-(2) 60	2	3	a-ni-ọ-ko	uncertain	https://damos.hf.uio.no/57
+A-NO-PO-TO	4	0	1	TH X-(-) 162	1	2	a-no-po-to[	break	https://damos.hf.uio.no/5546
+A-NO-QO	3	0	1	KN Da(-) 1323	1	2	a-no-qo[	break	https://damos.hf.uio.no/1221
+A-NU	2	1	3	PEZb	1	1	A-NU	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-O-RI-JO	4	0	1	PY An(3) 661	4	2	a]-o-ri-j̣ọ	break,uncertain	https://damos.hf.uio.no/4356
+A-PA	2	2	0	ARKH1a	9	1	A-PA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-PA-DU-PA	4	1	0	PKZa12	4	4	A-PA-DU-PA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-PA-NI-JO	4	0	1	KN Dv(-) 5224	2	2	]̣a-pa-ni-jo	break,uncertain	https://damos.hf.uio.no/1713
+A-PA-SA-KI-JO	5	0	1	KN Mc(-) 4455	1	2	'a-pa-sa-ki-jo'	raised	https://damos.hf.uio.no/1529
+A-PA-TE	3	0	1	KN Xd(-) 320	1	1	]a-pa-te[	break	https://damos.hf.uio.no/301
+A-PA-TO	3	0	1	KN Gg(3) 5185	1	4	a-pa-ṭọ[	break,uncertain	https://damos.hf.uio.no/1690
+A-PA-TO-RE	4	0	1	KN Fh(-) 9070	1	1	]ạ-p̣ạ-to-re[	break,uncertain	https://damos.hf.uio.no/3382
+A-PA-U-RO	4	0	1	KN Mc(-) 4463	1	3	'a-pa-u-ro'	raised	https://damos.hf.uio.no/1536
+A-PA3	2	1	0	PH28a	2	1	A-PA₃	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-PA3-DI	3	1	0	PKZb?	1	1	A-PA₃-DI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-PE-E-SI	4	0	1	PY An(3) 614	7	2	]a-pe-e-ṣị[	break,uncertain	https://damos.hf.uio.no/4351
+A-PE-WE-DE	4	0	1	MY Wt(-) 712	4	1	a-pe-we-ḍẹ	uncertain	https://damos.hf.uio.no/5633
+A-PI-DO-RO	4	0	1	KN Xd(-) 146	3	4	a-pi-do-ro[	break	https://damos.hf.uio.no/140
+A-PI-E-QE	4	0	1	TH Fq(-) 254	1	12	a-pi-e-qe⌞	editorial	https://damos.hf.uio.no/5252
+A-PI-JA-KO-RO-JO	6	0	1	KN B-(1) 812	1	2	]a-pi-ja-ko-ro-jo[	break	https://damos.hf.uio.no/745
+A-PI-JA-RE	4	0	2	KN Vc(1) 7568	1	1	a-pi-ja-ṛẹ[	break,uncertain	https://damos.hf.uio.no/2495
+A-PI-JE	3	0	1	MY Oe(-) 132	2	2	a-pi-je[	break	https://damos.hf.uio.no/5606
+A-PI-JO	3	0	1	PY Jn(1) 725	14	4	a-p̣ị-jo	uncertain	https://damos.hf.uio.no/4694
+A-PI-KE-NE-A	5	0	1	PY Na(1) 1044	1	1	a-pi-ke-ne-a[	break	https://damos.hf.uio.no/4874
+A-PI-NO-A-WI-JO	6	0	1	PY An(4) 37	3	2	a-pi-no-ạ[-wi-jo	break,uncertain	https://damos.hf.uio.no/4328
+A-PI-TE	3	0	1	KN U-(-) 876	1	4	a-pi-te[	break	https://damos.hf.uio.no/807
+A-PO	2	0	1	PY Ea(-) 259	1	4	ạ-po	uncertain	https://damos.hf.uio.no/4425
+A-PU-DO	3	0	3	KN Fh(-) 374	1	1	a-pu-ḍọ[	break,uncertain	https://damos.hf.uio.no/355
+A-PU-DO-SO-MO	5	0	1	KN Nc(-) 4484	1	3	a-pu-do-so[-mo	break	https://damos.hf.uio.no/1551
+A-PU-KI-SI	4	0	1	PY Xa(3) 1342	2	4	a-pu-ki-ṣị[	break,uncertain	https://damos.hf.uio.no/5114
+A-PU-KO	3	0	1	VOL X-(-) 1	1	4	a-pu-ḳọ[	break,uncertain	https://damos.hf.uio.no/5887
+A-QA-RO	3	0	1	KN Sc(-) 233	1	1	]a-qa-ro	break	https://damos.hf.uio.no/220
+A-QI	2	0	1	MY Oe(-) 104	2	2	a-qi[	break	https://damos.hf.uio.no/5581
+A-QI-RA	3	0	2	KN Ce(-) 166	1	4	a-qi-ra[	break	https://damos.hf.uio.no/157
+A-QI-TA	3	0	1	KN V-(3) 7620	1	3	a-qi-ta[	break	https://damos.hf.uio.no/2536
+A-QI-TI-TA	4	0	2	KN Ap(1) 639	23	2	[a]-qi-ti-ta	break	https://damos.hf.uio.no/582
+A-RA	2	3	1	ARKH1a	5	1	A-RA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-RA-JU-U-DE-ZA	6	1	0	HT122b	3	1	A-RA-JU-U-DE-ZA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA	16	1	0	KO(?)Zf2	1	1	A-RA-KO-KU-ZU-WA-SA-TO-MA-RO-AU-TA-DE-PO-NI-ZA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-RA-RO-MO-TO-ME-NA	7	0	1	KN Sd(-) 4416	2	7	a-ra-ro-mo-to-me-ṇạ[	break,uncertain	https://damos.hf.uio.no/1492
+A-RA-RU-WO-JA	5	0	1	KN Sd(-) 4408	1	2	]ạ-ra-ru-wo-ja	break,uncertain	https://damos.hf.uio.no/1487
+A-RA-TU-ME	4	1	0	HTWc3024	1	1	A-RA-TU-ME	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-RA-WO	3	0	1	KH X-(-) 6	1	3	ạ-ṛạ-ẉọ	uncertain	https://damos.hf.uio.no/5671
+A-RE-I	3	0	1	KN Vc(5) 7615	1	1	a-re-i[	break	https://damos.hf.uio.no/2533
+A-RE-JO	3	0	1	KN Vc(5) 208	1	1	]a-re-jo	break	https://damos.hf.uio.no/197
+A-RE-KA-TU-RU-WO	6	0	1	KN Sc(3) 256	3	1	a-re-ka-ṭụ[-]ṛụ-wo	break,uncertain	https://damos.hf.uio.no/243
+A-RE-KE-SE	4	0	1	MY Fu(-) 711	17	2	a-re-ke-ṣẹ[	break,uncertain	https://damos.hf.uio.no/5571
+A-RE-KO-TO-RE	5	0	1	KN Ce(-) 152	7	2	ạ-re-ko-to-re	uncertain	https://damos.hf.uio.no/145
+A-RE-KU-TU-RU-NO-NE	7	0	1	PY Es(-) 649	1	2	a-re-ku-tu-ru-ṇọ-ne	uncertain	https://damos.hf.uio.no/4591
+A-RE-SE	3	0	1	KN Sc(6) 189	1	1	a-re-se[	break	https://damos.hf.uio.no/179
+A-RE-TA-WO	4	0	1	KN As(1) 645	4	2	a-re-ta-wo[	break	https://damos.hf.uio.no/587
+A-RE-TE-RE-U	5	0	1	KN As(1) 5557	2	3	]a-re-te-re-u[	break	https://damos.hf.uio.no/1886
+A-RE-TU-MI	4	1	0	ZA7a	3	1	A-RE-TU-MI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-RE-U-KE	4	0	1	KN Xd(-) 182	1	1	a-re-u-ke[	break	https://damos.hf.uio.no/173
+A-RI-JA	3	1	0	PH28a	4	1	A-RI-JA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-RI-WE-WE	4	0	2	KN F-(1) 153	17	2	a-ri-we-ẉẹ[	break,uncertain	https://damos.hf.uio.no/146
+A-RO	2	0	1	PY La(1) 627	1	5	a-ro[	break	https://damos.hf.uio.no/4710
+A-RO-MO	3	0	1	MY Ge(-) 602	2	4	a-ro-ṃọ[	break,uncertain	https://damos.hf.uio.no/5572
+A-RO-TA	3	0	2	PY La(1) 626	3	2	]a-ro-ta	break	https://damos.hf.uio.no/4709
+A-RO-ZA	3	0	2	KN L-(2) 5909	1	4	a-ro-ẓạ[	break,uncertain	https://damos.hf.uio.no/2059
+A-RO2	2	0	1	KN L-(-) 728	1	3	a-ro2[	break	https://damos.hf.uio.no/663
+A-RU-RA	3	1	0	HT11a	1	1	A-RU-RA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-SA-DA-KA	4	1	0	MAWc<5>	1	1	A-SA-DA-KA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-SA-MI	3	0	1	KN X-(-) 748	4	2	]a-sa-mi	break	https://damos.hf.uio.no/683
+A-SA-SA-RA	4	1	0	PKZa4	1	1	A-SA-SA-RA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-SA-SA-RA-ME	5	1	0	IOZb10	1	1	A-SA-SA-RA-ME	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-SA-SU-MA-I-SE	6	1	0	GOWc1a	1	1	A-SA-SU-MA-I-SE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-SE-RE-ZA	4	1	0	KH13	3	1	A-SE-RE-ZA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-SI	2	1	0	HT9b	6	1	A-SI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-SI-TO-PO-QO	5	0	2	PY Eb(-) 177	1	3	?a-si-]ṭọ-po-qo	break,uncertain	https://damos.hf.uio.no/4481
+A-SO-QI-JE-JA	5	0	1	PY Ad(-) 689	1	2	a-so-qi-j̣ẹ-j̣ạ	uncertain	https://damos.hf.uio.no/4298
+A-TA-MA-NO-WE	5	0	1	TI Z-(-) 7	1	1	a-ta-ma-no-we[	break	https://damos.hf.uio.no/5829
+A-TA-MA-SI	4	0	1	KN Od(4) 486	2	2	]a-ta-ma-si[	break	https://damos.hf.uio.no/450
+A-TA-NA	3	1	0	ZA9	6	1	A-TA-NA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-TA-NA-JE	4	1	0	THEZb6	1	1	A-TA-NA-JE	different	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-TA-TI-NU	4	0	2	KN F-(1) 153	3	2	ạ-ṭạ-ti-nu	uncertain	https://damos.hf.uio.no/146
+A-TA-WO-NE	4	0	1	KN Ag(-) 324	1	1	a-ta-wo-ne[	break	https://damos.hf.uio.no/305
+A-TE-WE-I	4	0	1	KN X-(-) 9184	1	2	]ạ-te-we-i[	break,uncertain	https://damos.hf.uio.no/3484
+A-TI	2	0	3	KN Xd(-) 7674	1	1	a-ti[	break	https://damos.hf.uio.no/2571
+A-TI-JA-TI	4	0	1	MY X-(-) 1	1	4	a-ti-ja-ṭị[	break,uncertain	https://damos.hf.uio.no/5634
+A-TI-KA-A-DU-KO-MI	7	2	0	ZAWc2	1	1	A-TI-KA-A-DU-KO-MI	division	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-TI-RI-JA	4	0	1	PY Ae(1) 27	2	4	a-ti-ri-ja[	break	https://damos.hf.uio.no/4307
+A-TI-TA	3	0	1	PY Vn(-) 46	2	4	a-ti-ṭạ	uncertain	https://damos.hf.uio.no/5034
+A-TO-PO-QO-I	5	0	1	MY Oe(-) 117	2	2	a-to-po-qo-ị[	break,uncertain	https://damos.hf.uio.no/5591
+A-TU	2	1	0	HT87	7	3	A-TU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-TU-RI-SI-TI	5	1	0	KNZb5	1	1	A-TU-RI-SI-TI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A-U-JA	3	0	1	TH X-(-) 180	2	2	]̣a-u-ja[	break,uncertain	https://damos.hf.uio.no/5548
+A-WE	2	0	1	TH Gp(-) 144	2	5	a-ẉẹ[	break,uncertain	https://damos.hf.uio.no/5378
+A-WI-JE-MO	4	0	1	KN X-(-) 7635	2	2	]̣a-wi-je-mo	break,uncertain	https://damos.hf.uio.no/2547
+A-WO-RO	3	0	1	KN Bk(-) 800	4	2	]a-wo-ro	break	https://damos.hf.uio.no/733
+A-ZO	2	0	1	PY Cn(3) 485	10	2	a-ẓọ[	break,uncertain	https://damos.hf.uio.no/4392
+A-ZU-RA	3	1	0	KNZc7	1	5	A-ZU-RA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+A2-JO	2	0	1	TH Up(-) 432	4	2	]a2-jo	break	https://damos.hf.uio.no/5479
+A2-KE-WO-A-KI-RI	6	0	1	PY Na(1) 928	2	2	]a2-ke-wo-a-ki-ri	break	https://damos.hf.uio.no/4860
+A2-MA-I-WA	4	0	1	PY Na(1) 1092	1	1	a2-ma-ị-wa	uncertain	https://damos.hf.uio.no/4881
+A2-RO	2	0	1	PY Ta(-) 642	1	10	a2-ṛọ[	break,uncertain	https://damos.hf.uio.no/4973
+A2-TE-WE	3	0	1	PY Mn(2) 1371	1	2	]a2-te-we[	break	https://damos.hf.uio.no/4776
+A3-A3-TA	3	0	1	KR Z-(-) 1	1	1	]ạ3-ạ3-ṭạ	break,uncertain	https://damos.hf.uio.no/5727
+A3-DU-RO	3	0	1	KN Bk(-) 9695	3	2	a3-du-ṛọ[	break,uncertain	https://damos.hf.uio.no/3930
+A3-KE-WA-TA	4	0	1	KN Da(-) 5205	1	1	a3-ḳẹ-wa-ta	uncertain	https://damos.hf.uio.no/1702
+A3-KI	2	0	1	PY An(2) 615	4	4	a3-ki[	break	https://damos.hf.uio.no/4352
+A3-KI-DE-JA	4	0	1	PY Na(1) 529	1	4	a3-ki-de-j̣ạ	uncertain	https://damos.hf.uio.no/4828
+A3-KI-PO	3	0	1	KN U-(-) 4478	9	2	a3-ki-po	break	https://damos.hf.uio.no/1547
+A3-KU-TA	3	0	1	KN Ch(-) 7100	3	1	]̣a3-ḳụ-ta	break,uncertain	https://damos.hf.uio.no/2199
+A3-MI	2	0	1	KN Fh(-) 9097	1	1	]̣ạ3-ṃị[	break,uncertain	https://damos.hf.uio.no/3401
+A3-SA	2	0	2	PY Un(-) 1426	4	2	]a3-sa	break	https://damos.hf.uio.no/5023
+A3-SE-WA	3	0	1	PY An(2) 615	13	4	⌟ạ3-se-wa[	break,uncertain,editorial	https://damos.hf.uio.no/4352
+A3-TI-NU	3	0	1	KN X-(-) 9007	1	1	]̣a3-ti-ṇụ[	break,uncertain	https://damos.hf.uio.no/3330
+A3-TU-TI-JA	4	0	1	KN L-(1) 5949	2	2	]a3-tu-ti-j̣ạ[	break,uncertain	https://damos.hf.uio.no/2078
+A3-WA-TO	3	0	1	KN As(2) 1516	14	5	a3-wa-ṭọ	uncertain	https://damos.hf.uio.no/1352
+A3-WO-DI-JO-NO	5	0	1	PY Wo(-) 1247	1	1	a3-wo-ḍị-jo-no	uncertain	https://damos.hf.uio.no/5066
+A3-WO-RE-U	4	0	1	PY Ep(-) 613	6	2	ạ3-ẉọ-re-u	uncertain	https://damos.hf.uio.no/4578
+A3-WO-RE-U-SI	5	0	1	KN Ws(1) 1707	2	2	]ạ3-wo-re-u-|si|	break,uncertain	https://damos.hf.uio.no/1433
+A3-WO-RO-QE	4	0	2	KN Ch(-) 5938	1	1	a3-]wo-ro-qe	break	https://damos.hf.uio.no/2072
+A3-ZE	2	0	1	KN X-(-) 9742	2	1	]ạ3-ze	break,uncertain	https://damos.hf.uio.no/3972
+A3-ZO-WO	3	0	1	PY Cn(3) 485	5	2	a3-zo-ẉọ[	break,uncertain	https://damos.hf.uio.no/4392
+AU-KE-I-JA-TE-WO	6	0	1	PY Fn(2) 50	11	2	au[-ke-i-]ja-te-wo	break	https://damos.hf.uio.no/4609
+AU-SI-RE	3	2	0	PH(?)31a	7	2	AU-SI-RE	compound	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+AU-TO	2	0	1	KN Da(-) 1392	2	7	ạụ-to	uncertain	https://damos.hf.uio.no/1276
+AU-TO-A	3	0	1	PY Cn(5) 938	2	3	au-to-ạ[	break,uncertain	https://damos.hf.uio.no/4404
+DA-DA	2	1	0	IOZa11	1	3	DA-DA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DA-DU-MI-NE	4	1	0	KNZf31	1	3	DA-DU-MI-NE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DA-I-KO	3	0	1	TH Ug(-) 15	1	4	da-i-ḳọ[	break,uncertain	https://damos.hf.uio.no/5457
+DA-JE-WE	3	0	1	PY Vn(-) 851	4	5	]da-je-we	break	https://damos.hf.uio.no/5038
+DA-JO	2	0	2	KN F-(1) 5079	11	2	]da-j̣ọ	break,uncertain	https://damos.hf.uio.no/1613
+DA-JU-TE	3	1	0	HT34	1	1	DA-JU-TE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DA-KI	2	1	0	HT6b	5	1	DA-KI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DA-KU	2	1	0	SEZf1	1	1	DA-KU	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DA-KU-SE-NE-TI	5	1	0	HT104	2	1	DA-KU-SE-NE-TI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DA-MA	2	0	3	KN Dv(-) 7911	1	1	]da-ma[	break	https://damos.hf.uio.no/2733
+DA-MA-O-TE	4	0	1	KN X-(-) 1051	2	4	da-ma-o-te[	break	https://damos.hf.uio.no/959
+DA-MA-SO	3	0	1	PY Jn(1) 431	3	6	da-ṃạ-so	uncertain	https://damos.hf.uio.no/4686
+DA-MI	2	0	2	KN K-(-) 700	2	6	da-mi[	break	https://damos.hf.uio.no/637
+DA-MI-NI-JA	4	0	2	PY Aa(2) 96	1	1	da-ṃị[-ni-ja	break,uncertain	https://damos.hf.uio.no/4175
+DA-MO-KO	3	0	2	KN Le(-) 642	3	5	da-mo-ko[	break	https://damos.hf.uio.no/585
+DA-NA-RO	3	0	1	KN Dd(-) 5174	2	2	]̣da-na-ro	break,uncertain	https://damos.hf.uio.no/1683
+DA-NA-TU	3	1	0	ARKH6	1	1	DA-NA-TU	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DA-NU-WA-A-RI	5	0	1	PY Mn(2) 1412	5	2	da-nu-wa-a-ri[	break	https://damos.hf.uio.no/4782
+DA-NWA-RE	3	0	2	KN Db(-) 1302	2	2	]ḍạ-nwa-re	break,uncertain	https://damos.hf.uio.no/1201
+DA-PA3	2	1	0	HT79+83	3	1	DA-PA₃	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DA-PU	2	0	1	KN X-(-) 9201	1	2	]ḍạ-p̣ụ[	break,uncertain	https://damos.hf.uio.no/3500
+DA-PU-RI-TO	4	0	1	KN Xd(-) 140	1	2	da-pu-ri-ṭọ[	break,uncertain	https://damos.hf.uio.no/134
+DA-RA	2	1	2	PH7b	3	1	DA-RA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DA-RE-KU	3	1	0	ZA18a	1	1	DA-RE-KU	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DA-RO	2	0	3	KN As(1) 602	4	2	]ḍạ-ro	break,uncertain	https://damos.hf.uio.no/550
+DA-RO-PA	3	1	0	HT38	3	1	DA-RO-PA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DA-SE-RA-TE	4	1	0	SYZa6	1	1	DA-SE-RA-TE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DA-SO	2	0	1	KN Nc(-) 4479	1	1	]da-so	break	https://damos.hf.uio.no/1548
+DA-SO-DE	3	0	1	KN Fh(-) 365	2	2	]ḍạ-so-de	break,uncertain	https://damos.hf.uio.no/346
+DA-SO-MO	3	0	1	PY Wa(-) 730	1	4	ḍạ-so-mo	uncertain	https://damos.hf.uio.no/5049
+DA-U-TI-JO	4	0	1	TH Fq(-) 269	6	3	da-ụ-ṭị-jo	uncertain	https://damos.hf.uio.no/5258
+DA-WA	2	1	0	KNZa10	2	3	DA-WA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DE-A	2	0	1	KN X-(-) 7576	1	1	de-a[	break	https://damos.hf.uio.no/2503
+DE-A-TA	3	0	2	KN Dc(-) 5190	2	2	]̣de-a-ta	break,uncertain	https://damos.hf.uio.no/1693
+DE-DI-KU-JA	4	0	1	KN Ak(1) 611	1	10	]ḍẹ-di-ku-ja	break,uncertain	https://damos.hf.uio.no/558
+DE-KA-TA	3	0	1	PY Qa(-) 1259	1	1	de-ka-ṭạ	uncertain	https://damos.hf.uio.no/4900
+DE-KI-TI	3	1	0	KH105	1	1	DE-KI-TI	unlocated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DE-KU-TU-WO-KO	5	0	1	PY Un(4) 1322	3	2	de-ku-tu-wo-ḳọ[	break,uncertain	https://damos.hf.uio.no/5021
+DE-ME-TE	3	1	0	HT94b	9	3	DE-ME-TE	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DE-MI	2	1	0	ARKH4b	5	1	DE-MI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DE-NU	2	1	0	HT11b	1	1	DE-NU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DE-RA	2	0	1	KN K-(1) 877	1	3	de-ra[	break	https://damos.hf.uio.no/808
+DE-RA-WO	3	0	1	PY Fn(2) 324	6	2	]de-ra-wo	break	https://damos.hf.uio.no/4612
+DE-RE-U-KO	4	0	1	KN Uc(-) 160	4	7	de-ṛẹ-ụ-ḳọ	uncertain	https://damos.hf.uio.no/151
+DE-RO	2	0	1	KN V-(4) 831	4	2	]de-ro	break	https://damos.hf.uio.no/764
+DE-SA-TO	3	0	1	KN X-(-) 7976	1	1	]de-sa-ṭọ[	break,uncertain	https://damos.hf.uio.no/2772
+DE-SO	2	0	1	KH Z-(-) 5	1	1	]de-so[	break	https://damos.hf.uio.no/5683
+DE-SU	2	1	0	ARKH4a	5	1	DE-SU	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DE-U	2	0	2	PY Ea(-) 1424	2	2	]de-u	break	https://damos.hf.uio.no/4474
+DE-U-KE-U-WE	5	0	1	TH Fq(-) 254	11	8	de-u-ke-ụ-we	uncertain	https://damos.hf.uio.no/5252
+DE-U-KI-JO	4	0	1	KN Fh(-) 5502	2	4	de-u-ḳị-j̣ọ[	break,uncertain	https://damos.hf.uio.no/1842
+DE-WA-PI	3	0	1	KN K-(-) 434	2	2	]de-wa-pi	break	https://damos.hf.uio.no/402
+DE-WE-RO	3	0	1	PY Jn(1) 320	4	6	ḍẹ-we-ro	uncertain	https://damos.hf.uio.no/4682
+DE-WE-RO-A3-KO-RA	6	0	1	PY Wa(1) 948	1	1	]ḍẹ-we-ro-a3-ḳọ-ra[	break,uncertain	https://damos.hf.uio.no/5058
+DI-DA	2	0	1	KN Ak(3) 828	3	6	di-ḍạ[	break,uncertain	https://damos.hf.uio.no/761
+DI-DA-KA	3	0	1	KN Ak(3) 828	2	6	di-da-ka[	break	https://damos.hf.uio.no/761
+DI-DE	2	1	1	HT86b	4	1	DI-DE	erased	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DI-DI	2	1	0	ZA26a	1	3	DI-DI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DI-DI-KO-RA-ME-TA2	6	1	0	ZA11a	1	1	DI-DI-KO-RA-ME-TA₂	excluded,internal	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DI-DI-ZA-KE	4	1	0	HT1	4	1	DI-DI-ZA-KE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DI-JA-I	3	1	0	HT29	4	1	DI-JA-I	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DI-JO	2	0	1	KN X-(-) 9249	1	1	]di-jo[	break	https://damos.hf.uio.no/3544
+DI-KA	2	0	3	KN Ai(-) 1805	1	2	di-ka[	break	https://damos.hf.uio.no/1440
+DI-KA-KI	3	1	0	HT52a	3	1	DI-KA-KI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DI-KI	2	1	2	ZA27	3	1	DI-KI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DI-KI-MO	3	0	1	KN X-(-) 7627	1	1	di-ki-mo[	break	https://damos.hf.uio.no/2540
+DI-KO-NA-RO	4	0	1	PY An(3) 656	14	8	ḍị-ko-na-ro	uncertain	https://damos.hf.uio.no/4354
+DI-MI	2	0	1	KN Ap(1) 8154	9	2	]ḍị-ṃị[	break,uncertain	https://damos.hf.uio.no/2871
+DI-NA	2	2	0	HT3	3	1	DI-NA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DI-PA-JA	3	1	0	PH7a	2	1	DI-PA-JA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DI-PA-TE	3	0	1	KN F-(1) 5079	2	2	di-pa-te[	break	https://damos.hf.uio.no/1613
+DI-QA-RA	3	0	1	KN Ap(1) 628	3	8	di-qa-ra[	break	https://damos.hf.uio.no/573
+DI-RA-DI-NA	4	1	0	PH1a	1	1	DI-RA-DI-NA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DI-RA-WO-NO	4	0	1	PY Jn(1) 750	12	8	di-ra-wo-no[	break	https://damos.hf.uio.no/4695
+DI-RI-MI-JO	4	0	1	PY Tn(-) 316	24	2	di-ri-mi-jo⌞	editorial	https://damos.hf.uio.no/4985
+DI-RI-WA-SA	4	0	1	PY An(2) 830	3	2	di-ri-wa-ṣạ[	break,uncertain	https://damos.hf.uio.no/4359
+DI-SI	2	1	0	KH6	2	1	DI-SI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DI-WO-A-NE	4	0	1	KN Vc(5) 216	1	2	di-wo-a-ne[	break	https://damos.hf.uio.no/205
+DI-ZA	2	0	1	KN Dv(-) 1506	1	1	di-za[	break	https://damos.hf.uio.no/1345
+DO-E	2	0	4	KN Ai(3) 9906	2	3	do-ẹ[	break,uncertain	https://damos.hf.uio.no/4109
+DO-KA-MA	3	0	1	PY Wr(-) 1480	6	1	ḍọ-ka-ma	uncertain	https://damos.hf.uio.no/5088
+DO-KE-KO-O-KE-NE-I	7	0	1	MY Oi(-) 703	4	2	[do-]ḳẹ-ko-o-ke-ṇẹ-ị	break,uncertain	https://damos.hf.uio.no/5611
+DO-KE-U	3	0	1	KN K-(-) 778	6	2	]do-ke-u	break	https://damos.hf.uio.no/711
+DO-MA	2	0	1	KN Vs(2) 1524	5	5	do-ṃạ[	break,uncertain	https://damos.hf.uio.no/1360
+DO-NI-JA	3	0	1	KN Fh(-) 385	1	1	do-ni-ja[	break	https://damos.hf.uio.no/366
+DO-QI	2	0	1	KN Xd(-) 307	1	1	do-qi[	break	https://damos.hf.uio.no/289
+DO-RE-JA	3	0	5	TH Fq(-) 132	5	2	do-re-ja[	break	https://damos.hf.uio.no/5219
+DO-RI	2	0	1	KN Xd(-) 8130	1	1	do-ri[	break	https://damos.hf.uio.no/2852
+DO-RI-KA-NO	4	0	1	KN U-(-) 4478	8	2	ḍọ-ri-ka-no	break,uncertain	https://damos.hf.uio.no/1547
+DO-RO	2	0	3	KN Dv(-) 1430	2	2	]do-ro	break	https://damos.hf.uio.no/1302
+DO-SI	2	0	4	KN Ga(-) 5088	2	2	]do-si	break	https://damos.hf.uio.no/1620
+DO-TI	2	0	3	KN Da(-) 1239	2	2	]do-ti	break	https://damos.hf.uio.no/1144
+DO-TI-JO-NO	4	0	1	KN V-(4) 831	8	4	do-ti-jo-no[	break	https://damos.hf.uio.no/764
+DO-WE-NA	3	0	1	PY On(-) 300	1	6	]do-ẉẹ-ṇạ	break,uncertain	https://damos.hf.uio.no/4893
+DO-WE-NA-QE	4	0	1	PY Vn(-) 1314	3	2	do-we-ṇạ-qe	uncertain	https://damos.hf.uio.no/5042
+DO-WO	2	0	1	KN Uf(3) 983	2	2	]do-wo	break	https://damos.hf.uio.no/900
+DU-AROM-A	3	1	0	HT15	2	1	DU-AROM-A	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DU-JU	2	1	0	ZA22	7	1	DU-JU	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DU-KA	2	1	0	MI2	3	1	DU-KA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DU-KO-SO	3	0	1	PY Jn(1) 431	22	9	du-ko-so[	break	https://damos.hf.uio.no/4686
+DU-MA-I-NA	4	1	0	HT123+124b	10	1	DU-MA-I-NA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DU-MA-TI	3	0	1	PY On(-) 300	8	4	]du-ma-ti	break	https://damos.hf.uio.no/4893
+DU-MI-TA-TI-RA2	5	1	0	TROZg2	1	1	DU-MI-TA-TI-RA₂	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DU-NE-MI	3	1	0	HT127a	2	1	DU-NE-MI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DU-PI-TE-WA	4	1	0	MA10b	1	1	DU-PI-TE-WA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DU-RA	2	1	0	MA2a	1	1	DU-RA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DU-RE-ZA	3	1	0	KH20	5	1	DU-RE-ZA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DU-RI-TE	3	1	0	HT4	3	1	DU-RI-TE	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DU-RO	2	0	1	KN Dd(-) 1193	2	2	]du-ro	break	https://damos.hf.uio.no/1099
+DU-RU	2	0	2	KN As(2) 1516	1	2	]ḍụ-ru	break,uncertain	https://damos.hf.uio.no/1352
+DU-RU-WI	3	1	0	HT25a	10	1	DU-RU-WI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DU-RU-WO-QO	4	0	1	PY Un(2) 853	14	5	]ḍụ-ru-wo-qo	break,uncertain	https://damos.hf.uio.no/5013
+DU-TU-WA	3	0	1	KN Ap(1) 639	24	2	]ḍụ-tu-wa	break,uncertain	https://damos.hf.uio.no/582
+DU-WA-TO	3	1	0	KNZa10	2	5	DU-WA-TO	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+DU-WI-JA	3	0	1	KN Ak(3) 830	1	2	]du-wi-ja	break	https://damos.hf.uio.no/763
+DU-WO-PE	3	0	1	KN Xd(-) 7780	1	1	]du-wo-pe[	break	https://damos.hf.uio.no/2644
+E-DA-E	3	0	1	KN Vs(2) 958	2	5	e-da-ẹ[	break,uncertain	https://damos.hf.uio.no/883
+E-DE	2	0	1	PY La(1) 622	1	6	e-ḍẹ[	break,uncertain	https://damos.hf.uio.no/4706
+E-I-JA-SI	4	0	1	KN Bk(-) 804	3	2	]e-i-ja-si	break	https://damos.hf.uio.no/737
+E-KA	2	1	0	PE1	4	1	E-KA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+E-KA-NO	3	0	1	PY Jn(1) 725	2	6	]e-ka-no	break	https://damos.hf.uio.no/4694
+E-KE-PI	3	0	1	KN Wb(-) 5131	1	2	]ẹ-ke-p̣ị[	break,uncertain	https://damos.hf.uio.no/1651
+E-KE-RI-JO-NA	5	0	1	PY Vn(-) 851	2	2	]e-ke-ri-jo-na	break	https://damos.hf.uio.no/5038
+E-KI-NO-JO	4	0	1	PY An(3) 661	1	2	e-ḳị-no-jo	uncertain	https://damos.hf.uio.no/4356
+E-KI-SI-JA	4	0	3	KN Ga(5) 1533	1	1	e-]ki-si-ja	break	https://damos.hf.uio.no/1366
+E-KO-SO-WO-KO	5	0	1	KN Xd(-) 299	1	1	e-ko-so-wo-ko[	break	https://damos.hf.uio.no/281
+E-KU-RU	3	1	0	ZA11a	4	1	E-KU-RU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+E-MI	2	1	0	ZA1b	1	1	E-MI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+E-MI-JO-NO-I	5	0	2	TH Gp(-) 129	2	2	e-mi-jo-no-i[	break	https://damos.hf.uio.no/5377
+E-MI-TO	3	0	1	KN Am(2) 821	1	9	ẹ-mi-to	uncertain	https://damos.hf.uio.no/754
+E-NA-I	3	0	1	KN Sc(3) 7596	1	1	e-na-i[	break	https://damos.hf.uio.no/2519
+E-NA-I-JO	4	0	1	KN Xd(-) 302	1	1	e-na-i-jo[	break	https://damos.hf.uio.no/284
+E-NA-PO-NA	4	0	1	KN Od(1) 681	1	2	'e-na-po-na	raised	https://damos.hf.uio.no/618
+E-NA-RI-PO-TO	5	0	1	KN Sg(-) 884	1	1	]e-na-ri-po-to	break	https://damos.hf.uio.no/815
+E-NE-O	3	0	1	KN As(1) 608	7	5	]e-ne-o	break	https://damos.hf.uio.no/555
+E-NE-RE-JA	4	0	1	KN Ak(1) 638	1	2	'e-ne-re-ja['	break,raised	https://damos.hf.uio.no/581
+E-NI-DA	3	0	1	HV X-(-) 4	1	2	e-ni-ḍạ[	break,uncertain	https://damos.hf.uio.no/5884
+E-O-TE	3	0	1	PY An(3) 614	5	3	]e-o-ṭẹ[	break,uncertain	https://damos.hf.uio.no/4351
+E-PA-TA	3	0	1	PY Jn(1) 927	6	7	e-pa-ta[	break	https://damos.hf.uio.no/4701
+E-PE	2	0	1	PY Xa(-) 1090	1	1	]e-pe[	break	https://damos.hf.uio.no/5102
+E-PI-JA-TA-NI-JA	6	0	1	PY Ad(-) 289	1	1	]e-pi-ja-ta-ni-ja⌞	break,editorial	https://damos.hf.uio.no/4266
+E-PI-KE-TO	4	0	1	KN E-(1) 8122	1	1	]e-pi-ke-to	break	https://damos.hf.uio.no/2844
+E-PI-NI-JA	4	0	1	TH Fq(-) 229	12	5	e-pi-ṇị-ja	uncertain	https://damos.hf.uio.no/5239
+E-PI-RO-PA-JA	5	0	1	KN L-(-) 696	1	6	]e-pi-ro-pa-ja	break	https://damos.hf.uio.no/633
+E-PI-TA	3	0	1	KN Xd(-) 318	1	1	]e-pi-ta	break	https://damos.hf.uio.no/299
+E-PI-WE-TI-RI-JO	6	0	1	PY Ea(-) 52	2	4	e-pi-we-ti-ri-j̣ọ⌞	uncertain,editorial	https://damos.hf.uio.no/4414
+E-PO-ME-NE-U	5	0	1	PY Nn(-) 831	8	2	e-po-me-ne-ụ[	break,uncertain	https://damos.hf.uio.no/4889
+E-PO-WO-KE	4	0	1	PY Vn(-) 46	9	2	e-p̣ọ-wo-ke	uncertain	https://damos.hf.uio.no/5034
+E-QA	2	0	1	PY Cn(1) 436	8	2	e-qa[	break	https://damos.hf.uio.no/4387
+E-QA-JO	3	0	1	KN Db(-) 5310	2	2	e-q̣ạ-jo	uncertain	https://damos.hf.uio.no/1759
+E-QA-NA-QE	4	0	1	PY Ua(-) 158	1	6	e-qa-na-qe[	break	https://damos.hf.uio.no/4990
+E-QE-QI	3	0	1	DIM Zh(-) 1	1	1	e-qe-qi[	break	https://damos.hf.uio.no/5879
+E-QE-RA-WO	4	0	1	KN Bk(-) 5025	3	2	]ẹ-qe-ra-wo⌞	break,uncertain,editorial	https://damos.hf.uio.no/1577
+E-QO-ME-NE	4	0	1	PY Fr(5) 1338	1	2	e-qo-me-ne[	break	https://damos.hf.uio.no/4674
+E-RA-WA	3	0	1	KN F-(2) 841	6	6	e-ra-wa[	break	https://damos.hf.uio.no/774
+E-RE	2	0	3	PY Ad(-) 697	1	2	e-re[	break	https://damos.hf.uio.no/4302
+E-RE-DWO-E	4	0	2	KN As(1) 604	1	3	e-re-dwo-ẹ	uncertain	https://damos.hf.uio.no/552
+E-RE-KE	3	0	1	KN Bk(-) 801	3	4	e-re-ke[	break	https://damos.hf.uio.no/734
+E-RE-PA-RO	4	0	1	KN Ce(-) 144	2	2	e-re-pa-ṛọ	uncertain	https://damos.hf.uio.no/138
+E-RE-TE-RI-JA	5	0	1	PY Pa(-) 889	1	5	ẹ-re-te-ri-ja	uncertain	https://damos.hf.uio.no/4898
+E-RE-U	3	0	2	PY Na(1) 1357	4	6	e-re-u[	break	https://damos.hf.uio.no/4890
+E-RE-U-TE	4	0	3	KN As(-) 4493	1	6	e-re-u-ṭẹ[	break,uncertain	https://damos.hf.uio.no/1559
+E-RI	2	0	2	KN Nc(-) 8187	2	1	]ẹ-ri[	break,uncertain	https://damos.hf.uio.no/2892
+E-RI-KO	3	0	3	KN Bk(-) 5026	2	2	]e-ri-ko[	break	https://damos.hf.uio.no/1578
+E-RI-MA-SI-JO	5	0	1	PY Pa(-) 49	1	3	e-ri-ma-si-j̣ọ	uncertain	https://damos.hf.uio.no/4895
+E-RI-NU-WE	4	0	1	KN V-(-) 52	4	1	⟦e-ri-nu-we	erasure	https://damos.hf.uio.no/49
+E-RI-RA-I	4	0	1	KN Xd(-) 327	1	1	e-ri-ra-ị[	break,uncertain	https://damos.hf.uio.no/308
+E-RI-TA-RI-JO	5	0	1	KN Xd(-) 304	1	1	]e-ri-ta-ri-jo[	break	https://damos.hf.uio.no/286
+E-RI-TI-QI	4	0	1	KN Bk(-) 802	4	2	e-ri-ti-qi[	break	https://damos.hf.uio.no/735
+E-RU-SA-MO	4	0	1	KN Fh(-) 998	1	1	e-ru-sa-ṃọ[	break,uncertain	https://damos.hf.uio.no/914
+E-RU-TI-RI-JO	5	0	1	KN Vc(1) 297	1	1	e-ru-ti-ri-j̣ọ[	break,uncertain	https://damos.hf.uio.no/279
+E-SA-PA-KE-ME-NA	6	0	1	KN L-(-) 7375	1	4	e-sa-pa-ke-ṃẹ[-na	break,uncertain	https://damos.hf.uio.no/2343
+E-SE	2	0	1	KN X-(-) 9540	1	1	e-se[	break	https://damos.hf.uio.no/3793
+E-TA	2	0	1	KN L-(2) 7857	1	3	e-ta[	break	https://damos.hf.uio.no/2700
+E-TA-WO-JO	4	0	1	PY Cn(1) 491	7	4	e-ṭạ-wo-jo	uncertain	https://damos.hf.uio.no/4393
+E-TA-WO-NE	4	0	5	KN Ld(1) 5607	2	2	e-]ta-wo-ne	break	https://damos.hf.uio.no/1915
+E-TA2-QE	3	1	0	PHWg45	1	1	E-TA₂-QE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+E-TE-JA	3	0	1	KN Fh(-) 359	2	4	e-te-j̣ạ[	break,uncertain	https://damos.hf.uio.no/340
+E-TE-RE-RO	4	0	1	PY Cn(5) 600	4	6	e-te-re-ṛọ	uncertain	https://damos.hf.uio.no/4397
+E-TE-RE-U	4	0	1	PY An(5) 435	2	4	e-te-ṛẹ-ụ[	break,uncertain	https://damos.hf.uio.no/4346
+E-TI-RI-JA	4	0	1	PY Vn(-) 851	9	5	e-ṭị-ri-ja	uncertain	https://damos.hf.uio.no/5038
+E-U	2	0	2	KN Xd(-) 7654	1	1	]e-u[	break	https://damos.hf.uio.no/2556
+E-U-KA-RI	4	0	1	KN Bk(-) 802	3	2	e-u-ka-ri[	break	https://damos.hf.uio.no/735
+E-U-KO	3	0	1	KN V-(3) 8514	1	3	e-u-ko[	break	https://damos.hf.uio.no/3095
+E-U-KO-ME	4	0	1	KN F-(1) 153	4	8	e-u-ko-me[	break	https://damos.hf.uio.no/146
+E-U-NO	3	0	1	KN X-(-) 9313	3	6	]ẹ-ụ-no[	break,uncertain	https://damos.hf.uio.no/3602
+E-U-O-MO	4	0	1	KN Vc(5) 127	1	1	e-u-o-mo[	break	https://damos.hf.uio.no/123
+E-U-RO-TO-QO	5	0	1	PY Jn(1) 478	10	2	e-u-ṛọ-ṭọ-qo	uncertain	https://damos.hf.uio.no/4687
+E-U-RU-PO-TO-RE-MO-JO	8	0	1	PY Fn(2) 324	26	2	ẹ-ụ-ru-po-to-re-mo-jo	uncertain	https://damos.hf.uio.no/4612
+E-WA	2	0	1	KN Sc(6) 9127	1	1	e-wa[	break	https://damos.hf.uio.no/3427
+E-WE	2	0	1	PY Un(-) 1426	2	2	]e-we	break	https://damos.hf.uio.no/5023
+E-WE-DA-SI	4	0	1	PY Na(1) 104	1	4	e-we-da-si[	break	https://damos.hf.uio.no/4788
+E-WE-O-SI	4	0	1	KN X-(-) 8112	3	2	]e-we-o-ṣị[	break,uncertain	https://damos.hf.uio.no/2840
+E-WE-WA	3	0	1	KN Xd(-) 313	1	1	e-we-wa[	break	https://damos.hf.uio.no/295
+E-WE-ZA-NO	4	0	1	PY An(-) 1281	7	3	]e-we-za-no	break	https://damos.hf.uio.no/4361
+E-WI-TA	3	0	1	KN Bk(-) 805	2	8	e-wi-ṭạ[	break,uncertain	https://damos.hf.uio.no/738
+E-WI-TO-WO	4	0	1	KN Bk(-) 806	8	2	]e-wi-to-wo	break	https://damos.hf.uio.no/739
+E-WO	2	0	1	KN Sc(4) 8271	1	1	e-wo[	break	https://damos.hf.uio.no/2939
+E-WO-TA-O	4	0	1	PY Cn(3) 314	1	2	]ẹ-wo-ta-o	break,uncertain	https://damos.hf.uio.no/4384
+GRA-PA3	2	1	0	HT93a	1	3	GRA-PA₃	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+GRA-TI-E	3	1	0	PEWs	1	1	GRA-TI-E	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-DA-WO	3	0	1	KN Xd(-) 332	1	3	i-da-wo[	break	https://damos.hf.uio.no/313
+I-DE	2	1	0	ZA11b	4	1	I-DE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-DI	2	1	0	IOZa14	1	3	I-DI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-DO-ME-NI-JO	5	0	1	PY Gn(-) 428	5	6	i-ḍọ-me-ni-jo	uncertain	https://damos.hf.uio.no/4677
+I-JA-NI	3	0	1	KN Ai(4) 9480	1	1	]ị-j̣ạ-ṇị[	break,uncertain	https://damos.hf.uio.no/3748
+I-JA-PA	3	1	0	IOZa5	1	3	I-JA-PA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-JA-RE-DI-JA	5	1	0	IOZa5	1	1	I-JA-RE-DI-JA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-JA-WO-NE	4	0	2	KN B-(2) 164	5	2	i-j̣ạ-wo-ne[	break,uncertain	https://damos.hf.uio.no/155
+I-JE-RE	3	0	1	PY Jn(1) 431	25	3	i-j̣ẹ-re[	break,uncertain	https://damos.hf.uio.no/4686
+I-JE-TO	3	0	1	TH Gp(-) 313	1	3	ị-j̣ẹ-ṭọ	uncertain	https://damos.hf.uio.no/5419
+I-KE-TA	3	0	1	KN Bk(-) 799	8	5	i-ke-ta⌞	editorial	https://damos.hf.uio.no/732
+I-KI	2	1	0	HT49b	3	1	I-KI	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-KI-RA	3	1	0	HT25a	11	1	I-KI-RA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-KI-RU-QE	4	1	0	THEZg16	1	2	I-KI-RU-QE	unlocated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-KU-PA3-NA-TU-NA-TE	7	1	0	APZa2	1	5	I-KU-PA₃-NA-TU-NA-TE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-KU-PI	3	1	0	KH18	4	1	I-KU-PI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-KU-TO	3	0	1	MY Oi(-) 705	1	2	ị-ku-to	uncertain	https://damos.hf.uio.no/5613
+I-MA	2	1	0	ZA6b	8	1	I-MA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-MI-SA-RA	4	1	0	HT27a	6	1	I-MI-SA-RA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-NA-I-DA	4	1	0	IOZa11	2	3	I-NA-I-DA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-NA-JA-RE-TA	5	1	0	APZa2	2	3	I-NA-JA-RE-TA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-NA-PI	3	0	1	PY An(-) 5	8	2	⟦i-na-pi	erasure	https://damos.hf.uio.no/4324
+I-NA-TA-I-ZU-DI-SI-KA	8	1	0	IOZa6	1	3	I-NA-TA-I-ZU-DI-SI-KA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-NO	2	0	1	PY Mn(2) 1368	4	3	⌟i-no[	break,editorial	https://damos.hf.uio.no/4773
+I-OLIV	2	1	0	ZA11b	3	1	I-OLIV	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-PA-SA-JA	4	1	0	KH10	5	1	I-PA-SA-JA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-PE-ME-DE-JA	5	0	1	PY Tn(-) 316	20	2	i-pe-me-ḍẹ-ja	uncertain	https://damos.hf.uio.no/4985
+I-PE-NE-O	4	0	1	PY Xa(-) 1419	4	2	i-pe-ne-o[	break	https://damos.hf.uio.no/5116
+I-PI	2	1	1	PKZa8	3	1	I-PI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-PO-QA	3	0	1	KN Gv(-) 862	3	2	']ị-po-qa'	break,uncertain,raised	https://damos.hf.uio.no/795
+I-PU-MA	3	0	1	PY Un(4) 1319	1	2	]i-p̣ụ-ma	break,uncertain	https://damos.hf.uio.no/5018
+I-QE	2	0	1	PY Fn(1) 837	9	2	i-qe[	break	https://damos.hf.uio.no/4613
+I-QE-RI	3	0	1	PY Xn(-) 1254	1	2	ị-q̣ẹ-ṛị[	break,uncertain	https://damos.hf.uio.no/5167
+I-QO-NA-TO-MO	5	0	1	PY Eq(-) 146	11	6	ị-q̣ọ-na-to-mo	uncertain	https://damos.hf.uio.no/4582
+I-QO-PO	3	0	2	TH Fq(-) 169	7	5	ị-q̣ọ-p̣ọ[	break,uncertain	https://damos.hf.uio.no/5224
+I-QO-PO-QO	4	0	2	TH Fq(-) 198	4	2	]ị-qo-po-qo	break,uncertain	https://damos.hf.uio.no/5230
+I-RE-WE	3	0	1	PY Un(1) 616	7	2	ị-ṛẹ-ẉẹ[	break,uncertain	https://damos.hf.uio.no/5011
+I-RU	2	0	2	TH Z-(-) 866	1	1	ị-ṛụ	uncertain	https://damos.hf.uio.no/5778
+I-SA-MA-TA	4	0	1	PY Cn(6) 200	2	2	i-sa-ma[-]ṭạ	break,uncertain	https://damos.hf.uio.no/5094
+I-SA-RI-KE	4	1	0	PH54	1	1	I-SA-RI-KE	unlocated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-SE	2	2	0	ZA6a	4	1	I-SE	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-SE-RE	3	0	1	KN Xd(-) 7675	1	1	]i-se-ṛẹ[	break,uncertain	https://damos.hf.uio.no/2572
+I-SI	2	2	0	KH9	5	1	I-SI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-SO	2	0	1	KN Dh(2) 7231	1	1	]ị-so	break,uncertain	https://damos.hf.uio.no/2256
+I-TA	2	0	2	KN Vc(6) 7943	1	1	i-ta[	break	https://damos.hf.uio.no/2751
+I-TA-NO	3	0	2	KN Ap(-) 769	1	2	]ị-ta-no	break,uncertain	https://damos.hf.uio.no/702
+I-TA2	2	0	1	KN Am(1) 597	1	2	]ị-ta2	break,uncertain	https://damos.hf.uio.no/545
+I-TE-WE	3	0	1	PY Un(4) 1322	4	2	ị-ṭẹ-ẉẹ	uncertain	https://damos.hf.uio.no/5021
+I-TI	2	2	0	HT25b	4	3	I-TI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-TI-NU-RI	4	0	1	KN Dq(1) 439	2	2	i-ti-nu-ṛị	uncertain	https://damos.hf.uio.no/407
+I-TI-TI-KU-NI	5	1	0	HT96a	1	1	I-TI-TI-KU-NI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-TO-MA	3	0	2	KN V-(2) 60	5	4	i-to-ma[	break	https://damos.hf.uio.no/57
+I-WA-JA	3	1	0	KNZe44	1	1	I-WA-JA	excluded,internal	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+I-WE	2	0	2	KN Ce(-) 283	3	1	⟦i-ẉẹ⟧[	erasure,break,uncertain	https://damos.hf.uio.no/266
+I-ZA	2	1	0	KH94	4	1	I-ZA	excluded,internal	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-DA-SU	3	1	0	KH74	1	3	JA-DA-SU	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-DE	2	0	1	TH Gp(-) 153	1	2	]j̣ạ-de	break,uncertain	https://damos.hf.uio.no/5384
+JA-DI-KI-TE-TE-DU-PU2-RE	8	1	0	PKZa15	1	1	JA-DI-KI-TE-TE-DU-PU₂-RE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-DI-WI	3	1	0	KNZb35	1	1	JA-DI-WI	excluded,internal	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-DO	2	0	1	KN Ga(1) 680	2	2	]ja-do	break	https://damos.hf.uio.no/617
+JA-I-NWA-ZA	4	1	0	SYZa4	1	3	JA-I-NWA-ZA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-JA	2	2	0	PKZa18	1	5	JA-JA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-KI	2	1	0	ZA26a	3	1	JA-KI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-KI-PA3	3	1	0	PH28a	3	1	JA-KI-PA₃	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-KO	2	0	1	KN X-(-) 9894	1	1	]j̣ạ-ḳọ[	break,uncertain	https://damos.hf.uio.no/4097
+JA-MA-TA-RO	4	0	1	KN V-(3) 655	2	11	ja-ma-ta-ro[	break	https://damos.hf.uio.no/596
+JA-MA-U-TI	4	1	0	MA2c	2	1	JA-MA-U-TI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-MI-NU	3	0	1	KN Ap(1) 5547	1	2	]ja-mi-nu	break	https://damos.hf.uio.no/1878
+JA-MU-TA	3	0	1	KN Ap(1) 639	7	5	]ja-mu-ṭạ	break,uncertain	https://damos.hf.uio.no/582
+JA-NA-DE	3	0	1	PY Fr(2) 1211	1	1	]j̣ạ-na-de	break,uncertain	https://damos.hf.uio.no/4639
+JA-NA-TI	3	0	1	KN F-(1) 8139	1	1	ja-na-ti[	break	https://damos.hf.uio.no/2859
+JA-NO	2	0	1	MY Z-(-) 205	1	1	]j̣ạ-ṇọ[	break,uncertain	https://damos.hf.uio.no/5737
+JA-PA	2	1	0	ZA4a	7	1	JA-PA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-PA-QA	3	1	0	PKZa12	4	6	JA-PA-QA	part	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-PA-RA-JA-SE	5	1	0	SYZa9	1	1	JA-PA-RA-JA-SE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-PI	2	1	0	ARKH3b	1	1	JA-PI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-PO	2	0	1	KN V-(3) 655	3	4	ja-p̣ọ	uncertain	https://damos.hf.uio.no/596
+JA-PU2-WI-JA	4	0	1	KN Lc(1) 541	2	2	]ja-pu2-wi-ja	break	https://damos.hf.uio.no/496
+JA-PU2-WI-JA-QE	5	0	1	KN F-(-) 820	2	2	ja-]pu2-wi-ja-qe	break	https://damos.hf.uio.no/753
+JA-QE	2	1	0	KNZa17	1	1	JA-QE	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-RA	2	1	0	KNWc30	1	1	JA-RA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-RE	2	1	0	ARKH1b	2	1	JA-RE	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-RO	2	0	2	KN Vs(1) 5872	2	2	]ja-ro	break	https://damos.hf.uio.no/2037
+JA-RU-MA-NE	4	1	0	PH7a	4	1	JA-RU-MA-NE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-SA	2	4	0	IOZa12	1	3	JA-SA	part	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-SA-JA	3	1	0	KNZg55	1	1	JA-SA-JA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-SA-MU	3	1	0	ZA15a	8	1	JA-SA-MU	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-SA-NO	3	0	1	KN As(2) 1516	4	14	j̣ạ-sa-no	uncertain	https://damos.hf.uio.no/1352
+JA-SA-RA-A-NA-NE	6	1	0	KNZc7	2	1	JA-SA-RA-A-NA-NE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-SA-SA	3	1	0	PKZa14	2	3	JA-SA-SA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-SA-SA-RA	4	1	0	IOZa16	1	3	JA-SA-SA-RA	part	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-SA-SA-RA-MA	5	1	0	KNZa10	1	3	JA-SA-SA-RA-MA	part	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-SA-U-NA-KA-NA-SI	7	1	0	PKZa8	2	1	JA-SA-U-NA-KA-NA-SI	excluded,internal	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-SE	2	0	1	KN Dv(-) 8716	2	2	]j̣ạ-ṣẹ	break,uncertain	https://damos.hf.uio.no/3224
+JA-SI-DA-RA	4	1	0	PH7a	5	1	JA-SI-DA-RA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-SI-E	3	1	0	KEZb4	1	2	JA-SI-E	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-SO-RO	3	0	5	TH Fq(-) 118	2	2	ja-]so-ro	break	https://damos.hf.uio.no/5211
+JA-SU	2	1	0	KN32b	5	1	JA-SU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-SU-MA-TU-OLIV	5	1	0	SYZa2	1	3	JA-SU-MA-TU-OLIV	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-TI	2	0	1	TI Z-(-) 49	1	1	]j̣ạ-ṭị[	break,uncertain	https://damos.hf.uio.no/5863
+JA-TI-KO	3	0	1	TI Z-(-) 38	1	1	]j̣ạ-ṭị-ḳọ[	break,uncertain	https://damos.hf.uio.no/5858
+JA-TI-TU-KU	4	1	0	LAZb1(bis)	1	1	JA-TI-TU-KU	alternative	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-TO	2	0	1	KN Ai(3) 7745	1	2	]j̣ạ-to	break,uncertain	https://damos.hf.uio.no/2617
+JA-TO-JA	3	1	0	ZA4a	5	1	JA-TO-JA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-U-PA-MA-I-DA	6	1	0	PKZa9	2	1	JA-U-PA-MA-I-DA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-WA	2	1	0	KNZa18	1	8	JA-WA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-WA-PA3	3	1	0	SYZa5	1	3	JA-WA-PA₃	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-WA-PI	3	1	0	PEZb7	2	1	JA-WA-PI	different	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-WE-JO	3	0	2	KN C-(-) 5730	2	2	]ja-we-jo	break	https://damos.hf.uio.no/1971
+JA-WI	2	1	0	ZA14	8	1	JA-WI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JA-WO	2	0	1	KN X-(-) 9895	2	2	]j̣ạ-ẉọ[	break,uncertain	https://damos.hf.uio.no/4098
+JE-NE	2	0	1	KN R-(-) 1562	1	1	]je-ne	break	https://damos.hf.uio.no/1392
+JE-RA	2	0	1	KN X-(-) 9255	2	2	]j̣ẹ-ṛạ[	break,uncertain	https://damos.hf.uio.no/3550
+JE-TA-NA	3	1	0	HTWa1020	3	1	JE-TA-NA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JE-U	2	0	1	KN Xd(-) 8775	6	1	]j̣ẹ-ụ[	break,uncertain	https://damos.hf.uio.no/3274
+JE-U-PI	3	0	1	TH Uq(-) 434	9	4	]je-u-pi	break	https://damos.hf.uio.no/5914
+JE-WA	2	0	1	KN Sc(6) 5969	1	1	]je-wa	break	https://damos.hf.uio.no/2089
+JE-WE	2	0	1	KN Fh(-) 9076	1	1	]j̣ẹ-ẉẹ[	break,uncertain	https://damos.hf.uio.no/3388
+JO-DU-MI	3	0	1	KN L-(-) 696	3	2	]j̣ọ-du-mi	break,uncertain	https://damos.hf.uio.no/633
+JO-E	2	0	2	KN Ak(2) 7012	3	4	]j̣ọ-e	break,uncertain	https://damos.hf.uio.no/2140
+JO-I	2	0	2	PY Fr(1) 1245	2	2	]jo-i	break	https://damos.hf.uio.no/4670
+JO-JO	2	0	3	KN Ak(4) 7827	1	1	]j̣ọ-jo	break,uncertain	https://damos.hf.uio.no/2683
+JO-QE	2	0	1	TI Cb(-) 4	2	2	]j̣ọ-qe	break,uncertain	https://damos.hf.uio.no/5643
+JO-QI	2	0	1	PY Vn(-) 1314	2	2	j̣ọ-qi	uncertain	https://damos.hf.uio.no/5042
+JO-RO	2	0	1	KN Df(-) 5406	2	2	]jo-ṛọ	break,uncertain	https://damos.hf.uio.no/1792
+JO-SI	2	0	1	KN Bk(-) 799	3	2	]j̣ọ-si	break,uncertain	https://damos.hf.uio.no/732
+JO-TE	2	0	2	KN C-(2) 912	10	4	]jo-ṭẹ[	break,uncertain	https://damos.hf.uio.no/843
+JO-ZO	2	0	1	KN Np(2) 855	1	1	]jo-zo	break	https://damos.hf.uio.no/788
+JU-KU-NA-PA-KU-NU-U-I-ZU	9	1	0	KNZc6	3	1	JU-KU-NA-PA-KU-NU-U-I-ZU	excluded,internal	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+JU-RA	2	1	0	HT80	2	1	JU-RA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KA-A-KI-RI	4	0	1	PY Mb(1) 1432	1	1	]ḳạ-a-ki-ri[	break,uncertain	https://damos.hf.uio.no/4764
+KA-A-SI-TE	4	1	0	THEZb13	1	3	KA-A-SI-TE	excluded,internal	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KA-DA-PO	3	0	1	PY Xa(-) 400	1	1	ka-ḍạ-po	uncertain	https://damos.hf.uio.no/5095
+KA-DA-RA-SO	4	0	1	KN F-(-) 452	1	2	]ka-da-ra-so	break	https://damos.hf.uio.no/420
+KA-DE	2	0	2	KN Xd(5) 8277	2	1	]ka-de[	break	https://damos.hf.uio.no/2944
+KA-DI-JA	3	0	1	KN Vc(6) 9128	1	1	ka-di-ja[	break	https://damos.hf.uio.no/3428
+KA-DI-TI-JA	4	0	2	KN Vf(-) 1003	2	2	]ka-di-ti-ja	break	https://damos.hf.uio.no/918
+KA-I-KA	3	1	0	KNWc3	1	1	KA-I-KA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KA-JA	2	0	1	PY Vn(-) 1314	4	5	ḳạ-ja	uncertain	https://damos.hf.uio.no/5042
+KA-JE	2	1	0	KN22a	2	1	KA-JE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KA-KI	2	2	0	HT37	2	1	KA-KI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KA-MA-O	3	0	2	KN C-(-) 7059	1	2	]ka-ma-o	break	https://damos.hf.uio.no/2173
+KA-MU-KO-TO	4	0	1	KN V-(4) 831	2	2	]ka-mu-ko-to	break	https://damos.hf.uio.no/764
+KA-NA-PE	3	0	1	MY Oe(-) 119	2	2	ka-na-p̣ẹ[	break,uncertain	https://damos.hf.uio.no/5593
+KA-NA-PO	3	0	1	KN Vs(1) 5536	3	2	]ka-na-po	break	https://damos.hf.uio.no/1869
+KA-NE	2	1	1	ARKH3a	1	1	KA-NE	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KA-NE-JA	3	0	1	PY Ub(1) 1318	2	8	ka-ne-ja⌞	editorial	https://damos.hf.uio.no/4999
+KA-NE-JO	3	0	1	TH Fq(-) 254	3	7	ḳạ-ne-jo	uncertain	https://damos.hf.uio.no/5252
+KA-NI	2	0	1	PY Xn(-) 1071	3	2	]ka-ni[	break	https://damos.hf.uio.no/5143
+KA-PA-RA2-DO	4	0	1	PY Ad(-) 679	1	2	ka-pa-ra2-do[	break	https://damos.hf.uio.no/4289
+KA-PA-RE	3	0	1	TH X-(-) 330	3	2	]ḳạ-p̣ạ-re[	break,uncertain	https://damos.hf.uio.no/5554
+KA-PA-SO	3	0	1	KN Ai(3) 966	2	5	ka-p̣ạ-so	uncertain	https://damos.hf.uio.no/887
+KA-PI	2	0	1	KH Z-(-) 36	1	1	]ḳạ-pi[	break,uncertain	https://damos.hf.uio.no/5714
+KA-PU2-SA-JO	4	0	1	KN X-(-) 1018	1	1	]ka-pu2-ṣạ-jo	break,uncertain	https://damos.hf.uio.no/928
+KA-QA	2	1	0	PK1	2	1	KA-QA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KA-RA	2	0	2	MY Ge(-) 603	1	3	]ka-ra	break	https://damos.hf.uio.no/5573
+KA-RA-E-I-JO	5	0	1	KN Fp(2) 354	1	2	]ka-ra-e-i-jo	break	https://damos.hf.uio.no/335
+KA-RA-E-RI-JO-JO	6	0	2	KN Gg(1) 7369	1	2	ka-]ra-e-ri-jo-jo	break	https://damos.hf.uio.no/2339
+KA-RA-I-NO	4	0	1	KN Bk(-) 5028	2	2	]ka-ra-i-no	break	https://damos.hf.uio.no/1579
+KA-RA-TE-RA	4	0	1	MY Ue(-) 611	3	2	]ka-ra-te-ra	break	https://damos.hf.uio.no/5616
+KA-RA-TO	3	0	1	MY Ge(-) 605	2	7	ka-]ṛạ-to	break,uncertain	https://damos.hf.uio.no/5575
+KA-RA-WI-JA	4	0	3	TH Fq(-) 169	4	5	ka-ra-wi-ja[	break	https://damos.hf.uio.no/5224
+KA-RA2	2	1	0	HT139	4	1	KA-RA₂	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KA-RE	2	0	1	KN Xe(-) 8537	1	2	]ka-re	break	https://damos.hf.uio.no/3111
+KA-RE-U	3	0	1	PY Aq(-) 218	11	2	]ka-re-u	break	https://damos.hf.uio.no/4365
+KA-RO-NA	3	1	0	HT11a	2	1	KA-RO-NA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KA-RU-KA	3	0	1	KH Z-(-) 1	1	1	ka-ṛụ-ḳạ	uncertain	https://damos.hf.uio.no/5679
+KA-SA-TA	3	0	1	PY Mn(1) 162	7	2	]ka-sa-ṭạ	break,uncertain	https://damos.hf.uio.no/4770
+KA-SI-A-TE	4	1	0	KNZe45	1	1	KA-SI-A-TE	disputed	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KA-SI-DA	3	0	1	PY An(-) 207	18	2	]ka-si-da	break	https://damos.hf.uio.no/4336
+KA-TA	2	0	4	KN Dn(-) 5286	1	1	]ḳạ-ta	break,uncertain	https://damos.hf.uio.no/1749
+KA-TA-DO-QE	4	0	1	KN Da(-) 1091	4	4	ka-ta-ḍọ-qe	uncertain	https://damos.hf.uio.no/998
+KA-TA-MI-JO	4	0	1	KN C-(2) 911	12	4	ka-ta-mi-j̣ọ	uncertain	https://damos.hf.uio.no/842
+KA-TA-NI-JA	4	0	2	KN L-(-) 771	1	2	ḳạ-ta-ni-ja	uncertain	https://damos.hf.uio.no/704
+KA-TA-RA-PI	4	0	1	KN V-(2) 145	5	5	ḳạ-ta-ra-pi	uncertain	https://damos.hf.uio.no/139
+KA-TA-RE	3	1	0	KH41	2	1	KA-TA-RE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KA-TA2	2	0	1	KN Xg(-) 8197	1	1	]ka-ta2[	break	https://damos.hf.uio.no/2900
+KA-TA2-RO	3	0	1	KN As(1) 604	1	5	ka-ṭạ2-ṛọ	uncertain	https://damos.hf.uio.no/552
+KA-TE	2	0	1	PY Mb(1) 1402	1	1	]ka-te	break	https://damos.hf.uio.no/4758
+KA-TE-RI-JA	4	0	1	KN C-(-) 1561	1	2	]ka-te-ri-ja	break	https://damos.hf.uio.no/1391
+KA-TE-RO	3	0	1	KN Og(-) 5515	1	1	]̣ka-te-ro	break,uncertain	https://damos.hf.uio.no/1853
+KA-TI-JO	3	0	3	TH Fq(-) 132	4	2	]̣ka-ti-jo	break,uncertain	https://damos.hf.uio.no/5219
+KA-TU-RE-WI	4	0	1	KN X-(-) 1047	2	5	ka-tu-re-ẉị[	break,uncertain	https://damos.hf.uio.no/955
+KA-TU-RE-WI-JA-I	6	0	1	PY Ub(1) 1318	1	4	ka-tu-re-ẉị-ja-i	uncertain	https://damos.hf.uio.no/4999
+KA-TU-RO2	3	0	1	PY Ub(1) 1318	2	4	⌟ka-tu-ro2	editorial	https://damos.hf.uio.no/4999
+KA-U-JA	3	0	1	KN U-(-) 4478	6	4	ka-u-ja[	break	https://damos.hf.uio.no/1547
+KA-U-SO	3	0	1	PY Jn(1) 832	7	4	ka-u-ṣọ[	break,uncertain	https://damos.hf.uio.no/4697
+KA-U-TI-TA	4	0	1	PY An(7) 340	14	4	ka-u-ti-ṭạ	uncertain	https://damos.hf.uio.no/4343
+KA-WA-RO	3	0	1	KN De(-) 1287	2	2	]ka-wa-ro	break	https://damos.hf.uio.no/1186
+KA-WI	2	0	1	KN Xd(-) 86	1	1	ka-wi[	break	https://damos.hf.uio.no/82
+KA-WI-JA	3	0	1	KN Uf(1) 79	1	1	]ka-wi-ja	break	https://damos.hf.uio.no/75
+KA-WO	2	0	1	KN Sc(-) 7471	3	2	ḳạ-wo	uncertain	https://damos.hf.uio.no/2416
+KA-WO-NO	3	0	1	MY X-(-) 707	5	4	]ka-ẉọ-ṇọ[	break,uncertain	https://damos.hf.uio.no/5638
+KA-WO-TA-RA	4	0	1	PY Ad(-) 686	1	4	ka-wo-ta-ra[	break	https://damos.hf.uio.no/4295
+KE-DA-SI	3	0	1	PY Jn(1) 927	3	5	ke-da-si[	break	https://damos.hf.uio.no/4701
+KE-DO-JO-NO	4	0	1	PY Mb(1) 1365	1	1	]ke-do-jo-no[	break	https://damos.hf.uio.no/4742
+KE-DO-RO	3	0	1	KN X-(-) 721	1	1	]ke-do-ro[	break	https://damos.hf.uio.no/657
+KE-JA	2	0	2	KN Ak(1) 620	3	2	]ke-ja	break	https://damos.hf.uio.no/567
+KE-JU-MI	3	1	0	KNZa19	1	1	KE-JU-MI	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KE-KA-U-ME-NO	5	0	1	PY Ta(-) 641	2	28	ke-ka-u-me-ṇọ[	break,uncertain	https://damos.hf.uio.no/4972
+KE-KI-DO	3	0	1	PY Na(1) 848	2	2	]ḳẹ-ki-do	break,uncertain	https://damos.hf.uio.no/4852
+KE-KO-SI-JA	4	0	1	PY Na(1) 345	2	4	ḳẹ-ḳọ-si-ja	uncertain	https://damos.hf.uio.no/4808
+KE-KU-RO	3	0	2	KN Vc(5) 7656	1	1	ke-ku-ṛọ[	break,uncertain	https://damos.hf.uio.no/2558
+KE-ME	2	0	2	KN X-(-) 7580	1	1	ke-ṃẹ[	break,uncertain	https://damos.hf.uio.no/2506
+KE-ME-NO	3	0	2	KN Od(-) 666	2	2	]ḳẹ-me-no	break,uncertain	https://damos.hf.uio.no/603
+KE-MO	2	0	1	KN D-(-) 5954	2	1	]ḳẹ-mo	break,uncertain	https://damos.hf.uio.no/2080
+KE-NE	2	0	1	KN X-(-) 5522	1	1	ḳẹ-ṇẹ[	break,uncertain	https://damos.hf.uio.no/1858
+KE-NU	2	0	1	KN Sc(6) 7975	1	1	ke-nu[	break	https://damos.hf.uio.no/2771
+KE-PU2-JE-U	4	0	1	KN Vc(-) 7575	1	1	ke-pu2-j̣ẹ-u	uncertain	https://damos.hf.uio.no/2502
+KE-RA-ME-WI	4	0	1	MY Oe(-) 125	1	1	ke-ra-me-wi[	break	https://damos.hf.uio.no/5599
+KE-RA-NO-QE	4	0	1	KN Ch(-) 896	1	4	'ke-ra-no-qe'	raised	https://damos.hf.uio.no/827
+KE-RA2	2	0	1	PY Er(-) 880	1	2	]ke-ra2[	break	https://damos.hf.uio.no/4585
+KE-RE-NA-I	4	0	3	TH Fq(-) 126	4	5	ke-re-ṇạ-ị	uncertain	https://damos.hf.uio.no/5215
+KE-RE-TO	3	0	1	KN As(1) 607	5	3	ke-re-ṭọ[	break,uncertain	https://damos.hf.uio.no/554
+KE-RE-U-SO	4	0	1	TH Av(-) 106	3	2	]ke-re-u-so	break	https://damos.hf.uio.no/5204
+KE-RO-U-TE	4	0	2	KH X-(-) 8	1	1	ke-ro-u-te[	break	https://damos.hf.uio.no/6096
+KE-SE	2	0	1	TH Fq(-) 401	2	1	]ḳẹ-ṣẹ[	break,uncertain	https://damos.hf.uio.no/5330
+KE-SE-NI-WI-JO	5	0	1	PY Fr(1) 1231	2	2	ke-se-ni-wi-jo[	break	https://damos.hf.uio.no/4657
+KE-SI-JO	3	0	1	KN Xd(-) 335	1	1	]ke-si-jo	break	https://damos.hf.uio.no/316
+KE-SI-TE	3	1	0	KNZe49	1	1	KE-SI-TE	unlocated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KE-TI-RA-WO	4	0	1	KN V-(1) 7049	1	1	]ke-ti-ra-wo	break	https://damos.hf.uio.no/2167
+KE-TO-RI	3	0	1	KN Xd(-) 334	1	3	ke-to-ri[	break	https://damos.hf.uio.no/315
+KE-U	2	0	3	KN Dv(-) 8278	2	2	]ḳẹ-u	break,uncertain	https://damos.hf.uio.no/2945
+KE-WA	2	0	1	KN Xd(-) 7914	1	1	]ḳẹ-wa	break,uncertain	https://damos.hf.uio.no/2735
+KE-WA-O	3	0	1	PY Xa(3) 1337	1	2	]ḳẹ-wa-o	break,uncertain	https://damos.hf.uio.no/5107
+KE-WE	2	0	1	PY Fn(2) 324	5	3	]ke-we	break	https://damos.hf.uio.no/4612
+KE-WE-DA	3	0	1	KN As(1) 566	3	2	]ḳẹ-we-da	break,uncertain	https://damos.hf.uio.no/517
+KE-WO	2	0	1	KN Xd(-) 140	2	4	ke-wo[	break	https://damos.hf.uio.no/134
+KI-DA	2	1	0	HT27a	8	1	KI-DA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KI-JO-NE-WE	4	0	1	KN L-(-) 7408	2	2	]ḳị-jo-ne-we	break,uncertain	https://damos.hf.uio.no/2366
+KI-JO-QE-U	4	0	1	PY An(1) 172	3	2	]ki-jo-qe-u	break	https://damos.hf.uio.no/4333
+KI-KI-JO	3	0	1	KN Da(-) 1435	1	1	]ki-ki-jo	break	https://damos.hf.uio.no/1305
+KI-MA-RU	3	1	0	HT24a	1	2	KI-MA-RU	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KI-MA-TO	3	0	1	KN V-(3) 7620	2	2	]̣ki-ma-to	break,uncertain	https://damos.hf.uio.no/2536
+KI-MI-RA2	3	1	0	HT54a	4	1	KI-MI-RA₂	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KI-NE-U	3	0	1	KN As(1) 645	2	2	]ḳị-ne-u	break,uncertain	https://damos.hf.uio.no/587
+KI-NU	2	1	0	ARKH3a	8	1	KI-NU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KI-NU-WA	3	0	1	KN B-(1) 772	3	2	]ki-nu-wa	break	https://damos.hf.uio.no/705
+KI-RE-ZA	3	1	0	ZA1a	2	1	KI-RE-ZA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KI-RI-JO-DE	4	0	1	KN Fs(-) 26	1	2	]ki-ri-jo-de[	break	https://damos.hf.uio.no/26
+KI-RI-TE-WI-JA-PI	6	0	1	PY Un(-) 1426	7	2	]ki-ri-te-wi-ja-pi	break	https://damos.hf.uio.no/5023
+KI-SA	2	0	1	KN Dv(-) 1436	1	1	ki-sa[	break	https://damos.hf.uio.no/1306
+KI-SA-NE	3	1	0	KH6	4	1	KI-SA-NE	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KI-SA-QO	3	0	1	KN Dv(-) 5203	1	1	]ḳị-sa-qo[	break,uncertain	https://damos.hf.uio.no/1700
+KI-SI	2	0	1	KN X-(-) 7796	2	1	]ki-si[	break	https://damos.hf.uio.no/2658
+KI-SI-WI-JA-O	5	0	1	PY Ad(-) 675	1	2	⌟ki-si-wi-ja-o	editorial	https://damos.hf.uio.no/4285
+KI-SI-WI-JO	4	0	1	KN V-(2) 60	3	7	ki-si-wi-j̣ọ[	break,uncertain	https://damos.hf.uio.no/57
+KI-SI-WO	3	0	1	KN Vs(2) 1524	6	2	]ki-si-wo	break	https://damos.hf.uio.no/1360
+KI-SO	2	0	1	KN Da(-) 5576	2	2	]ki-so	break	https://damos.hf.uio.no/1896
+KI-TA	2	1	0	HT29	6	2	KI-TA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KI-TA-RO-KA-TA	5	0	1	PY Vn(-) 1339	2	5	ḳị-ta-ṛọ-ka-ṭạ	uncertain	https://damos.hf.uio.no/5043
+KI-TE	2	0	1	KN Uf(-) 432	7	4	ki-te[	break	https://damos.hf.uio.no/400
+KI-TI-JO	3	0	1	KN Vs(1) 652	2	2	]ki-ti-jo	break	https://damos.hf.uio.no/593
+KI-TI-SA	3	0	1	KN X-(-) 7753	1	1	]ki-ti-ṣạ[	break,uncertain	https://damos.hf.uio.no/2623
+KI-TI-TO	3	0	1	PY Na(1) 537	1	1	]ki-ti-to	break	https://damos.hf.uio.no/4833
+KI-TO-NI-JA	4	0	1	KN L-(-) 7514	2	2	]ki-to-ni-ja	break	https://damos.hf.uio.no/2452
+KI-TO-PI	3	0	1	KN Ld(2) 787	2	7	ki-to-pi[	break	https://damos.hf.uio.no/720
+KI-WA-RA	3	0	1	PY Vn(-) 1341	6	3	⌟ki-wa-ra	editorial	https://damos.hf.uio.no/5044
+KI-WA-RA-E-RU	5	0	1	PY Vn(-) 1341	2	4	ki-wa-ra-e-ṛụ	uncertain	https://damos.hf.uio.no/5044
+KI-WI-RI	3	0	1	PY La(1) 622	2	5	ki-wi-ṛị[	break,uncertain	https://damos.hf.uio.no/4706
+KI-WO-NA-DE	4	0	1	PY Vn(1) 48	4	4	ḳị-wo-na-de	uncertain	https://damos.hf.uio.no/5035
+KO-A-DU-WA	4	1	0	TY3a	16	1	KO-A-DU-WA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KO-DE-WA-O	4	0	1	TH Of(-) 26	2	8	ko-ḍẹ-wa-o	uncertain	https://damos.hf.uio.no/5425
+KO-E	2	1	0	KH7a	10	3	KO-E	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KO-I-RO	3	0	1	PY Eb(-) 862	1	2	ko-i-ṛọ	uncertain	https://damos.hf.uio.no/4513
+KO-JO	2	0	1	PY Vn(-) 851	18	2	]ko-jo[	break	https://damos.hf.uio.no/5038
+KO-KI	2	0	1	KN As(-) 4493	2	9	ko-ki[	break	https://damos.hf.uio.no/1559
+KO-KI-DA	3	0	2	KN Sd(-) 4403	1	9	'ko-ki-da	raised	https://damos.hf.uio.no/1482
+KO-KI-TE-JO	4	0	1	PY Na(1) 197	2	3	]ḳọ-ki-te-jo	break,uncertain	https://damos.hf.uio.no/4793
+KO-KO	2	0	1	KN As(1) 5605	2	3	ko-ko[	break	https://damos.hf.uio.no/1914
+KO-MA-RA	3	0	1	KN Xd(5) 186	1	1	ko-ma-ra[	break	https://damos.hf.uio.no/177
+KO-ME-NO	3	0	2	KN As(1) 608	5	2	]ko-me-no	break	https://damos.hf.uio.no/555
+KO-MU	2	1	0	ZAZb34	1	3	KO-MU	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KO-NI-JA	3	0	1	PY An(2) 615	4	2	ko-ni-j̣ạ	uncertain	https://damos.hf.uio.no/4352
+KO-O-KE-NE-I	5	0	1	MY Oi(-) 704	3	2	ko-o-ke-ne-ị	uncertain	https://damos.hf.uio.no/5612
+KO-PA-WI-JO	4	0	1	PY Fn(2) 324	28	2	ḳọ-pa-ẉị-jo	uncertain	https://damos.hf.uio.no/4612
+KO-PE-RE-WE	4	0	1	KN Fh(-) 5486	2	1	]ḳọ-pe-re-we	break,uncertain	https://damos.hf.uio.no/1834
+KO-PU	2	0	1	KN X-(-) 8267	1	3	ko-pu[	break	https://damos.hf.uio.no/2937
+KO-RI	2	0	2	KN Ga(4) 953	2	6	ko-ṛị[	break,uncertain	https://damos.hf.uio.no/881
+KO-RI-JA	3	0	1	KN Ga(1) 678	1	1	]ḳọ-ṛị-j̣ạ	break,uncertain	https://damos.hf.uio.no/615
+KO-RI-JO-DA-NA	5	0	1	PY Un(1) 616	5	2	ko-ṛị-j̣ọ-ḍạ-na	uncertain	https://damos.hf.uio.no/5011
+KO-RO-DU-WO	4	0	1	PY Na(1) 1041	2	2	ko-ro-ḍụ-wo	uncertain	https://damos.hf.uio.no/4873
+KO-RO-QE	3	0	1	TH Ft(-) 219	1	6	ko-ro-qe[	break	https://damos.hf.uio.no/5359
+KO-RO-WE-JA	4	0	1	KN X-(-) 1013	1	1	ko-ro-we-ja[	break	https://damos.hf.uio.no/925
+KO-RU-DA-PI-JO	5	0	1	PY Ae(1) 26	1	1	ko-ru-da-p̣ị-jo	uncertain	https://damos.hf.uio.no/4306
+KO-RU-WE-JA	4	0	1	KN L-(6) 472	1	1	]ko-ru-we-ja	break	https://damos.hf.uio.no/439
+KO-SA-I-TI	4	1	0	HT117a	16	1	KO-SA-I-TI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KO-SO-NI-JA	4	0	1	KN U-(-) 437	1	1	]ko-so-ni-ja	break	https://damos.hf.uio.no/405
+KO-SO-U-TO-QE	5	0	1	KN Ch(-) 900	1	1	']ḳọ-so-u-to-qe'	break,uncertain,raised	https://damos.hf.uio.no/831
+KO-TA	2	0	1	TH Gp(-) 210	5	3	ko-ṭạ	uncertain	https://damos.hf.uio.no/5408
+KO-TA-O	3	0	1	KN Dq(3) 7126	1	2	]ko-ta-o	break	https://damos.hf.uio.no/2216
+KO-TO-I-NA	4	0	3	KN Uf(3) 1022	1	2	ko-to-ị[-na	break,uncertain	https://damos.hf.uio.no/932
+KO-TO-NO-KO	4	0	1	PY Eb(-) 173	1	8	ko-to-no-ko[	break	https://damos.hf.uio.no/4480
+KO-TO-WA-PE	4	0	1	PY Jn(1) 601	7	2	ko-to-wa-p̣ẹ[	break,uncertain	https://damos.hf.uio.no/4688
+KO-TU-RO2-NE	4	0	1	PY Eb(-) 1347	1	10	ko-ṭụ-ro2-ne	uncertain	https://damos.hf.uio.no/4546
+KO-U-TA-PO	4	0	1	PY Ua(-) 1586	2	2	]ko-u-ta-p̣ọ[	break,uncertain	https://damos.hf.uio.no/6094
+KO-WE-JO	3	0	2	KN Dk(1) 925	1	1	]ko-we-jo	break	https://damos.hf.uio.no/854
+KO-WO-A	3	0	1	IK X-(-) 1	7	2	]ko-wo-a	break	https://damos.hf.uio.no/5886
+KU-DA-RA-RO	4	0	1	KN L-(-) 523	2	2	]ku-da-ra-ro	break	https://damos.hf.uio.no/479
+KU-DO-NI-JO	4	0	2	KN Gg(-) 711	5	1	]ku-do-ni-jo	break	https://damos.hf.uio.no/648
+KU-I-SO	3	0	1	KN Da(-) 5214	1	1	]ku-i-so	break	https://damos.hf.uio.no/1707
+KU-JA-NI	3	0	3	TH Z-(-) 844	1	1	ḳụ-j̣ạ-ni	uncertain	https://damos.hf.uio.no/5760
+KU-KA-RA-RE	4	0	1	KN Sc(6) 78	1	1	ku-ka-ra-ṛẹ[	break,uncertain	https://damos.hf.uio.no/74
+KU-KE-MO	3	0	1	KN Vs(1) 5946	2	3	ku-ke-ṃọ[	break,uncertain	https://damos.hf.uio.no/2076
+KU-KU-MO	3	0	1	KN Xg(-) 8204	1	2	]ku-ku-mo[	break	https://damos.hf.uio.no/2905
+KU-MA-RO	3	1	0	HT96a	8	1	KU-MA-RO	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KU-MA-SI	3	0	1	TH Fq(-) 137	3	2	]ḳụ-ma-si[	break,uncertain	https://damos.hf.uio.no/5222
+KU-MA-TO	3	0	1	KN V-(3) 7512	2	5	ku-ma-ṭọ[	break,uncertain	https://damos.hf.uio.no/2450
+KU-ME-TA	3	1	0	HT51b	1	1	KU-ME-TA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KU-MI-NO-JO	4	0	1	MY Ge(-) 602	4	4	ku-mi-no-j̣ọ[	break,uncertain	https://damos.hf.uio.no/5572
+KU-NA	2	0	1	KN X-(-) 9713	1	1	]ḳụ-ṇạ[	break,uncertain	https://damos.hf.uio.no/3945
+KU-NA-JE	3	0	1	KN X-(-) 9720	2	3	ku-na-j̣ẹ[	break,uncertain	https://damos.hf.uio.no/3951
+KU-NI	2	1	0	HT79+83	6	1	KU-NI	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KU-NO-O	3	0	1	KN C-(-) 954	2	2	]ḳụ-no-o	break,uncertain	https://damos.hf.uio.no/882
+KU-PA3	2	1	0	HT101	8	1	KU-PA₃	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KU-PI	2	1	0	ZA14	5	1	KU-PI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KU-PI-RI-JA	4	0	1	KN Od(1) 667	1	2	'ḳụ-pi-ri-j̣ạ'	uncertain,raised	https://damos.hf.uio.no/604
+KU-RE	2	2	1	HT39	5	1	KU-RE	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KU-RI-NA-ZE-JA	5	0	1	PY Fn(-) 187	7	2	ḳụ-ṛị-na-ze-ja	uncertain	https://damos.hf.uio.no/4611
+KU-RU-NI-TA	4	0	1	KN X-(-) 1525	1	2	]̣ku-ru-ni-ta	break,uncertain	https://damos.hf.uio.no/1361
+KU-RU-NO	3	0	1	KN As(1) 608	1	7	ḳụ-ṛụ-no[	break,uncertain	https://damos.hf.uio.no/555
+KU-RU-SO-NO	4	0	1	KN Lc(2) 504	2	2	]̣ku-ru-so-no	break,uncertain	https://damos.hf.uio.no/466
+KU-SU-A-TA-O	5	0	1	KN L-(-) 696	2	4	'ku-su-a-ta-o'	raised	https://damos.hf.uio.no/633
+KU-SU-A2	3	0	1	TH Fq(-) 278	4	3	ku-su-ạ2[	break,uncertain	https://damos.hf.uio.no/5263
+KU-SU-PA	3	0	1	PY Fr(3) 1201	1	1	ku-su-p̣ạ	uncertain	https://damos.hf.uio.no/4630
+KU-SU-PA-TA	4	0	1	KN Dp(-) 699	1	2	]ku-su-pa-ta	break	https://damos.hf.uio.no/636
+KU-SU-QA	3	0	1	PY Ed(-) 847	2	2	⟦ku-su-qa⟧	erasure	https://damos.hf.uio.no/4556
+KU-TA	2	1	2	HT115b	8	1	KU-TA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+KU-TA-I-JO	4	0	1	KN As(2) 1517	7	4	ku-ṭạ-i-jo	uncertain	https://damos.hf.uio.no/1353
+KU-TA-MI	3	0	1	KN L-(-) 759	3	1	]ku-ta-mi	break	https://damos.hf.uio.no/693
+KU-TA-TI	3	0	1	KN Ga(5) 1538	2	2	ku-ta-ti[	break	https://damos.hf.uio.no/1370
+KU-TE-RE-U	4	0	1	PY An(-) 261	6	6	ku-ṭẹ-ṛẹ-u	uncertain	https://damos.hf.uio.no/4339
+KU-WE-JO	3	0	1	KN Xf(-) 8104	1	1	]ku-we-jo	break	https://damos.hf.uio.no/2834
+KU-WO	2	0	1	KN Lc(1) 532	2	2	]ḳụ-wo	break,uncertain	https://damos.hf.uio.no/488
+KU-ZU-NA	3	1	0	HT64	2	1	KU-ZU-NA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MA-DI-JO	3	0	1	KH Z-(-) 3	1	1	ma-di-j̣ọ	uncertain	https://damos.hf.uio.no/5681
+MA-DU-RO	3	0	1	PY Cn(3) 655	18	4	ma-du-ro⌞	editorial	https://damos.hf.uio.no/4400
+MA-I	2	1	0	IOZa13	1	2	MA-I	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MA-I-U	3	0	1	PY An(3) 661	10	5	ma-ị-u	uncertain	https://damos.hf.uio.no/4356
+MA-JA-RO	3	0	1	KN Bk(-) 806	10	2	]ma-ja-ro	break	https://damos.hf.uio.no/739
+MA-JA-TO	3	0	1	KN X-(-) 9444	1	1	]ma-ja-ṭọ[	break,uncertain	https://damos.hf.uio.no/3717
+MA-JO	2	0	2	KN As(1) 5956	1	2	]ma-jo	break	https://damos.hf.uio.no/2082
+MA-JU	2	1	0	ZA9	7	2	MA-JU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MA-KE-RA-MO	4	0	1	KN Xd(-) 154	2	2	ma-ke-ra-mo[	break	https://damos.hf.uio.no/147
+MA-KI-NU-WO	4	0	1	KN Np(2) 858	1	1	]ma-ki-nu-wo	break	https://damos.hf.uio.no/791
+MA-KU	2	0	1	KN Ap(1) 639	14	11	ma-ku[	break	https://damos.hf.uio.no/582
+MA-NA-JE-U	4	0	1	KN Vs(2) 958	1	7	ma-na-je-u[	break	https://damos.hf.uio.no/883
+MA-NE	2	0	1	PY Mn(2) 1407	1	2	]ma-ne	break	https://damos.hf.uio.no/4777
+MA-NO-NE	3	0	1	KN Vs(2) 1524	3	2	]ma-no-ne	break	https://damos.hf.uio.no/1360
+MA-NO-WE	3	0	1	KN Dv(-) 1434	2	5	ma-no-we[	break	https://damos.hf.uio.no/1304
+MA-PU	2	0	1	MY Z-(-) 713	1	2	]ṃạ-pu[	break,uncertain	https://damos.hf.uio.no/5742
+MA-QA-TO	3	0	1	KN Fh(-) 378	1	1	]ma-qa-to	break	https://damos.hf.uio.no/359
+MA-QE	2	0	1	KN F-(1) 51	4	11	ma-q̣ẹ	uncertain	https://damos.hf.uio.no/48
+MA-RA-ME-NA	4	0	1	PY Vn(-) 34	6	3	ma-ra-me-na[	break	https://damos.hf.uio.no/5041
+MA-RA-NE	3	0	1	PY Mn(2) 1410	3	2	ma-ra-ne[	break	https://damos.hf.uio.no/4780
+MA-RA-PI	3	0	2	PY Cn(-) 418	3	4	ma-ra-p̣ị	uncertain	https://damos.hf.uio.no/4386
+MA-RE-RI-MI-DE	5	1	0	PH30	3	1	MA-RE-RI-MI-DE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MA-RI-NE	3	0	1	MY X-(-) 508	2	6	⌟ma-ri-ne[	break,editorial	https://damos.hf.uio.no/5637
+MA-RI-NE-WO	4	0	1	KN As(2) 1519	12	2	ṃạ-ri-ne-wo	uncertain	https://damos.hf.uio.no/1355
+MA-RI-RE-I	4	1	0	HT6b	3	1	MA-RI-RE-I	alternative	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MA-RU-A	3	1	0	TYZg1	1	1	MA-RU-A	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MA-RU-ME	3	3	0	HT24a	3	1	MA-RU-ME	compound	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MA-SI	2	1	0	HT5	3	1	MA-SI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MA-SI-JO	3	0	1	KN E-(-) 850	1	1	]ma-si-jo	break	https://damos.hf.uio.no/783
+MA-SU-MI	3	1	0	KN22c	1	1	MA-SU-MI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MA-TA-QE	3	0	1	MY V-(-) 659	10	2	]ma-ta-qe	break	https://damos.hf.uio.no/5622
+MA-TA-RI-TA	4	1	0	KH90	3	1	MA-TA-RI-TA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MA-TE-TI	3	1	0	PK1	18	1	MA-TE-TI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MA-TE-WE	3	0	1	PY Cn(5) 40	6	7	]ma-te-we	break	https://damos.hf.uio.no/4374
+MA-TI-RI	3	0	1	KN Xd(5) 209	1	1	ma-ti-ri[	break	https://damos.hf.uio.no/198
+MA-TU-WE	3	0	1	KN Ln(-) 1568	13	4	ma-tu-ẉẹ	uncertain	https://damos.hf.uio.no/1395
+MA-U-DO	3	0	1	KN Xd(-) 146	4	2	ma-u-do[	break	https://damos.hf.uio.no/140
+MA-WE	2	0	1	KN X-(-) 9300	1	1	]ma-ẉẹ[	break,uncertain	https://damos.hf.uio.no/3590
+MA-WO	2	0	1	KN M-(-) 729	1	2	]ma-wo	break	https://damos.hf.uio.no/664
+MA-ZU	2	1	0	HT102	6	1	MA-ZU	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+ME-A-DE	3	0	1	KN E-(-) 842	2	6	me-a-de[	break	https://damos.hf.uio.no/775
+ME-DE	2	0	1	KN Bk(-) 805	3	2	]me-de	break	https://damos.hf.uio.no/738
+ME-JA	2	0	1	KN V-(2) 7523	3	2	]me-ja	break	https://damos.hf.uio.no/2460
+ME-JO	2	0	1	PY Gn(-) 428	2	3	]ṃẹ-jo	break,uncertain	https://damos.hf.uio.no/4677
+ME-KI-TA	3	0	1	KN Od(1) 537	2	3	me-ki-ṭạ[	break,uncertain	https://damos.hf.uio.no/493
+ME-KI-TO-DE	4	0	1	PY Fr(6) 1244	1	1	me-ki-to-de[	break	https://damos.hf.uio.no/4669
+ME-MI-JA-RU	4	1	0	ZAZg35	1	1	ME-MI-JA-RU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+ME-NA-QE	3	0	1	KN Wb(-) 1576	2	2	]me-na-qe[	break	https://damos.hf.uio.no/1398
+ME-NA-WA-TE	4	0	1	KN X-(-) 5723	1	1	me-na-wa-te[	break	https://damos.hf.uio.no/1964
+ME-NE-U	3	0	1	KN Bk(-) 799	13	2	]me-ne-u	break	https://damos.hf.uio.no/732
+ME-NO-NO	3	0	1	KN K-(1) 740	7	3	'me-no-ṇọ['	break,uncertain,raised	https://damos.hf.uio.no/675
+ME-PO	2	0	1	PY Un(1) 616	4	4	me-p̣ọ	uncertain	https://damos.hf.uio.no/5011
+ME-QE	2	0	1	TI Al(-) 7	6	2	]ṃẹ-q̣ẹ	break,uncertain	https://damos.hf.uio.no/5639
+ME-RE-JA	3	0	1	KN Vc(6) 7811	1	1	]me-re-ja[	break	https://damos.hf.uio.no/2670
+ME-RE-TI-RA2-O	5	0	1	PY Ad(-) 308	1	2	me-re-ti-ra2[-o	break	https://damos.hf.uio.no/4269
+ME-RI-DU	3	0	1	KN X-(-) 1045	1	3	me-ri-du[	break	https://damos.hf.uio.no/953
+ME-RI-DU-MA-SI	5	0	1	PY Fn(1) 837	14	2	me-ri-du-ma-ṣị	uncertain	https://damos.hf.uio.no/4613
+ME-RI-TE-O	4	0	1	KN U-(-) 7505	2	2	]ṃẹ-ṛị-te-o	break,uncertain	https://damos.hf.uio.no/2443
+ME-RI-WO	3	0	1	KN Bk(-) 8206	6	2	]me-ri-wo[	break	https://damos.hf.uio.no/2907
+ME-SI	2	0	1	KN X-(-) 9856	2	2	]ṃẹ-si[	break,uncertain	https://damos.hf.uio.no/4066
+ME-TA	2	0	1	PY Aq(-) 218	13	2	]me-ta	break	https://damos.hf.uio.no/4365
+ME-TA-PA-QE	4	0	1	PY Vn(1) 493	9	2	me-]ta-pa-qe	break	https://damos.hf.uio.no/5037
+ME-TA-RA-WO	4	0	1	KN Bk(-) 799	15	2	]me-ta-ra-wo[	break	https://damos.hf.uio.no/732
+ME-TE	2	0	1	KN X-(-) 7725	2	2	]me-te	break	https://damos.hf.uio.no/2601
+ME-TI	2	0	1	KN X-(-) 7789	1	1	me-ṭị[	break,uncertain	https://damos.hf.uio.no/2651
+ME-TO	2	0	1	KN V-(3) 482	5	2	]me-to	break	https://damos.hf.uio.no/446
+ME-TO-RE-JA-DE	5	0	1	TH X-(-) 433	2	2	]me-to-re-ja-de	break	https://damos.hf.uio.no/5561
+ME-TU	2	0	2	KN B-(-) 1055	7	5	me-ṭụ[	break,uncertain	https://damos.hf.uio.no/962
+ME-U	2	0	1	KN Ak(2) 615	2	9	me-ụ[	break,uncertain	https://damos.hf.uio.no/562
+ME-VIN	2	1	0	ZA15a	4	1	ME-VIN	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+ME-ZA-WO-NE	4	0	1	PY An(4) 610	1	2	me-za-[wo-]ne	break	https://damos.hf.uio.no/4350
+MI-DA	2	1	0	HT27b	1	1	MI-DA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MI-DA-RA	3	1	0	PKZb25	1	1	MI-DA-RA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MI-DWE	2	0	2	KN As(1) 5605	3	2	]ṃị-dwe	break,uncertain	https://damos.hf.uio.no/1914
+MI-JA	2	1	2	SYZa5	1	1	MI-JA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MI-JO	2	0	1	KN Bo(-) 814	1	1	]mi-jo	break	https://damos.hf.uio.no/747
+MI-KA	2	1	1	HT135a	4	1	MI-KA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MI-KI-SA-NE	4	1	0	ARKH1a	10	1	MI-KI-SA-NE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MI-KO	2	0	1	KN Xd(-) 100	1	4	mi-ko[	break	https://damos.hf.uio.no/96
+MI-NA	2	1	0	KH79+89	1	1	MI-NA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MI-NE	2	1	0	TRYZb1	1	3	MI-NE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MI-NI-SI	3	0	1	KN Sc(-) 217	3	1	]mi-ni-ṣị	break,uncertain	https://damos.hf.uio.no/206
+MI-NI-TO	3	0	1	KN Da(-) 1382	2	2	]mi-ni-to	break	https://damos.hf.uio.no/1268
+MI-NU-MI	3	1	0	HT47a	8	1	MI-NU-MI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MI-RE	2	1	0	ZA23	4	1	MI-RE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+MI-RO-TI-JO	4	0	1	TH Fq(-) 276	7	5	mi-ro-ti[-jo	break	https://damos.hf.uio.no/5261
+MI-TA-QE	3	0	1	MY Ge(-) 603	2	15	]ṃị-ta-qe	break,uncertain	https://damos.hf.uio.no/5573
+MI-TO-NO	3	0	1	PY An(1) 172	4	2	]mi-to-no	break	https://damos.hf.uio.no/4333
+MI-TO-QA-DO	4	0	1	TH Gf(-) 134	4	2	ṃị-ṭọ-qa-do	uncertain	https://damos.hf.uio.no/5365
+MO-KE-RE-WE-I	5	0	1	PY Fn(2) 324	2	2	]mo-ke-re-we-i	break	https://damos.hf.uio.no/4612
+MU-DA	2	0	1	KN Dv(-) 1331	2	2	]mu-da	break	https://damos.hf.uio.no/1228
+MU-KI-TI	3	0	1	KN X-(-) 410	2	2	]mu-ki-ti	break	https://damos.hf.uio.no/378
+MU-TI-JA	3	0	1	KN X-(-) 430	1	1	]mu-ti-ja[	break	https://damos.hf.uio.no/398
+MU-TO	2	0	1	KN Fh(-) 370	2	2	]mu-to	break	https://damos.hf.uio.no/351
+NA-A-PA3	3	1	0	KNZb20	1	1	NA-A-PA₃	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NA-E-RA-JA	4	0	1	KN Ln(-) 1568	6	6	na-e-ṛạ-j̣ạ	uncertain	https://damos.hf.uio.no/1395
+NA-JO	2	0	1	KN C-(2) 912	6	5	]ṇạ-jo	break,uncertain	https://damos.hf.uio.no/843
+NA-KA	2	0	1	PY Na(1) 334	1	2	]na-ka	break	https://damos.hf.uio.no/4805
+NA-KI	2	1	0	KH92	3	1	NA-KI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NA-KO-TO	3	0	1	KN Ve(-) 488	1	2	]na-ko-to	break	https://damos.hf.uio.no/452
+NA-ME	2	0	1	PY Mb(1) 1379	1	2	na-me[	break	https://damos.hf.uio.no/4747
+NA-NI	2	0	1	KN Vc(2) 7761	1	3	na-ni[	break	https://damos.hf.uio.no/2630
+NA-PI	2	0	1	KN Np(1) 286	1	4	]na-pi	break	https://damos.hf.uio.no/268
+NA-PO	2	0	1	KN V-(3) 492	2	2	]na-po	break	https://damos.hf.uio.no/455
+NA-RA-RO	3	0	1	TH Uq(-) 434	11	5	]ṇạ-ṛạ-ṛọ	break,uncertain	https://damos.hf.uio.no/5914
+NA-RO	2	0	4	KN As(2) 1516	23	2	]na-ṛọ	break,uncertain	https://damos.hf.uio.no/1352
+NA-SI	2	1	0	APZa2	1	1	NA-SI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NA-SO	2	0	2	KN X-(-) 9208	1	1	]ṇạ-so[	break,uncertain	https://damos.hf.uio.no/3507
+NA-SU-WO	3	0	1	KN Bk(-) 799	16	6	na-su-ẉọ⌞	uncertain,editorial	https://damos.hf.uio.no/732
+NA-TO-DE	3	0	1	KN Fs(-) 22	2	2	]ṇạ-to-de	break,uncertain	https://damos.hf.uio.no/22
+NA-U-SI-KE-RE	5	0	1	KN Xd(-) 214	1	4	na-u-si-ke-re[	break	https://damos.hf.uio.no/203
+NA-U-TI	3	0	1	KN Da(-) 1091	4	2	ṇạ-ụ-ṭị	uncertain	https://damos.hf.uio.no/998
+NA-WO	2	0	1	PY Cr(-) 868	6	2	]na-wo	break	https://damos.hf.uio.no/4411
+NE-A	2	0	2	KN Od(-) 8563	2	1	]ṇẹ-ạ	break,uncertain	https://damos.hf.uio.no/3126
+NE-A2-RI-DA	4	0	1	TH Of(-) 39	2	4	ṇẹ-a2-ri-da	uncertain	https://damos.hf.uio.no/5438
+NE-DO-U-RE	4	0	1	TH Z-(-) 982	1	1	]ne-do-u-re	break	https://damos.hf.uio.no/6093
+NE-DO-WO-TE	4	0	1	PY Cn(5) 4	6	2	ne-do-ẉọ-te	uncertain	https://damos.hf.uio.no/4373
+NE-JA	2	0	4	KN Lc(1) 8572	2	2	]ne-ja	break	https://damos.hf.uio.no/3132
+NE-JE-TA	3	0	1	KN F-(1) 153	15	2	ne-je-ta[	break	https://damos.hf.uio.no/146
+NE-JO	2	0	1	KN V-(2) 117	1	2	]ne-jo[	break	https://damos.hf.uio.no/113
+NE-KI	2	1	0	TY3a	3	1	NE-KI	compound	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NE-MI	2	1	0	TRYZb1	1	1	NE-MI	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NE-MI-NA	3	1	0	HT135a	2	1	NE-MI-NA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NE-O	2	0	2	KN Ap(1) 628	4	2	]ne-o	break	https://damos.hf.uio.no/573
+NE-RE-WE	3	0	1	PY Xa(3) 1256	1	1	]ne-re-ẉẹ[	break,uncertain	https://damos.hf.uio.no/5106
+NE-TI	2	1	0	PK1	1	3	NE-TI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NE-TO	2	0	2	KN Ve(-) 7520	1	1	]ne-to	break	https://damos.hf.uio.no/2458
+NE-U	2	0	3	KN Da(-) 1273	1	1	]ne-u	break	https://damos.hf.uio.no/1172
+NE-WE	2	0	2	KN L-(-) 696	1	2	]ne-we	break	https://damos.hf.uio.no/633
+NE-WE-TO	3	0	1	TH Of(-) 29	1	2	ṇẹ-we-to	uncertain	https://damos.hf.uio.no/5428
+NE-WI	2	0	1	PY Cr(-) 591	3	2	]ne-wi	break	https://damos.hf.uio.no/4410
+NI-JA	2	0	6	KN Fh(-) 9063	2	1	]ni-ja	break	https://damos.hf.uio.no/3376
+NI-JA-DE	3	0	1	PY Eq(-) 36	6	3	]ṇị-j̣ạ-de	break,uncertain	https://damos.hf.uio.no/4581
+NI-JA-NU	3	1	0	KNZc6	2	1	NI-JA-NU	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NI-JA-SO	3	0	1	KN Dk(1) 920	2	2	]ni-ja-so	break	https://damos.hf.uio.no/850
+NI-JA-WE-JO	4	0	1	KN F-(-) 760	2	2	]ni-ja-we-jo	break	https://damos.hf.uio.no/694
+NI-JO	2	0	4	KN As(1) 605	1	2	]ni-jo	break	https://damos.hf.uio.no/553
+NI-JO-JO	3	0	1	TH Z-(-) 880	1	1	]ni-jo-jo[	break	https://damos.hf.uio.no/5789
+NI-KI-JO	3	0	1	KN Od(-) 5082	1	2	']ni-ki-jo'	break,raised	https://damos.hf.uio.no/1614
+NI-KO	2	0	1	KN Sc(-) 7882	1	4	]ni-ḳọ	break,uncertain	https://damos.hf.uio.no/2713
+NI-MI	2	1	0	PK1	13	1	NI-MI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NI-MO	2	0	1	KN Dv(-) 8798	2	2	]ni-mo	break	https://damos.hf.uio.no/3287
+NI-NU-NI	3	1	0	PLZf1	1	11	NI-NU-NI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NI-RA	2	1	0	HT23b	1	1	NI-RA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NI-TA	2	1	1	ARKH4a	2	1	NI-TA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NI-TO	2	0	3	KN Ch(-) 7937	1	1	]ni-to[	break	https://damos.hf.uio.no/2747
+NO-DA	2	0	2	KN Xd(-) 8056	3	1	]no-da	break	https://damos.hf.uio.no/2817
+NO-DA-MA	3	0	1	KN Xd(-) 326	1	1	]no-da-ma[	break	https://damos.hf.uio.no/307
+NO-DI-MI-ZO-JO	5	0	1	KN F-(2) 841	3	2	]ṇọ-di-mi-zo-jo[	break,uncertain	https://damos.hf.uio.no/774
+NO-DI-ZO	3	0	6	TI Z-(-) 11	1	1	]no-di-zo[	break	https://damos.hf.uio.no/5832
+NO-DU	2	0	1	KN V-(-) 1631	3	2	]no-du	break	https://damos.hf.uio.no/1417
+NO-JO	2	0	1	TH Ug(-) 421	1	1	]no-jo	break	https://damos.hf.uio.no/5470
+NO-KA-RA-O-RE	5	0	1	PY Na(1) 1038	1	1	]no-ka-ra-o-re	break	https://damos.hf.uio.no/4870
+NO-MO	2	0	1	KN Vs(1) 652	1	2	]no-mo	break	https://damos.hf.uio.no/593
+NO-QE	2	0	2	KN Ch(-) 7047	1	1	]ṇọ-q̣ẹ	break,uncertain	https://damos.hf.uio.no/2165
+NO-RE	2	0	2	KN C-(-) 6021	1	2	]no-re	break	https://damos.hf.uio.no/2112
+NO-RO	2	0	1	KN Nc(-) 8286	1	1	]no-ro	break	https://damos.hf.uio.no/2950
+NO-SO	2	0	1	KN E-(-) 847	1	2	]no-so	break	https://damos.hf.uio.no/780
+NO-TA-NA	3	0	1	KN Db(-) 1126	1	1	]no-ta-na	break	https://damos.hf.uio.no/1033
+NO-TO	2	0	1	KN Dv(-) 6022	2	2	]ṇọ-to	break,uncertain	https://damos.hf.uio.no/2113
+NO-U-JA-DE	4	0	1	TH Ug(-) 43	1	1	]ṇọ-u-ja-de[	break,uncertain	https://damos.hf.uio.no/5469
+NO-WO	2	0	1	PY Cn(3) 485	19	2	]no-wo[	break	https://damos.hf.uio.no/4392
+NO-WO-KO	3	0	1	PY Ae(1) 27	2	5	]no-wo-ḳọ[	break,uncertain	https://damos.hf.uio.no/4307
+NU-A	2	0	1	KN Sc(5) 7807	3	1	]nu-a[	break	https://damos.hf.uio.no/2666
+NU-KA	2	0	4	KN Dl(1a) 935	2	2	]nu-ka	break	https://damos.hf.uio.no/864
+NU-PO	2	0	1	KN Np(2) 856	1	1	]ṇụ-po	break,uncertain	https://damos.hf.uio.no/789
+NU-RA-QA	3	0	1	KN Da(-) 1091	3	3	]ṇụ-ṛạ-q̣ạ	break,uncertain	https://damos.hf.uio.no/998
+NU-RI-JA	3	1	0	PKZc13	1	1	NU-RI-JA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NU-SE	2	1	2	KNWb33	2	1	NU-SE	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NU-TE	2	1	0	HT154ja	3	1	NU-TE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NU-TI	2	2	0	HT84	2	1	NU-TI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+NU-WA-JA	3	0	2	KN L-(2) 647	1	3	'nu-wa-ja	raised	https://damos.hf.uio.no/589
+NU-WE	2	0	1	KN Od(-) 5558	2	1	]ṇụ-we	break,uncertain	https://damos.hf.uio.no/1887
+NU-WE-JO	3	0	1	KN L-(-) 651	2	2	]nu-we-jo	break	https://damos.hf.uio.no/592
+NU-WE-WE	3	0	1	PY Un(-) 1193	5	2	]ṇụ-we-we	break,uncertain	https://damos.hf.uio.no/5017
+NU-WI-JO	3	0	1	PY Fr(6) 1255	2	2	]nu-wi-jo	break	https://damos.hf.uio.no/4673
+NU-WO	2	0	1	KN U-(-) 4478	14	2	]ṇụ-wo	break,uncertain	https://damos.hf.uio.no/1547
+NWA-JO	2	0	1	KN Uf(2) 1023	2	2	]nwa-jo	break	https://damos.hf.uio.no/933
+NWA-RE	2	0	1	KN Vc(5) 7840	1	1	]nwa-re	break	https://damos.hf.uio.no/2691
+O-DA	2	1	0	KNZe56	1	1	O-DA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+O-DA-SA-TO	4	0	2	PY An(5) 435	1	3	]ọ-da-sa-to	break,uncertain	https://damos.hf.uio.no/4346
+O-DU-RU-WO	4	0	1	KN Co(-) 910	1	2	o-]du-ru-wo	break	https://damos.hf.uio.no/841
+O-KE-TE	3	0	1	KN Xd(-) 116	1	2	]̣o-ke-te	break,uncertain	https://damos.hf.uio.no/112
+O-KE-TE-I	4	0	1	PY Fn(2) 324	5	8	o[-]ḳẹ-te-i	break,uncertain	https://damos.hf.uio.no/4612
+O-KI	2	0	1	KN X-(-) 7572	1	1	o-ki[	break	https://damos.hf.uio.no/2499
+O-MA	2	0	1	PY Xn(2) 1481	3	2	o-ṃạ[	break,uncertain	https://damos.hf.uio.no/5184
+O-ME	2	0	1	PY An(2) 615	13	5	]o-me[	break	https://damos.hf.uio.no/4352
+O-MI	2	1	0	ZA27	4	1	O-MI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+O-MO	2	0	1	KN Se(-) 1007	2	6	o-ṃọ[	break,uncertain	https://damos.hf.uio.no/921
+O-NA-JA	3	0	1	KN Db(-) 5212	1	1	o-ṇạ-ja	uncertain	https://damos.hf.uio.no/1705
+O-NE	2	0	4	KN Ce(-) 152	8	2	]ọ-ne	break,uncertain	https://damos.hf.uio.no/145
+O-NE-RO2-I	4	0	1	KN X-(-) 1620	1	1	]o-ne-ro2-i[	break	https://damos.hf.uio.no/29
+O-NO-KA-RA	4	0	1	PY Mn(2) 1412	3	2	o-no-ka-ra[	break	https://damos.hf.uio.no/4782
+O-NO-WE-WO-RO	5	0	1	KN Od(-) 657	2	2	o-no-we-wo-ṛọ[	break,uncertain	https://damos.hf.uio.no/598
+O-NU-KE-JA-O	5	0	1	PY Ad(-) 675	1	3	o-nu-ḳẹ-j̣ạ-o	uncertain	https://damos.hf.uio.no/4285
+O-PE-KO	3	0	1	TH X-(-) 189	7	4	o-pe-ḳọ[	break,uncertain	https://damos.hf.uio.no/5549
+O-PE-RE	3	0	1	KN Xf(-) 5125	1	3	o-pe-ṛẹ[	break,uncertain	https://damos.hf.uio.no/1646
+O-PE-RE-RA	4	0	1	KN Wb(-) 1576	1	2	]o-pe-ṛẹ-ṛạ[	break,uncertain	https://damos.hf.uio.no/1398
+O-PE-RO-QE	4	0	2	PY Eb(-) 149	1	6	]ọ-pe-ro-qe	break,uncertain	https://damos.hf.uio.no/4475
+O-PE-TE-WO-QE	5	0	1	KN L-(2) 593	1	5	]o-pe-te-wo-qe	break	https://damos.hf.uio.no/542
+O-PI-DE-SO-MO	5	0	1	PY Ub(1) 1318	2	3	o-pi-de-so-mo⌞	editorial	https://damos.hf.uio.no/4999
+O-PI-ME-NE	4	0	5	PY Bn(-) 7	7	4	o[-pi-me-]ṇẹ[	break,uncertain	https://damos.hf.uio.no/4607
+O-PI-QI-NA	4	0	1	KN Ld(1) 584	1	3	'o-pi-qi-na'	raised	https://damos.hf.uio.no/534
+O-PI-RA3-TE-RE	5	0	1	PY Vn(-) 46	5	4	o-p̣ị-ṛạ3-te-re	uncertain	https://damos.hf.uio.no/5034
+O-PO-RO-U-SI-JO	6	0	1	KN As(1) 603	2	7	o-po-ro-u-si-jo[	break	https://damos.hf.uio.no/551
+O-QO-O-KI-TE	5	0	1	KN L-(-) 588	3	11	o-qo-o-̣ki-te	uncertain	https://damos.hf.uio.no/538
+O-RA	2	0	1	KN De(-) 1510	2	2	]̣o-ra	break,uncertain	https://damos.hf.uio.no/1349
+O-RA-QE-TE	4	0	1	PY Un(-) 1321	1	6	o-ra-qe-ṭẹ[	break,uncertain	https://damos.hf.uio.no/5020
+O-RO-KE-U	4	0	1	KN Ce(-) 61	1	2	o-ro-ke-u[	break	https://damos.hf.uio.no/58
+O-RO-WA-TA	4	0	1	TH Fq(-) 269	7	2	]o-ro-ẉạ-ta	break,uncertain	https://damos.hf.uio.no/5258
+O-SE-KO-DO	4	0	1	KN Fh(-) 371	1	1	]o-se-ko-do	break	https://damos.hf.uio.no/352
+O-TA-KE	3	0	1	KN Xd(-) 7547	5	2	o-ta-ḳẹ[	break,uncertain	https://damos.hf.uio.no/2477
+O-TA-NI-ZA-SE	5	1	0	ZA5a	3	1	O-TA-NI-ZA-SE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+O-TA2-NO	3	0	1	KN Dv(-) 1493	1	1	]ọ-ta2-no	break,uncertain	https://damos.hf.uio.no/1336
+O-TE-JA	3	1	0	PK1	10	1	O-TE-JA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+O-TE-SE-U	4	0	1	KN Db(-) 1241	2	2	ọ-te-se-u	uncertain	https://damos.hf.uio.no/1146
+O-TI	2	1	0	HT93a	9	1	O-TI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+O-TI-RI	3	0	1	TH Fq(-) 247	2	2	ọ-ṭị-ṛị[	break,uncertain	https://damos.hf.uio.no/5247
+O-TO-RO	3	0	1	KN Dv(-) 8289	1	1	o-to-ṛọ[	break,uncertain	https://damos.hf.uio.no/2953
+O-U-KA	3	0	2	MY Oe(-) 111	1	4	o-u-ka[	break	https://damos.hf.uio.no/5587
+O-U-PA-RO-KE-NE-TO	7	0	1	PY Ad(-) 686	1	2	o-u-pa-ro-ke-ne-ṭọ	uncertain	https://damos.hf.uio.no/4295
+O-U-QE-PO	4	0	1	KN Le(-) 641	1	8	o-u-qe-po[	break	https://damos.hf.uio.no/584
+O-WI-DE-TA	4	0	1	PY Wa(-) 731	2	2	]o-wi-de-ta[	break	https://damos.hf.uio.no/5050
+O-ZA-MI	3	0	1	PY An(4) 37	1	2	o-za-mi[	break	https://damos.hf.uio.no/4328
+OLE-JA	2	1	0	KH103	2	1	OLE-JA	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+OLE-TA	2	1	0	KH103	3	1	OLE-TA	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PA-DA-JE-WO	4	0	1	PY Eo(-) 444	1	3	pa-da-je-wo	break	https://damos.hf.uio.no/4573
+PA-DA-NI	3	1	0	KH79+89	3	1	PA-DA-NI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PA-DA-SU-TI	4	1	0	HT104	4	1	PA-DA-SU-TI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PA-I	2	0	2	KN E-(-) 7339	1	5	pa-ị	uncertain	https://damos.hf.uio.no/2317
+PA-I-KI	3	1	0	HT62+73	16	1	PA-I-KI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PA-I-TI-JO	4	0	1	KN Od(1) 681	1	6	pa-i-ti-jo'	raised	https://damos.hf.uio.no/618
+PA-JA-O-NE	4	0	1	KN C-(-) 394	4	2	p̣ạ-ja-ọ-ne	uncertain	https://damos.hf.uio.no/375
+PA-KE-TE-JA-O-QE	6	0	1	PY Ad(-) 671	2	5	⌟pa-ke-te-ja-o-qe	editorial	https://damos.hf.uio.no/4283
+PA-KE-U	3	0	1	PY Qa(-) 1308	1	1	]p̣ạ-ke-u	break,uncertain	https://damos.hf.uio.no/4919
+PA-KI	2	0	1	KN V-(3) 492	1	4	pa-ki[	break	https://damos.hf.uio.no/455
+PA-KO-QE	3	0	1	KN Ch(-) 5728	1	1	']pa-ko-qe'	break,raised	https://damos.hf.uio.no/1969
+PA-MO	2	0	1	KN Dv(-) 8816	2	1	]p̣ạ-ṃọ[	break,uncertain	https://damos.hf.uio.no/3303
+PA-NA	2	0	2	KN Dv(-) 9593	1	1	pa-na[	break	https://damos.hf.uio.no/3838
+PA-NA-KI	3	0	1	MY Fo(-) 101	2	5	pa-ṇạ-ki	uncertain	https://damos.hf.uio.no/5570
+PA-NA-TU	3	1	0	KH7b	4	1	PA-NA-TU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PA-NO	2	0	3	KN Bk(-) 800	8	2	]pa-no	break	https://damos.hf.uio.no/733
+PA-PU	2	0	1	KN Xg(-) 4495	1	1	pa-pu[	break	https://damos.hf.uio.no/1560
+PA-RA-KE-TE-E-U	6	0	1	PY Jn(1) 832	12	8	pa-ṛạ-ḳẹ-te-e-u	uncertain	https://damos.hf.uio.no/4697
+PA-RA-KE-WE-QE	5	0	1	PY Ta(-) 642	1	15	pa-ra-ke-we-q̣ẹ[	break,uncertain	https://damos.hf.uio.no/4973
+PA-RA-U-JO	4	0	1	KN Ga(2) 425	1	2	]'pa-ra-u-jo'	break,raised	https://damos.hf.uio.no/393
+PA-RI-DE	3	1	0	KH99	1	1	PA-RI-DE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PA-RI-SO	3	0	1	PY Na(1) 514	1	1	]pa-ri-so	break	https://damos.hf.uio.no/4823
+PA-RU	2	0	1	KN Db(-) 1185	1	1	p̣ạ-ru	uncertain	https://damos.hf.uio.no/1091
+PA-TA-DA	3	1	0	PH(?)31a	8	1	PA-TA-DA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PA-TA-DA-DU-PU2-RE	6	1	0	HTZb160	1	1	PA-TA-DA-DU-PU₂-RE	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PA-TA-RE	3	0	2	KN X-(-) 7765	2	2	]pa-ta-re[	break	https://damos.hf.uio.no/2632
+PA-TE-O	3	0	1	KN Xf(-) 8215	2	1	]p̣ạ-te-o	break,uncertain	https://damos.hf.uio.no/2916
+PA-TI-JO-RO	4	0	1	MY Z-(-) 718	1	1	]pa-ti-jo-ro	break	https://damos.hf.uio.no/5898
+PA-TO	2	0	1	PY Ed(-) 411	1	4	p̣ạ-ṭọ[	break,uncertain	https://damos.hf.uio.no/4555
+PA-TO-WO-TE	4	0	1	PY Jn(2) 706	1	8	pa-to-ẉọ-te	uncertain	https://damos.hf.uio.no/4693
+PA-U-RO	3	0	1	KN Db(-) 1196	1	1	]pa-u-ro	break	https://damos.hf.uio.no/1102
+PA-U-TA	3	0	1	PY Fn(1) 989	2	2	pa-u-ta[	break	https://damos.hf.uio.no/4624
+PA-WE	2	0	1	KN Ld(1) 5601	2	1	pa-we[	break	https://damos.hf.uio.no/1910
+PA-WE-PI	3	0	1	KN L-(-) 104	1	2	]pa-we-pi	break	https://damos.hf.uio.no/100
+PA-ZA	2	1	0	ZA6b	7	1	PA-ZA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PA3-E	2	1	0	PKZa8	1	3	PA₃-E	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PA3-PU2	2	1	0	MILZb2	1	1	PA₃-PU₂	unlocated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PE-DO	2	0	1	KN X-(-) 506	2	4	pe-do[	break	https://damos.hf.uio.no/467
+PE-KI-TI	3	0	2	KN Ld(1) 656	1	2	pe-ki-ti[	break	https://damos.hf.uio.no/597
+PE-ME	2	0	1	PY Ae(1) 26	1	7	pe-ṃẹ	uncertain	https://damos.hf.uio.no/4306
+PE-O	2	0	1	PY Xn(-) 991	1	2	]pe-o	break	https://damos.hf.uio.no/5140
+PE-PI-TE-ME	4	0	1	TH Ug(-) 2	1	1	pe-pi-te-me[	break	https://damos.hf.uio.no/5444
+PE-QE	2	0	1	TH X-(-) 156	2	2	]p̣ẹ-qe[	break,uncertain	https://damos.hf.uio.no/5545
+PE-RA	2	0	2	KN E-(-) 849	1	4	pe-ra[	break	https://damos.hf.uio.no/782
+PE-RA-TE-RO	4	0	1	KN Xd(-) 336	1	1	]pe-ra-te-ro[	break	https://damos.hf.uio.no/317
+PE-RA2-WO	3	0	1	KN Xd(-) 98	1	3	pe-ra2-ẉọ[	break,uncertain	https://damos.hf.uio.no/94
+PE-RE-QO-TA-O	5	0	1	PY Eo(-) 444	1	2	pe-re-qo-ta-o	break	https://damos.hf.uio.no/4573
+PE-RO	2	0	2	KN V-(-) 52	4	3	pe-ṛọ	erasure,uncertain	https://damos.hf.uio.no/49
+PE-SE-TO	3	0	1	PY Cn(1) 491	6	2	]pe-se-to	break	https://damos.hf.uio.no/4393
+PE-SE-WI-JA	4	0	1	PY Xa(2) 1385	1	1	]pe-se-wi-ja[	break	https://damos.hf.uio.no/5111
+PE-TA	2	0	1	TH Gp(-) 199	2	4	pe-ṭạ[	break,uncertain	https://damos.hf.uio.no/5406
+PE-TO-ME	3	0	1	KN V-(3) 655	3	9	pe-to-me[	break	https://damos.hf.uio.no/596
+PI-A-ZE-RA	4	0	1	KN Xe(-) 5905	1	2	]p̣ị-a-ze-ra[	break,uncertain	https://damos.hf.uio.no/2056
+PI-JA	2	0	1	KN Ai(3) 7867	1	4	pi-ja[	break	https://damos.hf.uio.no/2708
+PI-JA-QE	3	0	1	KN K-(-) 778	2	2	]p̣ị-ja-qe	break,uncertain	https://damos.hf.uio.no/711
+PI-JA-TO	3	0	1	KN Bk(-) 805	2	2	]pi-ja-to	break	https://damos.hf.uio.no/738
+PI-KA	2	0	1	MY Z-(-) 714	1	1	]pi-ka	break	https://damos.hf.uio.no/5743
+PI-KO	2	0	1	PY Cn(4) 570	6	2	]p̣ị-ko	break,uncertain	https://damos.hf.uio.no/4394
+PI-KU-E-WI	4	0	1	PY La(1) 631	1	1	]pi-ku-e-wi[	break	https://damos.hf.uio.no/4713
+PI-MA	2	0	1	KN V-(4) 832	3	4	pi-ma[	break	https://damos.hf.uio.no/765
+PI-MI-NA-TE	4	1	0	APZa2	2	1	PI-MI-NA-TE	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PI-MI-TA-TI-RA2	5	1	0	TROZg1	1	1	PI-MI-TA-TI-RA₂	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PI-MU	2	1	0	ZA21a	2	1	PI-MU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PI-NU	2	1	0	KH86	3	1	PI-NU	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PI-O	2	1	0	PH19	1	1	PI-O	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PI-PO-TO	3	0	1	KN X-(-) 7548	2	2	pi-po-to[	break	https://damos.hf.uio.no/2478
+PI-RA-KA-WO-QE	5	0	1	KN Vf(-) 1005	1	6	pi-ra-ḳạ-wo-qe	uncertain	https://damos.hf.uio.no/920
+PI-RA2-MO	3	0	1	KN X-(-) 7860	1	2	]pi-ra2-mo[	break	https://damos.hf.uio.no/2702
+PI-RA2-TA-JE	4	0	1	KN X-(-) 8293	3	2	]pi-ra2-ta-j̣ẹ	break,uncertain	https://damos.hf.uio.no/2956
+PI-RE-TA	3	0	1	PY Fn(2) 324	17	6	pi-re-ṭạ	uncertain	https://damos.hf.uio.no/4612
+PI-RI	2	0	6	KN Og(2) 4467	3	5	pi-ṛị[	break,uncertain	https://damos.hf.uio.no/1540
+PI-RI-DA-KE	4	0	1	MY Oe(-) 128	2	2	]̣pi-ri-da-ke	break,uncertain	https://damos.hf.uio.no/5602
+PI-RI-JA	3	0	1	KN Sc(3) 7588	1	1	pi-ri-j̣ạ[	break,uncertain	https://damos.hf.uio.no/2513
+PI-RI-JA-ME-JA	5	0	1	PY An(-) 39	18	2	pi-ri-ja-me-j̣ạ	uncertain	https://damos.hf.uio.no/4329
+PI-RI-JE-TE-RE	5	0	1	PY An(-) 207	5	2	]pi-ri-je-te-re	break	https://damos.hf.uio.no/4336
+PI-RI-JO	3	0	1	KN Od(-) 7711	1	2	]p̣ị-ri-jo	break,uncertain	https://damos.hf.uio.no/2592
+PI-RI-TA-WO	4	0	1	PY Eo(-) 371	2	2	pi-ṛị[-]ta-wo	break,uncertain	https://damos.hf.uio.no/4572
+PI-RI-U-WO	4	0	1	KN Bk(-) 803	3	10	pi-ri-ụ-wo	uncertain	https://damos.hf.uio.no/736
+PI-RO	2	0	1	KN B-(-) 822	2	2	]p̣ị-ro	break,uncertain	https://damos.hf.uio.no/755
+PI-RO-I	3	0	1	KN As(3) 1520	21	2	pi-ro-ị[	break,uncertain	https://damos.hf.uio.no/1356
+PI-RO-QA-WO	4	0	1	KN As(1) 609	2	8	pi-ro-qa-wo[	break	https://damos.hf.uio.no/556
+PI-RO-QO-RO	4	0	1	PY Cn(5) 254	11	6	pi-ro-qo-ṛọ[	break,uncertain	https://damos.hf.uio.no/4380
+PI-RO-WA	3	0	1	TH X-(-) 330	2	3	pi-ṛọ-ẉạ[	break,uncertain	https://damos.hf.uio.no/5554
+PI-RU	2	0	1	KN X-(-) 8530	1	5	p̣ị-ṛụ[	break,uncertain	https://damos.hf.uio.no/3106
+PI-TA	2	0	1	PY Cn(1) 491	4	2	]p̣ị-ta	break,uncertain	https://damos.hf.uio.no/4393
+PI-TE-RI	3	1	0	PKZa11	2	4	PI-TE-RI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PI-TI-NE-A	4	1	0	ARKH4a	6	1	PI-TI-NE-A	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PI-WE-RI-SI	4	0	1	MY Fo(-) 101	6	2	pi-we-ri-ṣị	uncertain	https://damos.hf.uio.no/5570
+PO-DA-QE-RE-SI-JE-WO	7	0	1	KN B-(-) 822	1	3	po-ḍạ-qe-re-ṣị-je-wo	uncertain	https://damos.hf.uio.no/755
+PO-DI-PA3	3	1	0	KN22b	1	1	PO-DI-PA₃	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PO-KI	2	0	2	KN Xd(-) 308	1	1	po-ki[	break	https://damos.hf.uio.no/290
+PO-KI-RO	3	0	2	KN L-(-) 564	1	3	po-ki-ro[	break	https://damos.hf.uio.no/515
+PO-KO-ME	3	0	1	KN X-(-) 5796	1	1	po-ko-me[	break	https://damos.hf.uio.no/2009
+PO-KU	2	0	1	KN C-(2) 912	11	5	po-ku[	break	https://damos.hf.uio.no/843
+PO-MA-NO-RI	4	0	1	KN L-(-) 759	3	2	⟦p̣ọ-ṃạ-no-ṛị⟧	erasure,uncertain	https://damos.hf.uio.no/693
+PO-MI-JO	3	0	1	KN V-(2) 337	4	2	]p̣ọ-mi-jo	break,uncertain	https://damos.hf.uio.no/318
+PO-NE-TO-QE-MI	5	0	1	PY Eq(-) 36	13	4	po-ṇẹ-to-qe-ṃị	uncertain	https://damos.hf.uio.no/4581
+PO-NI-KI	3	0	1	KN X-(-) 9188	2	4	po-ni-ḳị[	break,uncertain	https://damos.hf.uio.no/3488
+PO-PU	2	0	1	KN Lc(1) 561	1	2	⟦po-pu⟧	erasure	https://damos.hf.uio.no/512
+PO-PU-RE-JO	4	0	1	KN X-(-) 976	1	3	po-pu-re-j̣ọ[	break,uncertain	https://damos.hf.uio.no/895
+PO-RE-NO-TU-TE	5	0	1	PY Ua(-) 1413	2	5	po-re-no-tu-ṭẹ[	break,uncertain	https://damos.hf.uio.no/4994
+PO-RO-DE-QO-NO	5	0	1	KN F-(1) 51	3	8	po-ro-de-̣qo-no	uncertain	https://damos.hf.uio.no/48
+PO-RO-DU	3	0	1	PY Ep(-) 613	4	6	po-ṛọ-du[	break,uncertain	https://damos.hf.uio.no/4578
+PO-RO-I	3	0	1	KN C-(-) 954	3	5	]po-ro-i	break	https://damos.hf.uio.no/882
+PO-RO-TO	3	0	1	KN Od(1) 562	2	5	'po-ro-to'	raised	https://damos.hf.uio.no/513
+PO-RO-WE	3	0	1	KN X-(-) 1014	1	3	po-ro-we[	break	https://damos.hf.uio.no/926
+PO-RU-O	3	0	1	KN X-(-) 5952	1	2	]po-ru-o[	break	https://damos.hf.uio.no/2079
+PO-SA	2	1	0	VRYZb2	1	1	PO-SA	unstated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PO-SE	2	0	1	PY Fn(1) 970	2	2	p̣ọ-ṣẹ[	break,uncertain	https://damos.hf.uio.no/4618
+PO-TI	2	0	1	KN Vs(1) 653	2	5	po-ti[	break	https://damos.hf.uio.no/594
+PO-TI-NI-JA-WE-I-JO	7	0	1	KN Dp(-) 7742	2	2	]po-ti-ni-ja-we-i-jo[	break	https://damos.hf.uio.no/2614
+PO-TI-RO	3	0	9	KN Vf(-) 1002	1	2	'po-ti-ro'	raised	https://damos.hf.uio.no/917
+PTE-JO-KO	3	0	1	PY An(-) 39	20	2	p̣ṭẹ-jo-ḳọ	uncertain	https://damos.hf.uio.no/4329
+PTE-RE-E	3	0	1	KN So(-) 4435	1	2	pte-re-ẹ[	break,uncertain	https://damos.hf.uio.no/1510
+PTE-WE	2	0	1	PY La(1) 623	1	4	]pte-we	break	https://damos.hf.uio.no/4707
+PU-KA	2	0	1	TI X-(-) 16	2	4	pu-ḳạ[	break,uncertain	https://damos.hf.uio.no/5657
+PU-MA-KU	3	1	0	HT139	1	1	PU-MA-KU	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PU-NA	2	0	1	KN X-(-) 9429	2	1	]̣p̣ụ-ṇạ[	break,uncertain	https://damos.hf.uio.no/3704
+PU-PTE	2	0	1	PRI Z-(-) 1	1	1	]p̣ụ-p̣ṭẹ[	break,uncertain	https://damos.hf.uio.no/6090
+PU-RA	2	1	2	KN54	2	1	PU-RA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PU-RA-KO	3	0	1	KN Sc(6) 141	1	1	pu-ra-ko[	break	https://damos.hf.uio.no/135
+PU-RU	2	0	1	KN Nc(-) 4470	1	1	pu-ru[	break	https://damos.hf.uio.no/1542
+PU-SA-RA	3	0	1	KN X-(-) 1050	1	4	pu-sa-ra[	break	https://damos.hf.uio.no/958
+PU-TI	2	0	3	KH Z-(-) 10	1	1	]pu-ti[	break	https://damos.hf.uio.no/5688
+PU-VIN	2	2	0	HT123+124a	4	1	PU-VIN	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PU2-RA2	2	1	0	ZA6a	9	1	PU₂-RA₂	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PU2-RE	2	1	0	PKZa28	1	1	PU₂-RE	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PU2-RE-JA	3	1	0	ZAZb34	1	1	PU₂-RE-JA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+PU2-SI-JA-KO	4	0	1	PY Jn(1) 310	17	4	pu2-ṣị-ja-ko	uncertain	https://damos.hf.uio.no/4681
+PU2-TE-ME-NO	4	0	1	PY Er(-) 880	2	3	]pu2-te-me-no	break	https://damos.hf.uio.no/4585
+QA-KA	2	0	1	KN F-(-) 452	2	2	]qa-ka	break	https://damos.hf.uio.no/420
+QA-KA-NA-PI	4	0	1	KN So(-) 4487	2	2	]qa-ka-na-pi[	break	https://damos.hf.uio.no/1554
+QA-KI	2	1	0	KNWb33	1	1	QA-KI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+QA-KI-TI	3	1	0	SKOZc1	2	1	QA-KI-TI	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+QA-NA	2	0	1	KN Ve(-) 5538	1	2	qa-na[	break	https://damos.hf.uio.no/1871
+QA-NE	2	1	0	KH47	2	1	QA-NE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+QA-NO	2	0	1	KN X-(-) 9892	1	1	]q̣ạ-ṇọ[	break,uncertain	https://damos.hf.uio.no/4095
+QA-NU-WE	3	0	1	KN Fh(-) 389	1	1	]qa-nu-we[	break	https://damos.hf.uio.no/370
+QA-PU	2	1	0	KH94	2	1	QA-PU	excluded,internal	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+QA-RA-SU-TI-JO	5	0	3	KN Dd(-) 1150	2	2	]̣qa-ra-su-ti-jo	break,uncertain	https://damos.hf.uio.no/1056
+QA-RA2-RI	3	0	2	KN X-(-) 7873	3	3	qa-ra2-ṛị[	break,uncertain	https://damos.hf.uio.no/2710
+QA-RU	2	1	0	HT111a	5	1	QA-RU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+QA-SA	2	1	2	HT111a	4	1	QA-SA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+QA-SA-RA-KU	4	1	0	SYZa10	1	1	QA-SA-RA-KU	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+QA-SA-RE-O	4	0	1	PY Sa(1) 755	1	1	qa-sa-re-ọ	uncertain	https://damos.hf.uio.no/4935
+QA-SI-RE-U-PI	5	0	1	TH Uq(-) 434	1	6	q̣ạ-si-re-u-pi	uncertain	https://damos.hf.uio.no/5914
+QA-SI-RE-WI	4	0	1	TH Ug(-) 42	1	2	qa-si-re-wi[	break	https://damos.hf.uio.no/5468
+QA-TA2	2	0	1	KN X-(-) 7608	1	1	qa-ta2[	break	https://damos.hf.uio.no/2527
+QA-TE	2	0	1	PY Jn(1) 881	4	2	]qa-te[	break	https://damos.hf.uio.no/4699
+QA-WO	2	0	1	KN Bk(-) 799	5	5	qa-wo[	break	https://damos.hf.uio.no/732
+QE-RA	2	0	1	KN Fh(-) 8297	1	1	qe-ṛạ[	break,uncertain	https://damos.hf.uio.no/2960
+QE-RA2-JA	3	1	0	HT3	4	1	QE-RA₂-JA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+QE-RE	2	0	3	KN Vc(5) 9133	1	1	qe-ṛẹ[	break,uncertain	https://damos.hf.uio.no/3433
+QE-RE-JO	3	0	1	KN L-(-) 523	1	2	]qe-re-jo	break	https://damos.hf.uio.no/479
+QE-RE-ME	3	0	1	PY Mn(2) 1409	3	2	qe-re-me[	break	https://damos.hf.uio.no/4779
+QE-RO-ME-NO	4	0	1	PY Ad(-) 697	1	3	]qe-ro-me-no	break	https://damos.hf.uio.no/4302
+QE-SA-MA-QA	4	0	1	KN Fs(-) 11	2	2	]qe-sa-ma-qa	break	https://damos.hf.uio.no/11
+QE-SU-PU	3	1	0	HT87	5	1	QE-SU-PU	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+QE-TA-KO-JO	4	0	1	PY Jn(1) 431	11	8	qe-ṭạ-ḳọ-jo	uncertain	https://damos.hf.uio.no/4686
+QE-TA-SE-U	4	0	1	TH Of(-) 30	2	2	qe-ṭạ-ṣẹ-u⌞	uncertain,editorial	https://damos.hf.uio.no/5429
+QE-TA-SE-U-QE	5	0	1	KN As(1) 605	3	8	qe-ta-se-u[-qe	break	https://damos.hf.uio.no/553
+QE-TI-RA-DU	4	1	0	HT58	1	1	QE-TI-RA-DU	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+QE-TU	2	1	0	HT41a	3	1	QE-TU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+QE-U	2	0	1	KN Dv(-) 8367	2	2	]qe-u	break	https://damos.hf.uio.no/3006
+QE-WE	2	0	1	PY Un(-) 1321	2	2	]q̣ẹ-we	break,uncertain	https://damos.hf.uio.no/5020
+QI-JA	2	0	1	KN Xd(-) 7819	1	1	]q̣ị-ja	break,uncertain	https://damos.hf.uio.no/2676
+QI-NO	2	0	1	MY Oe(-) 131	1	1	qi-no[	break	https://damos.hf.uio.no/5605
+QI-QE-O	3	0	1	TH X-(-) 204	1	2	q̣ị-qe-o[	break,uncertain	https://damos.hf.uio.no/5550
+QI-TA	2	0	1	KN Bk(-) 9288	3	2	qi-ṭạ[	break,uncertain	https://damos.hf.uio.no/3578
+QO-I-NA	3	0	1	KN X-(-) 7735	2	2	]qo-i-ṇạ[	break,uncertain	https://damos.hf.uio.no/2608
+QO-JO	2	0	1	KN Ra(2) 1028	2	2	]qo-jo	break	https://damos.hf.uio.no/938
+QO-RE-PO-U-TI	5	0	1	PY Fn(2) 324	2	6	qo-re-po-ụ-ti	uncertain	https://damos.hf.uio.no/4612
+QO-SI-JO	3	0	1	KN Dq(1) 441	2	2	]qo-si-jo	break	https://damos.hf.uio.no/409
+QO-TE	2	0	1	PY An(4) 724	13	5	]qo-te	break	https://damos.hf.uio.no/4358
+QO-TE-JO	3	0	1	KN Dn(-) 5668	1	1	]qo-te-jo	break	https://damos.hf.uio.no/1938
+QO-U	2	0	1	KN Od(1) 691	2	3	qo-ụ[	break,uncertain	https://damos.hf.uio.no/628
+QO-WA-KE-SE-U-QE	6	0	1	KN As(1) 602	4	11	qo-wa-ke-se-u[-qe	break	https://damos.hf.uio.no/550
+QO-WO	2	0	1	PY Jo(-) 438	17	2	qo-wo[	break	https://damos.hf.uio.no/4705
+RA-I	2	0	1	KN Fh(-) 2014	3	1	]ra-i	break	https://damos.hf.uio.no/1463
+RA-I-JO	3	0	1	PY Vn(-) 851	14	2	]ra-i-jo	break	https://damos.hf.uio.no/5038
+RA-I-KA	3	0	1	PY Ea(-) 208	2	2	]ra-i-ka	break	https://damos.hf.uio.no/4423
+RA-JE-U	3	0	1	KN Ga(5) 1530	5	2	ra-je-ụ	uncertain	https://damos.hf.uio.no/1364
+RA-JO	2	0	5	KN Am(2) 821	1	2	]ra-jo	break	https://damos.hf.uio.no/754
+RA-KA-TE-RA	4	0	1	PY Va(-) 15	2	3	]ra-ḳạ-te-ra	break,uncertain	https://damos.hf.uio.no/5025
+RA-KE-DA-MO-NI-JO-U-JO	8	0	1	TH Gp(-) 227	2	2	ra-]ke-da-mo-ni-jo-u-jo	break	https://damos.hf.uio.no/5410
+RA-KE-RE-WE	4	0	1	KN Xd(-) 305	1	1	]ra-ke-re-we[	break	https://damos.hf.uio.no/287
+RA-KI-NI-SE	4	1	0	SYZb7	1	1	RA-KI-NI-SE	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RA-KI-SI	3	0	1	KN X-(-) 7791	1	1	ra-ki-si[	break	https://damos.hf.uio.no/2653
+RA-KI-TA-NA-SI	5	1	0	KH60	1	1	RA-KI-TA-NA-SI	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RA-KO	2	0	2	KN Db(-) 1165	2	2	]ra-ko	break	https://damos.hf.uio.no/1071
+RA-MA-NA	3	0	1	KN Ai(2) 762	1	1	]ra-ma-na	break	https://damos.hf.uio.no/696
+RA-MA-SI	3	1	0	ZA11a	3	1	RA-MA-SI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RA-ME	2	1	0	PKZa12	4	1	RA-ME	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RA-NA-I	3	0	1	PY Xa(2) 1382	1	1	]ra-na-i	break	https://damos.hf.uio.no/5109
+RA-NA-RE	3	1	0	HT47b	1	1	RA-NA-RE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RA-NE-TO	3	0	1	KN Dv(-) 1457	2	2	]ra-ne-to	break	https://damos.hf.uio.no/1315
+RA-NO	2	0	2	KN Bk(-) 799	14	5	]ṛạ-no	break,uncertain	https://damos.hf.uio.no/732
+RA-PA	2	0	1	KN Dv(-) 9595	1	1	]̣ra-pa[	break,uncertain	https://damos.hf.uio.no/3840
+RA-PA-I-PI-JO-I	6	0	1	PY Mm(-) 11	5	2	ra-p̣ạ-i-p̣ị-j̣ọ-i	uncertain	https://damos.hf.uio.no/4769
+RA-PA-SA-KO-JO	5	0	1	PY Cn(3) 655	4	3	⌟ra-pa-sa-ko-jo	editorial	https://damos.hf.uio.no/4400
+RA-QA-RA-TO	4	0	1	KN Xf(-) 8212	1	1	ra-qa-ṛạ-to[	break,uncertain	https://damos.hf.uio.no/2913
+RA-QE-TE	3	0	1	TH Fq(-) 252	5	4	ra-qe-te[	break	https://damos.hf.uio.no/5250
+RA-RI	2	1	0	HT122a	1	1	RA-RI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RA-RI-DE	3	1	0	HT113	1	1	RA-RI-DE	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RA-RI-JO	3	0	1	KN Dl(1a) 7905	2	2	]ra-ri-jo	break	https://damos.hf.uio.no/2727
+RA-RO	2	0	1	KN Db(-) 1340	2	3	]ra-ro	break	https://damos.hf.uio.no/1236
+RA-SI-JO	3	0	1	MY Au(-) 658	2	2	]ṛạ-si-jo	break,uncertain	https://damos.hf.uio.no/5566
+RA-SO	2	0	3	KN Db(-) 1208	2	2	]ra-so	break	https://damos.hf.uio.no/1114
+RA-SO-RO	3	0	1	PY Fg(-) 253	1	2	]ṛạ-so-ro	break,uncertain	https://damos.hf.uio.no/4603
+RA-SU-TO-QE	4	0	1	KN Cg(-) 979	1	8	'ra-su-to-qe'	raised	https://damos.hf.uio.no/896
+RA-TE	2	1	0	ZA19	2	1	RA-TE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RA-TE-O	3	0	1	PY Xa(2) 1384	1	1	]ra-te-o[	break	https://damos.hf.uio.no/5110
+RA-TO-JO	3	0	1	KN Dd(-) 1342	1	2	]ra-to-jo	break	https://damos.hf.uio.no/1238
+RA-TO-PO-RO	4	0	2	KN X-(-) 5513	1	1	]̣ra-to-̣po-̣ṛọ[	break,uncertain	https://damos.hf.uio.no/1851
+RA-TU	2	0	1	KN Vf(-) 7797	1	2	]ra-tu[	break	https://damos.hf.uio.no/2659
+RA-U-KO	3	0	1	MY Z-(-) 715	1	1	]ra-u-ko	break	https://damos.hf.uio.no/5744
+RA-U-TO	3	0	1	KN Fh(-) 5477	1	1	]ṛạ-u-to[	break,uncertain	https://damos.hf.uio.no/1830
+RA-WA-E-SI-JO	5	0	1	KN E-(-) 846	1	2	]ra-wa-e-si-jo	break	https://damos.hf.uio.no/779
+RA-WA-KE	3	0	1	KN X-(-) 1027	2	5	ra-wa-ke[	break	https://damos.hf.uio.no/937
+RA-WA-KE-SI	4	0	1	KN Xd(-) 154	1	2	ra-wa-ke-ṣị[	break,uncertain	https://damos.hf.uio.no/147
+RA-WA-NI	3	0	1	KN C-(2) 911	8	2	ra-ẉạ-ṇị	uncertain	https://damos.hf.uio.no/842
+RA-WA-RA-TI-JA	5	0	1	PY An(2) 830	12	4	ra-wa-ra-ṭị-ja	uncertain	https://damos.hf.uio.no/4359
+RA-WI	2	0	2	KN Xd(-) 7609	1	1	ra-ẉị[	break,uncertain	https://damos.hf.uio.no/2528
+RA-WI-JA-JA-O	5	0	1	PY Ad(-) 686	2	5	ra-wi-ja-ja-o⌞	editorial	https://damos.hf.uio.no/4295
+RA-WO	2	0	4	KN Dv(-) 1459	1	1	ra-wo[	break	https://damos.hf.uio.no/1316
+RA-WO-TA	3	0	1	TH X-(-) 189	5	2	ra-wo-ta[	break	https://damos.hf.uio.no/5549
+RA-WO-TE	3	0	1	KN Xd(-) 330	1	1	ra-wo-te[	break	https://damos.hf.uio.no/311
+RA-ZE	2	0	1	KN Wb(1) 6058	2	2	]ra-ze[	break	https://damos.hf.uio.no/2126
+RA-ZO	2	0	1	KN C-(-) 6021	2	2	]ra-zo[	break	https://damos.hf.uio.no/2112
+RA2-DU	2	1	0	HT49a	2	2	RA₂-DU	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RA2-TI	2	1	0	HT108	6	2	RA₂-TI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RE-A	2	0	1	KN R-(-) 1815	1	4	re-ạ	uncertain	https://damos.hf.uio.no/1447
+RE-A-JA	3	1	0	KH97a	1	1	RE-A-JA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RE-I-KE	3	1	0	PSZa2	1	1	RE-I-KE	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RE-JA	2	2	3	PKZa16	2	1	RE-JA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RE-JA-I	3	0	1	KN M-(-) 7394	2	2	]ṛẹ-ja-i	break,uncertain	https://damos.hf.uio.no/2356
+RE-JO	2	0	1	KN Dl(1a) 938	1	2	]ṛẹ-jo	break,uncertain	https://damos.hf.uio.no/867
+RE-KA-SE-RA-WO	5	0	1	KN Vc(7) 285	1	1	]re-ka-se-ra-wo	break	https://damos.hf.uio.no/267
+RE-KA-TA	3	0	1	KN Bk(-) 806	9	4	re-ka-ṭạ	uncertain	https://damos.hf.uio.no/739
+RE-KE	2	0	1	PY Wa(1) 930	1	1	]re-ke	break	https://damos.hf.uio.no/5055
+RE-KI-SI	3	0	1	KN X-(-) 7712	2	2	]re-ki-si	break	https://damos.hf.uio.no/2593
+RE-MA-TA	3	0	1	PY Ep(-) 539	7	15	]ṛẹ-ma-ta	break,uncertain	https://damos.hf.uio.no/4577
+RE-MI-SI-JO	4	0	1	KN Xd(-) 329	1	1	]ṛẹ-mi-si-jo	break,uncertain	https://damos.hf.uio.no/310
+RE-MO	2	0	1	KN Od(1) 691	1	4	re-mo[	break	https://damos.hf.uio.no/628
+RE-NE-O	3	0	1	KN L-(-) 758	1	2	]re-ne-o	break	https://damos.hf.uio.no/692
+RE-O	2	0	2	KN Oa(-) 732	1	1	]re-o	break	https://damos.hf.uio.no/667
+RE-PI-RU-NU-WE	5	0	1	KN Fh(-) 384	1	1	]re-pi-ru-nu-we[	break	https://damos.hf.uio.no/365
+RE-SA	2	1	0	THEZb15	1	1	RE-SA	unlocated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RE-SI	2	0	1	KN Lc(1) 561	1	4	ṛẹ-si	uncertain	https://damos.hf.uio.no/512
+RE-SI-JO	3	0	1	KN X-(-) 7900	1	2	re-si-jo[	break	https://damos.hf.uio.no/2724
+RE-SI-WE-I	4	0	1	PY An(-) 18	4	2	ṛẹ-ṣị-we-i	uncertain	https://damos.hf.uio.no/4325
+RE-SU	2	1	0	HT37	3	1	RE-SU	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RE-TA	2	0	1	KN B-(-) 779	1	2	]re-ta	break	https://damos.hf.uio.no/712
+RE-TA2	2	1	0	HT125b	4	1	RE-TA₂	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RE-TI	2	2	0	MA2b	1	1	RE-TI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RE-TO	2	0	2	KN C-(2) 912	12	2	]ṛẹ-to	break,uncertain	https://damos.hf.uio.no/843
+RE-TU	2	1	0	HT42+59	10	1	RE-TU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RE-U	2	0	5	KN Ld(1) 649	1	4	⟦re-ụ⟧[	erasure,break,uncertain	https://damos.hf.uio.no/591
+RE-U-KA-TA-RA-JA	6	0	1	PY Vn(-) 851	12	5	re-u-ka-ta-ra-ja[	break	https://damos.hf.uio.no/5038
+RE-WA	2	0	1	KN X-(-) 7994	1	1	]re-wa	break	https://damos.hf.uio.no/2782
+RE-WA-DI-JO	4	0	1	TH X-(-) 189	4	2	re-wa-di-j̣ọ[	break,uncertain	https://damos.hf.uio.no/5549
+RE-WE	2	0	1	KN As(3) 1518	4	2	]ṛẹ-we	break,uncertain	https://damos.hf.uio.no/1354
+RI-DE-JA	3	0	1	MY X-(-) 707	7	2	]ṛị-de-ja	break,uncertain	https://damos.hf.uio.no/5638
+RI-DI-NE-TO	4	0	1	KN Dv(-) 1412	1	1	]ri-di-ne-to[	break	https://damos.hf.uio.no/1288
+RI-JA	2	1	1	HT55b	3	1	RI-JA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RI-JA-TA	3	0	1	KN Dv(-) 1411	1	1	]ri-ja-ta	break	https://damos.hf.uio.no/1287
+RI-KU-WE	3	0	2	PY Jn(1) 692	7	6	ṛị-ḳụ-we	uncertain	https://damos.hf.uio.no/4691
+RI-MA	2	0	1	PY Qa(-) 1259	1	3	ṛị-ma	uncertain	https://damos.hf.uio.no/4900
+RI-MI-JO	3	0	1	KN E-(-) 4466	1	2	]ri-mi-jo	break	https://damos.hf.uio.no/1539
+RI-NA-JO	3	0	1	KN Mc(-) 5818	2	2	]ri-na-j̣ọ[	break,uncertain	https://damos.hf.uio.no/2014
+RI-RO	2	0	1	KN Dv(-) 5291	2	2	]ri-ro	break	https://damos.hf.uio.no/1751
+RI-RU-MA-TI	4	1	0	PH(?)31b	10	1	RI-RU-MA-TI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RI-SA-TA	3	0	1	KN Da(-) 1091	1	1	]ri-sa-ta	break	https://damos.hf.uio.no/998
+RI-SI-JA	3	0	1	KN X-(-) 453	2	2	]ri-si-ja	break	https://damos.hf.uio.no/421
+RI-SU-MA	3	2	0	HT115a	9	1	RI-SU-MA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RI-TA-MA-NU-WI	5	1	0	HT115a	2	1	RI-TA-MA-NU-WI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RI-TI	2	0	1	KN X-(-) 9452	1	1	]ṛị-ti[	break,uncertain	https://damos.hf.uio.no/3725
+RI-TO	2	0	1	KN Od(4) 7440	1	2	]ṛị-to	break,uncertain	https://damos.hf.uio.no/2391
+RI-TO-WO	3	0	1	KN Vc(6) 171	1	1	]ri-to-wo	break	https://damos.hf.uio.no/162
+RI-WA	2	0	1	KN X-(-) 9011	2	1	]ri-wa[	break	https://damos.hf.uio.no/3334
+RO-JO	2	0	2	PY An(5) 435	8	2	]ṛọ-j̣ọ	break,uncertain	https://damos.hf.uio.no/4346
+RO-KA	2	0	1	MY Oe(-) 112	2	2	ṛọ-ka	uncertain	https://damos.hf.uio.no/5588
+RO-KI-JO	3	0	1	PY Cn(3) 655	13	4	ṛọ-ḳị-j̣ọ	uncertain	https://damos.hf.uio.no/4400
+RO-NI	2	1	0	HT26b	2	1	RO-NI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RO-NO-DE	3	0	1	TH Av(-) 104	1	5	]ro-no-de	break	https://damos.hf.uio.no/5203
+RO-QA	2	1	0	SYZa11	1	2	RO-QA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RO-QO-TA	3	0	1	PY An(3) 661	10	7	ṛọ-qo-ta	uncertain	https://damos.hf.uio.no/4356
+RO-SI-JA	3	0	1	PY Na(1) 197	2	2	]ro-si-ja[	break	https://damos.hf.uio.no/4793
+RO-SI-RA	3	1	0	ZA9	5	1	RO-SI-RA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RO-TI-JO	3	0	1	KN As(1) 607	4	4	]ṛọ-ti-jo	break,uncertain	https://damos.hf.uio.no/554
+RO-TO-QA	3	0	1	KN Fh(-) 391	1	1	]ro-to-qa	break	https://damos.hf.uio.no/372
+RO-U-SI	3	0	1	PY Mn(2) 1411	4	4	ro-u-si[	break	https://damos.hf.uio.no/4781
+RO-WE	2	0	1	KN Vs(1) 5872	3	2	]ro-we	break	https://damos.hf.uio.no/2037
+RO-ZA	2	0	1	TH Fq(-) 221	2	2	]ro-za	break	https://damos.hf.uio.no/5236
+RU-A2	2	0	1	KN Bk(-) 806	8	6	ru-ạ2[	break,uncertain	https://damos.hf.uio.no/739
+RU-DI	2	2	0	HT141	4	1	RU-DI	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RU-DO-RO-I	4	0	1	KN Fh(-) 5498	2	5	ru-do-ro-ị	uncertain	https://damos.hf.uio.no/1840
+RU-I	2	0	1	TH Z-(-) 868	1	1	ṛụ-ị	uncertain	https://damos.hf.uio.no/5780
+RU-I-KO	3	1	0	HT24a	7	2	RU-I-KO	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RU-KA	2	0	1	KN X-(-) 5968	1	3	ru-ka[	break	https://damos.hf.uio.no/2088
+RU-KI	2	0	3	KN Fh(-) 9072	2	2	ru-ki[	break	https://damos.hf.uio.no/3384
+RU-KO-A2-KE-RE-U-TE	7	0	1	PY Jn(1) 415	1	2	ru-ko-a2-ḳẹ-re-u-te	uncertain	https://damos.hf.uio.no/4685
+RU-MA	2	1	0	HT64	4	1	RU-MA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RU-MI	2	1	0	ARKH2	6	1	RU-MI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RU-NI	2	1	0	HT25a	4	1	RU-NI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RU-O-WO	3	0	1	KN Sc(2) 130	1	1	]ṛụ-o-wo	break,uncertain	https://damos.hf.uio.no/125
+RU-PO	2	0	1	KN Uf(1) 7495	2	2	]ru-po	break	https://damos.hf.uio.no/2435
+RU-PO-TO	3	0	1	KN Xd(5) 92	1	1	]ru-po-to[	break	https://damos.hf.uio.no/88
+RU-RA2	2	1	0	HT11b	2	1	RU-RA₂	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+RU-SI	2	0	2	KN Ak(1) 634	4	4	ru-si[	break	https://damos.hf.uio.no/578
+RU-WA	2	0	3	KN Vc(5) 7614	1	1	ru-wa[	break	https://damos.hf.uio.no/2532
+RU-WO	2	0	3	KN B-(2) 164	3	4	]ru-ẉọ	break,uncertain	https://damos.hf.uio.no/155
+RU-WO-I-KO	4	0	1	KN Db(-) 2020	2	2	]ru-wo-i-ko	break	https://damos.hf.uio.no/1466
+RU-WO-WE-JA	4	0	1	KN L-(-) 586	3	2	]ṛụ-wo-we-ja	break,uncertain	https://damos.hf.uio.no/536
+SA-DO-RO-JO	4	0	1	KN B-(1) 809	2	2	]sa-do-ro-jo	break	https://damos.hf.uio.no/742
+SA-KA-RI-JO	4	0	1	KN Vs(2) 1523	5	2	]sa-ka-ri-jo	break	https://damos.hf.uio.no/1359
+SA-MA-JA-SO	4	0	2	KN Dv(-) 5054	2	2	sa-ma-ja-ṣọ	uncertain	https://damos.hf.uio.no/1596
+SA-MA-RU	3	0	1	KN V-(3) 655	1	7	]sa-ma-ru[	break	https://damos.hf.uio.no/596
+SA-MA-TI	3	1	0	HT39	4	1	SA-MA-TI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SA-ME	2	0	2	KN Bk(-) 805	1	3	]ṣạ-me	break,uncertain	https://damos.hf.uio.no/738
+SA-ME-U	3	0	1	KN L-(3) 455	2	2	]sa-me-u[	break	https://damos.hf.uio.no/423
+SA-MU	2	0	1	KN Od(1) 667	4	2	sa-mu[	break	https://damos.hf.uio.no/604
+SA-NA-SO	3	0	1	KN Nc(-) 5787	1	1	sa-na-so[	break	https://damos.hf.uio.no/2006
+SA-NE	2	1	0	HT53a	2	1	SA-NE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SA-NO	2	0	1	KN Dq(3) 46	2	2	]sa-no	break	https://damos.hf.uio.no/43
+SA-NU-WE-SI-JO	5	0	1	KN X-(-) 1525	5	2	]̣sa-nu-we-si-jo[	break,uncertain	https://damos.hf.uio.no/1361
+SA-NWA-TA	3	0	1	TH Av(-) 106	6	2	]sa-nwa-ta	break	https://damos.hf.uio.no/5204
+SA-PA-NU-WO	4	0	1	KN X-(-) 999	1	1	sa-pa-nu-wo⌞	editorial	https://damos.hf.uio.no/915
+SA-PI-TI-NE-WE-JO	6	0	2	KN F-(2) 841	1	4	sa-pi-ti-ṇẹ-we-jo	uncertain	https://damos.hf.uio.no/774
+SA-PO	2	1	0	HT16	5	1	SA-PO	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SA-PU	2	1	0	KN32b	3	1	SA-PU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SA-RA	2	2	0	HT62+73	1	1	SA-RA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SA-RA-DI	3	1	0	HT27a	10	1	SA-RA-DI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SA-RA-ME	3	1	0	IOZa12	2	1	SA-RA-ME	part	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SA-RA-PE-DO	4	0	1	PY Er(-) 880	2	2	sa-ra-pe-do[	break	https://damos.hf.uio.no/4585
+SA-RI	2	1	1	ZA21b	4	1	SA-RI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SA-RO	2	4	0	HT17	2	1	SA-RO	alternative	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SA-RO-QE	3	1	0	HT62+73	18	1	SA-RO-QE	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SA-SA-ME	3	1	0	HT23a	12	1	SA-SA-ME	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SA-SO	2	0	1	KN Xg(-) 1901	1	1	sa-so[	break	https://damos.hf.uio.no/1452
+SA-TI-QI-TO	4	0	1	KN Ap(1) 639	20	14	sa-ti-q̣ị-ṭọ	uncertain	https://damos.hf.uio.no/582
+SA-TO	2	0	2	KN X-(-) 7735	1	2	]ṣạ-to	break,uncertain	https://damos.hf.uio.no/2608
+SA-VIN	2	2	0	HT114b	1	1	SA-VIN	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SA-WA-TI	3	0	1	MY Cp(-) 7	3	3	sa-wa-ti[	break	https://damos.hf.uio.no/5891
+SE-I	2	1	0	KH97b	1	1	SE-I	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SE-JE	2	1	0	LACHZa1	1	5	SE-JE	division	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SE-KA-NA-SI	4	1	0	SYZa3	1	2	SE-KA-NA-SI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SE-ME-NI	3	0	1	KN Vs(1) 5872	4	2	]se-me-ni[	break	https://damos.hf.uio.no/2037
+SE-SA-PA3	3	1	0	PH2	4	1	SE-SA-PA₃	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SE-SI	2	1	0	GO2v	2	6	SE-SI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SE-SI-TA	3	1	0	PKZb19	1	1	SE-SI-TA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SE-TE-JO	3	0	1	KN X-(-) 8167	1	2	]se-te-jo	break	https://damos.hf.uio.no/2879
+SE-TO	2	0	1	KN X-(-) 8709	1	1	se-to[	break	https://damos.hf.uio.no/3219
+SE-TO-I-JO	4	0	1	KN X-(-) 9327	1	1	]ṣẹ-to-i-j̣ọ[	break,uncertain	https://damos.hf.uio.no/3616
+SE-U	2	0	2	KN Dk(2) 1399	2	2	]se-u	break	https://damos.hf.uio.no/1280
+SE-WA-AU-DE	4	1	0	ZAZg35	1	3	SE-WA-AU-DE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SE-WE	2	0	1	PY Mb(1) 1433	1	1	]se-we	break	https://damos.hf.uio.no/4765
+SE-WE-RI-WO-WA-ZO	6	0	1	PY Fn(2) 324	4	2	se-ẉẹ-ri-wo-wa-zo	uncertain	https://damos.hf.uio.no/4612
+SE-WO-TE	3	0	1	PY An(5) 233	4	2	]se-wo-te	break	https://damos.hf.uio.no/4338
+SI-CYP	2	2	0	HT130	8	1	SI-CYP	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SI-DA-O-NE	4	0	1	KN Gg(3) 717	2	2	]ṣị-da-o-ne	break,uncertain	https://damos.hf.uio.no/653
+SI-DU	2	1	0	HT123+124b	9	1	SI-DU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SI-I-SI	3	1	0	KH51	1	1	SI-I-SI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SI-JA	2	0	5	KN Fh(-) 462	2	2	]si-ja	break	https://damos.hf.uio.no/429
+SI-JA-QO	3	0	1	KN As(1) 566	2	2	]ṣị-ja-qo	break,uncertain	https://damos.hf.uio.no/517
+SI-JO	2	0	8	KN Dv(-) 7245	1	2	]ṣị-jo	break,uncertain	https://damos.hf.uio.no/2263
+SI-JO-JO	3	0	2	KN Da(-) 7165	1	2	]si-jo-'jo'	break,raised	https://damos.hf.uio.no/2235
+SI-KI-NE	3	1	0	HT116a	13	1	SI-KI-NE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SI-MI-DO	3	0	1	KN As(1) 607	3	4	ṣị-mi-do	uncertain	https://damos.hf.uio.no/554
+SI-MI-JO	3	0	1	MY Ge(-) 602	2	5	]ṣị-mi-jo	break,uncertain	https://damos.hf.uio.no/5572
+SI-NA	2	1	0	KH40	2	1	SI-NA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SI-NA-JO	3	0	1	KN Fh(-) 5471	1	2	]ṣị-na-jo	break,uncertain	https://damos.hf.uio.no/1827
+SI-NI	2	1	0	THEZb1	1	1	SI-NI	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SI-NI-JA	3	0	1	KN X-(-) 7848	1	2	]si-ni-ja	break	https://damos.hf.uio.no/2696
+SI-NU-MO-RO	4	0	1	KN Mc(-) 4456	1	3	'si-nu-mo-ro'	raised	https://damos.hf.uio.no/1530
+SI-PO-RO	3	0	3	PY Aq(-) 218	19	2	si-p̣ọ-ṛọ	uncertain	https://damos.hf.uio.no/4365
+SI-PU	2	1	0	HTZb161	1	1	SI-PU	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SI-QA	2	0	1	KN Ai(3) 7745	1	4	si-q̣ạ	uncertain	https://damos.hf.uio.no/2617
+SI-RA-PE-TE-SO	5	0	1	KN V-(4) 832	2	2	si-ra-pe-te-ṣọ	uncertain	https://damos.hf.uio.no/765
+SI-RA-RI-JA	4	0	1	KN Lc(2) 512	2	2	si-ra-ri-ja[	break	https://damos.hf.uio.no/468
+SI-RA-RI-JO	4	0	1	TI Z-(-) 29	1	1	si-ra-]ṛị-jo	break,uncertain	https://damos.hf.uio.no/5849
+SI-RA-SI-JA	4	0	1	KN X-(-) 974	1	3	ṣị-ra-si-ja	uncertain	https://damos.hf.uio.no/894
+SI-RA-SO	3	0	1	KN As(1) 604	1	6	'si-ṛạ-so'	uncertain,raised	https://damos.hf.uio.no/552
+SI-RE-WE	3	0	1	KN B-(-) 779	2	2	]si-re-we	break	https://damos.hf.uio.no/712
+SI-RI-JO-JO	4	0	1	PY Eb(-) 159	2	4	si-ṛị-j̣ọ-jo⌞	uncertain,editorial	https://damos.hf.uio.no/4478
+SI-TE	2	2	0	MILZb3	1	1	SI-TE	unlocated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SI-TO-KO	3	0	1	TH Av(-) 104	1	4	si-to-ko[	break	https://damos.hf.uio.no/5203
+SI-TO-PO	3	0	1	KN As(1) 608	4	19	si-to-p̣ọ[	break,uncertain	https://damos.hf.uio.no/555
+SI-TU-RA2-RE	4	1	0	HT3	10	1	SI-TU-RA₂-RE	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SI-WE	2	0	1	KN Wb(1) 6058	1	2	]ṣị-we	break,uncertain	https://damos.hf.uio.no/2126
+SO-DE	2	0	2	PY Fr(-) 1207	1	2	]so-de	break	https://damos.hf.uio.no/4636
+SO-I-NE	3	0	1	MY X-(-) 707	4	2	]ṣọ-i-ne	break,uncertain	https://damos.hf.uio.no/5638
+SO-MO	2	0	1	KN Dv(-) 9596	1	1	]̣so-ṃọ[	break,uncertain	https://damos.hf.uio.no/3841
+SO-NI-JA	3	0	1	VOL X-(-) 1	1	2	]ṣọ-ni-ja	break,uncertain	https://damos.hf.uio.no/5887
+SO-TU-WO-NO	4	0	1	KN Ce(-) 166	3	2	]ṣọ-tu-wo-no	break,uncertain	https://damos.hf.uio.no/157
+SO-U-RO	3	0	2	PY En(-) 609	13	2	so-u-ro	break	https://damos.hf.uio.no/4560
+SU-DI-NI-KO	4	0	1	KN De(-) 1151	2	2	]̣su-di-ni-ko	break,uncertain	https://damos.hf.uio.no/1057
+SU-DU	2	1	0	HT42+59	9	1	SU-DU	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SU-JU-TA	3	1	0	KN22a	1	1	SU-JU-TA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SU-KI	2	1	0	HT49a	6	1	SU-KI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SU-KI-RI	3	0	1	KN X-(-) 7562	2	2	]̣su-ki-ri[	break,uncertain	https://damos.hf.uio.no/2491
+SU-PA	2	1	0	ZA13	2	1	SU-PA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SU-PU2	2	1	0	HT63	3	1	SU-PU₂	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SU-RA	2	0	1	KN Xg(-) 8101	1	2	]su-ra	break	https://damos.hf.uio.no/2832
+SU-RE	2	1	0	HT32	7	1	SU-RE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+SU-TI-JO	3	0	1	KN Dv(-) 8193	1	1	]su-ti-jo	break	https://damos.hf.uio.no/2897
+TA-A-RO	3	0	1	MAM Z-(-) 1	1	1	ṭạ-ạ-ṛọ	uncertain	https://damos.hf.uio.no/5731
+TA-I-AROM	3	3	0	HT39	1	1	TA-I-AROM	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TA-I-DA	3	0	1	TH Ug(-) 13	1	1	]ta-i-da	break	https://damos.hf.uio.no/5455
+TA-I-PO	3	0	1	KN Da(-) 8201	2	2	ṭạ-ị-p̣ọ	uncertain	https://damos.hf.uio.no/2902
+TA-JA	2	1	0	HTZd157+156	5	1	TA-JA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TA-JA-NO	3	0	1	KN Dv(-) 7240	1	1	]ta-ja-no	break	https://damos.hf.uio.no/2260
+TA-JO	2	0	2	KN Nc(-) 5772	1	1	]ta-jo	break	https://damos.hf.uio.no/2001
+TA-JO-JO	3	0	1	KN Ak(1) 5918	1	2	]ṭạ-jo-jo[	break,uncertain	https://damos.hf.uio.no/2064
+TA-KE	2	1	0	ZA21a	6	1	TA-KE	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TA-KO-RO	3	0	1	KN Uf(2) 837	2	2	]ta-ko-ro	break	https://damos.hf.uio.no/770
+TA-MA-PI	3	1	0	ZA21a	9	1	TA-MA-PI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TA-ME-JE-U	4	0	1	TH Av(-) 106	5	2	]ta-me-je-u	break	https://damos.hf.uio.no/5204
+TA-MI	2	1	0	HT66	4	1	TA-MI	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TA-NA	2	0	1	MY X-(-) 1	1	2	]ta-na	break	https://damos.hf.uio.no/5634
+TA-NA-DU	3	0	1	KN X-(-) 5617	1	2	]ta-na-ḍụ[	break,uncertain	https://damos.hf.uio.no/1921
+TA-NA-MA-JE	4	1	0	PEZg6	3	1	TA-NA-MA-JE	unlocated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TA-NA-QO	3	0	1	KN Ai(3) 825	1	2	]ta-na-qo	break	https://damos.hf.uio.no/758
+TA-NA-SU-TE-KE	5	1	0	PRZa1	1	1	TA-NA-SU-TE-KE	excluded,internal	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TA-NE	2	1	0	HT135b	2	2	TA-NE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TA-NO	2	0	1	KN X-(-) 9331	2	1	]ṭạ-ṇọ[	break,uncertain	https://damos.hf.uio.no/3619
+TA-NU-MU-TI	4	1	0	KNZa10	1	1	TA-NU-MU-TI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TA-O	2	0	3	KN Dq(3) 7119	1	2	]ta-o	break	https://damos.hf.uio.no/2211
+TA-PI	2	1	0	ARKH1a	1	1	TA-PI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TA-PI-SI-DI	4	1	0	HT4	5	1	TA-PI-SI-DI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TA-QA-RA	3	0	1	KN Od(4) 7752	2	3	ta-qa-ra[	break	https://damos.hf.uio.no/2622
+TA-QA-RA-TE	4	0	1	KN Od(1) 524	3	3	ta-qa-ra-te[	break	https://damos.hf.uio.no/480
+TA-QE	2	0	1	PY Un(-) 1321	3	2	]ta-qe	break	https://damos.hf.uio.no/5020
+TA-RA-JO	3	0	1	KN L-(-) 433	1	1	]ta-ra-jo	break	https://damos.hf.uio.no/401
+TA-RA-KE-WI	4	0	1	PY An(1) 172	11	4	ta-ra-ke-wi[	break	https://damos.hf.uio.no/4333
+TA-RA2	2	0	1	KN Ai(-) 632	1	1	]ta-ra2	break	https://damos.hf.uio.no/577
+TA-RE-WO	3	0	1	KN Dp(-) 43	1	1	]ta-re-wo	break	https://damos.hf.uio.no/40
+TA-RO	2	0	3	KN Dg(-) 1318	2	2	]ṭạ-ro	break,uncertain	https://damos.hf.uio.no/1216
+TA-SI	2	0	1	TH Gp(-) 175	3	2	]ta-si	break	https://damos.hf.uio.no/5394
+TA-SI-KO-NO	4	0	1	KN Ga(2) 7367	2	5	ta-si-ko-ṇọ	uncertain	https://damos.hf.uio.no/2338
+TA-TE-I-KE-ZA-RE	6	1	0	KNZf31	1	17	TA-TE-I-KE-ZA-RE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TA-TI-JO	3	0	1	KN X-(-) 7894	1	1	]ṭạ-ti-jo[	break,uncertain	https://damos.hf.uio.no/2720
+TA-U	2	1	0	KH52	3	1	TA-U	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TA-WO	2	0	1	KN X-(-) 7924	1	1	]ta-wo[	break	https://damos.hf.uio.no/2739
+TA-WO-NO	3	0	1	TH Ug(-) 10	2	1	]ta-wo-no[	break	https://damos.hf.uio.no/5452
+TA-ZA	2	0	2	KN Db(-) 1247	1	1	]̣ta-za	break,uncertain	https://damos.hf.uio.no/1152
+TA-ZO-TE-JA	4	0	1	PY Vn(-) 851	11	5	ta-zo-te-ja[	break	https://damos.hf.uio.no/5038
+TA2-CYP	2	1	0	KH60	3	1	TA₂-CYP	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TE-AROM	2	1	0	ZA20	6	1	TE-AROM	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TE-DE-NE-O	4	0	3	TH Ft(-) 211	2	4	te[-de-ne-o	break	https://damos.hf.uio.no/5356
+TE-I-JO	3	0	1	PY Ea(-) 421	2	2	]te-i-jo	break	https://damos.hf.uio.no/4432
+TE-JA	2	1	1	PYRZb5	1	1	TE-JA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TE-JA-RO	3	0	3	KN V-(3) 479	8	4	te-ja-ṛọ	uncertain	https://damos.hf.uio.no/443
+TE-JE	2	0	1	PY Fn(1) 979	2	2	]te-j̣ẹ[	break,uncertain	https://damos.hf.uio.no/4623
+TE-ME-DA-I	4	1	0	THEtab.5	1	2	TE-ME-DA-I	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TE-ME-U	3	0	1	KN Xd(-) 319	1	1	te-me-u[	break	https://damos.hf.uio.no/300
+TE-MI-DWE	3	0	1	KN So(-) 894	1	6	'te-mi-dwe'	raised	https://damos.hf.uio.no/825
+TE-MI-TI-JA	4	0	1	PY On(-) 300	12	8	]te-mi-ti-ja	break	https://damos.hf.uio.no/4893
+TE-NA-JA-SO	4	0	1	KN As(1) 604	3	6	te-ṇạ-ja-so[	break,uncertain	https://damos.hf.uio.no/552
+TE-NI	2	1	0	HT96a	8	4	TE-NI	division	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TE-NO-U	3	0	1	TH X-(-) 152	3	2	te-no-ụ[	break,uncertain	https://damos.hf.uio.no/5543
+TE-NU-RE	3	1	0	KH6	3	1	TE-NU-RE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TE-O-DO-RA-QE	5	0	1	MY V-(-) 659	4	4	te-o-do-ra-'qe'	raised	https://damos.hf.uio.no/5622
+TE-O-NE	3	0	1	KN Ai(4) 7962	1	1	]ṭẹ-ọ-ne	break,uncertain	https://damos.hf.uio.no/2762
+TE-O-PO-QO	4	0	1	PY An(-) 39	21	4	te-o-po-q̣ọ[	break,uncertain	https://damos.hf.uio.no/4329
+TE-PI-JA-QE	4	0	1	PY Fn(2) 324	23	2	]te-pi-ja-qe	break	https://damos.hf.uio.no/4612
+TE-QA-JO-I	4	0	2	TH Gp(-) 178	1	2	te-qa-jo-i[	break	https://damos.hf.uio.no/5396
+TE-QA-TA-QE	4	0	1	PY An(4) 610	15	7	te-qa-ta-q̣ẹ	uncertain	https://damos.hf.uio.no/4350
+TE-RA	2	0	1	KN Vs(2) 958	2	3	te-ṛạ[	break,uncertain	https://damos.hf.uio.no/883
+TE-RA-A2	3	0	1	TH Ug(-) 17	1	6	te-ra-a2[	break	https://damos.hf.uio.no/5459
+TE-RA-U-RE-O	5	0	1	PY Sa(-) 22	1	1	]te-ra-u-re-o	break	https://damos.hf.uio.no/4925
+TE-RA2	2	0	1	KN Xd(-) 7585	1	1	te-ra2[	break	https://damos.hf.uio.no/2511
+TE-RE	2	0	3	KN C-(2) 912	4	6	]te-re[	break	https://damos.hf.uio.no/843
+TE-RE-TA-O	4	0	1	PY Er(-) 312	5	2	te-re-ta-o[	break	https://damos.hf.uio.no/4584
+TE-RE-U	3	0	1	KN Xf(-) 8214	2	2	]te-re-u	break	https://damos.hf.uio.no/2915
+TE-RI-A2	3	0	1	TH Gp(-) 157	2	2	te-ri-a2[	break	https://damos.hf.uio.no/5386
+TE-RO	2	0	1	KN L-(-) 7408	1	2	]te-ro	break	https://damos.hf.uio.no/2366
+TE-RU	2	0	1	KN X-(-) 8609	2	1	]ṭẹ-ru[	break,uncertain	https://damos.hf.uio.no/3152
+TE-RU-RO	3	0	2	KN Dd(-) 1380	2	2	]̣te-ru-ro	break,uncertain	https://damos.hf.uio.no/1266
+TE-RU-WO-TE	4	0	1	KN Cf(-) 922	1	1	]te-ru-wo-te	break	https://damos.hf.uio.no/851
+TE-SO	2	0	1	KN As(1) 604	3	2	]te-so	break	https://damos.hf.uio.no/552
+TE-SU-DE-SE-KE-I	6	1	0	KNZf31	1	9	TE-SU-DE-SE-KE-I	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TE-TA	2	0	1	KN Vc(5) 7838	1	1	]te-ta	break	https://damos.hf.uio.no/2690
+TE-TE	2	1	0	ZA23	3	1	TE-TE	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TE-TO	2	0	1	KN De(-) 1109	2	2	]te-to	break	https://damos.hf.uio.no/1016
+TE-U	2	0	4	KN Dk(2) 1066	2	2	]ṭẹ-u	break,uncertain	https://damos.hf.uio.no/973
+TE-U-PO-RO	4	0	1	PY An(2) 830	9	6	te-u-po-ṛọ	uncertain	https://damos.hf.uio.no/4359
+TE-WA	2	0	2	KN V-(1) 77	1	2	]te-wa	break	https://damos.hf.uio.no/73
+TE-WA-TE-U	4	0	2	KN Uf(-) 5763	1	2	]ṭẹ-wa-te-u	break,uncertain	https://damos.hf.uio.no/1996
+TE-WE	2	0	3	KN Nc(-) 8309	1	1	]te-we	break	https://damos.hf.uio.no/2967
+TE-WI-JA	3	0	2	KN X-(-) 2132	1	1	]te-wi-ja[	break	https://damos.hf.uio.no/1476
+TE-ZU	2	1	0	PH13c	1	1	TE-ZU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TI-DA-ME	3	0	1	KH Z-(-) 23	1	1	]ti-da-ṃẹ[	break,uncertain	https://damos.hf.uio.no/5701
+TI-DA-TA	3	1	0	HT123+124b	3	1	TI-DA-TA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TI-DU-NI	3	1	0	HT49a	8	1	TI-DU-NI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TI-E-SI	3	0	1	PY Na(1) 1179	1	1	]ṭị-e-si	break,uncertain	https://damos.hf.uio.no/4884
+TI-JA-NO	3	0	1	KN Np(1) 273	1	1	]ti-ja-no	break	https://damos.hf.uio.no/259
+TI-JO	2	0	7	KN Da(-) 1352	2	2	]ti-jo	break	https://damos.hf.uio.no/1243
+TI-KE-WO	3	0	1	PY Cn(3) 655	7	4	ti-ḳẹ-wo	uncertain	https://damos.hf.uio.no/4400
+TI-ME-NO	3	0	1	PY Er(-) 880	1	3	]ti-me-no	break	https://damos.hf.uio.no/4585
+TI-MI-NU-WO	4	0	1	KN Ga(2) 34	1	4	ti-mi-ṇụ-ẉọ[	break,uncertain	https://damos.hf.uio.no/31
+TI-MI-TO-QO	4	0	1	PY Xa(-) 412	3	3	ti-ṃị-to-qo	uncertain	https://damos.hf.uio.no/5096
+TI-MI-TO-QO-RE	5	0	1	PY Aq(-) 218	19	3	ti-mi-to-qo-ṛẹ	uncertain	https://damos.hf.uio.no/4365
+TI-NA	2	1	0	PH16a	1	1	TI-NA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TI-NI	2	1	0	HT51a	5	1	TI-NI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TI-NO-DE	3	0	1	PY Fr(4) 1223	1	2	]ti-no-de	break	https://damos.hf.uio.no/4649
+TI-NWA-TI	3	0	1	PY La(1) 633	1	1	ti-nwa-ti[	break	https://damos.hf.uio.no/4715
+TI-RI	2	0	5	KN Ld(2) 788	1	3	ti-ri[	break	https://damos.hf.uio.no/721
+TI-RI-SA-TA	4	0	1	KN Ce(-) 61	5	2	ti-ri-sa-ta[	break	https://damos.hf.uio.no/58
+TI-RI-SI	3	0	1	PY Ub(1) 1318	4	11	ti-ri-ṣị	uncertain	https://damos.hf.uio.no/4999
+TI-RI-TI	3	0	1	KN Ga(2) 428	2	2	ti-ri-ti[	break	https://damos.hf.uio.no/396
+TI-RO	2	0	2	KN Dv(-) 1607	2	2	]ti-ro	break	https://damos.hf.uio.no/1412
+TI-SA	2	1	0	HT31	1	2	TI-SA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TI-TA-MA	3	0	2	KN X-(-) 5881	1	2	]ti-ta-ma	break	https://damos.hf.uio.no/2042
+TI-TO	2	0	1	TI Sl(-) 8	3	4	ti-ṭọ	uncertain	https://damos.hf.uio.no/5647
+TI-TU	2	0	2	PY Cn(5) 254	3	6	ti-tu[	break	https://damos.hf.uio.no/4380
+TI-WA-TI-JA	4	0	1	KN Ap(1) 618	2	2	ṭị-wa-ti-ja	uncertain	https://damos.hf.uio.no/565
+TI-WO	2	0	1	PY Xn(-) 1135	2	2	]ti-wo[	break	https://damos.hf.uio.no/5156
+TI-ZA	2	0	1	KN Dl(1a) 7141	2	2	]ti-za	break	https://damos.hf.uio.no/2227
+TO-DE	2	0	1	KN Fh(-) 5468	1	1	]to-de[	break	https://damos.hf.uio.no/1826
+TO-I-JA	3	0	1	KN Dq(4) 438	2	2	]to-i-ja	break	https://damos.hf.uio.no/406
+TO-I-QE	3	0	1	PY Na(1) 520	1	2	to-ị-qe	uncertain	https://damos.hf.uio.no/4825
+TO-JO-QE	3	0	1	PY Eb(-) 156	3	6	to-jo-q̣ẹ	uncertain	https://damos.hf.uio.no/4477
+TO-MA	2	0	1	TH Ug(-) 16	1	3	to-ma[	break	https://damos.hf.uio.no/5458
+TO-MA-KO	3	0	1	KN Ch(-) 897	1	3	'to-ma-ko'	raised	https://damos.hf.uio.no/828
+TO-MO	2	0	1	PY An(6) 101	1	2	]ṭọ-mo	break,uncertain	https://damos.hf.uio.no/4330
+TO-NA-PE	3	0	1	PY Cr(-) 868	5	2	]ṭọ-na-pe	break,uncertain	https://damos.hf.uio.no/4411
+TO-PA-PO-RO	4	0	1	TH Fq(-) 341	2	2	]ṭọ-pa-po-ro[	break,uncertain	https://damos.hf.uio.no/5286
+TO-PA3-DI	3	1	0	PKZb26	1	1	TO-PA3-DI	unstated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TO-PO-WO	3	0	1	TH Fq(-) 238	2	2	]to-po-wo[	break	https://damos.hf.uio.no/5241
+TO-RE	2	0	1	PY Xa(-) 412	1	1	to-ṛẹ	uncertain	https://damos.hf.uio.no/5096
+TO-RO	2	0	2	KN Dc(-) 5687	2	2	]̣to-ro	break,uncertain	https://damos.hf.uio.no/1946
+TO-SA-ME-JA-O	5	0	1	PY Ad(-) 685	1	2	to-sa-me-j̣ạ-o	uncertain	https://damos.hf.uio.no/4294
+TO-SO-KU	3	0	1	TH Fq(-) 236	9	2	to-so-ḳụ[	break,uncertain	https://damos.hf.uio.no/5240
+TO-SO-NE	3	0	1	MY Oe(-) 118	1	2	ṭọ-so-ne	uncertain	https://damos.hf.uio.no/5592
+TO-SO-O	3	0	1	PY Xa(3) 1342	1	2	]to-so-o	break	https://damos.hf.uio.no/5114
+TO-SO-WO	3	0	1	TH Gp(-) 107	2	1	to-so-wo[	break	https://damos.hf.uio.no/5367
+TO-TE	2	0	1	KN X-(-) 7846	2	4	to-te[	break	https://damos.hf.uio.no/2695
+TO-WA-O	3	0	1	TH Ug(-) 20	2	1	]ṭọ-wa-o	break,uncertain	https://damos.hf.uio.no/5462
+TO-WA-TE-U	4	0	2	PY Eb(-) 1188	1	2	ṭọ-wa-te-u	uncertain	https://damos.hf.uio.no/4544
+TO-WO-NA	3	0	1	MY Fu(-) 711	16	2	to-wo-ṇạ[	break,uncertain	https://damos.hf.uio.no/5571
+TO-ZE-U	3	0	1	PY An(-) 1281	8	3	⌟to-ze-u	editorial	https://damos.hf.uio.no/4361
+TU-KA-TA-SI	4	0	1	MY Oe(-) 112	3	2	tu-ka-ṭạ-ṣị	uncertain	https://damos.hf.uio.no/5588
+TU-MA-I	3	0	1	KN X-(-) 7673	1	1	tu-ma-i[	break	https://damos.hf.uio.no/2570
+TU-ME	2	1	0	PKZa14	1	1	TU-ME	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TU-ME-I	3	1	0	PKZa8	1	7	TU-ME-I	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TU-ME-PA-JA	4	1	0	HT154a	1	1	TU-ME-PA-JA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TU-ME-SE	3	1	0	ZA4a	8	2	TU-ME-SE	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TU-NI	2	0	2	KN X-(-) 5512	1	1	tu-ṇị[	break,uncertain	https://damos.hf.uio.no/1850
+TU-NI-JA-DE	4	0	1	KN Fh(-) 373	1	1	tu-ni-ja-ḍẹ	uncertain	https://damos.hf.uio.no/354
+TU-NI-JO	3	0	3	KN X-(-) 9341	1	1	tu-ni-j̣ọ[	break,uncertain	https://damos.hf.uio.no/3626
+TU-PA	2	1	0	HT112a	2	1	TU-PA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TU-PA-RI	3	1	0	HT79+83	4	1	TU-PA-RI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TU-PI-TA	3	1	0	PORZf2	1	1	TU-PI-TA	unstated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TU-QE-NU	3	1	0	HT25a	8	1	TU-QE-NU	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TU-RI	2	0	1	KN Fh(-) 388	1	1	tu-ri[	break	https://damos.hf.uio.no/369
+TU-RI-JA-JO	4	0	1	PY Jn(1) 431	11	6	tu-ri-ja-j̣ọ	uncertain	https://damos.hf.uio.no/4686
+TU-RO	2	0	1	PY Cn(3) 702	3	2	]tu-ro	break	https://damos.hf.uio.no/4401
+TU-RU-NU-SE-ME	5	1	0	HT128a	3	1	TU-RU-NU-SE-ME	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TU-RU-PE-TE	4	0	1	KN X-(-) 986	1	1	tu-ru-pe-te[	break	https://damos.hf.uio.no/903
+TU-SE-SU-KI	4	1	0	HTZb158a	1	2	TU-SE-SU-KI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TU-SI-JO	3	0	1	PY An(5) 435	12	2	]tu-si-jo	break	https://damos.hf.uio.no/4346
+TU-SU	2	1	0	PK1	15	1	TU-SU	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TU-SU-PU2	3	1	0	HT49a	15	1	TU-SU-PU₂	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+TWE-TE	2	0	1	KN So(-) 8251	1	2	]ṭẉẹ-te	break,uncertain	https://damos.hf.uio.no/2931
+U-A	2	0	1	KN X-(-) 7794	1	3	u-a[	break	https://damos.hf.uio.no/2656
+U-DE-WI-NI-JO	5	0	1	PY Jn(1) 410	4	2	u-de-wi-ni-j̣ọ[	break,uncertain	https://damos.hf.uio.no/4684
+U-DI-RI-KI	4	1	0	PH7a	3	1	U-DI-RI-KI	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-DO-PI	3	0	1	PY Ta(-) 642	1	11	]ụ-do-pi	break,uncertain	https://damos.hf.uio.no/4973
+U-JO	2	0	1	KN X-(-) 6039	2	1	]u-jo	break	https://damos.hf.uio.no/2120
+U-JO-E	3	0	1	KN Ak(2) 9477	2	2	]ụ-j̣ọ-ẹ[	break,uncertain	https://damos.hf.uio.no/3745
+U-JU	2	1	0	ZA7a	1	1	U-JU	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-KA-RE-A-SE-SI-NA	7	1	0	PE1	1	1	U-KA-RE-A-SE-SI-NA	division	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-KE	2	0	1	KN Xd(-) 8061	1	1	]u-ḳẹ	break,uncertain	https://damos.hf.uio.no/2821
+U-KI	2	1	0	HT58	6	1	U-KI	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-KO-RO	3	0	2	KN As(1) 5609	3	2	]ụ-ko-ro	break,uncertain	https://damos.hf.uio.no/1916
+U-MA	2	0	1	PY Mb(1) 1405	1	1	u-ma[	break	https://damos.hf.uio.no/4760
+U-NA-KA	3	1	0	PKZa20	1	1	U-NA-KA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-NA-KA-NA	4	1	0	TLZa1	3	1	U-NA-KA-NA	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-NA-KA-NA-SI-OLE	6	1	0	SYZa2	2	1	U-NA-KA-NA-SI-OLE	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-NA-NA	3	1	0	MA2c	1	1	U-NA-NA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-NA-RU-KA-JA-SI	6	1	0	PKZa12	4	3	U-NA-RU-KA-JA-SI	excluded,internal	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-NA-RU-KA-NA-SI	6	1	0	IOZa16	2	3	U-NA-RU-KA-NA-SI	excluded,internal	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-NE	2	0	1	KN Fh(-) 5446	1	4	u-ne[	break	https://damos.hf.uio.no/1811
+U-NO	2	0	1	TI Z-(-) 34	1	1	]u-ṇọ[	break,uncertain	https://damos.hf.uio.no/5854
+U-O	2	0	1	KN V-(2) 117	2	4	u-o[	break	https://damos.hf.uio.no/113
+U-RE	2	0	1	PY Nn(-) 831	2	2	u-re[	break	https://damos.hf.uio.no/4889
+U-RE-WI	3	1	0	HT25a	5	1	U-RE-WI	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-RU-PI-JA	4	0	1	KN Fh(-) 392	1	1	u-ru-pi-ja[	break	https://damos.hf.uio.no/373
+U-SO	2	0	1	KH Z-(-) 22	1	1	u-ṣọ	uncertain	https://damos.hf.uio.no/5700
+U-TA	2	0	1	KN X-(-) 1802	1	1	u-ta[	break	https://damos.hf.uio.no/1437
+U-TA-I-SI	4	1	0	KH16	3	1	U-TA-I-SI	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-TA-JA	3	0	1	KN X-(-) 9672	1	3	u-ṭạ-ja	uncertain	https://damos.hf.uio.no/3908
+U-TA-RO	3	1	0	HT116a	1	1	U-TA-RO	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-TA2	2	1	0	HT103	1	1	U-TA₂	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-TE	2	1	1	VRYZb3	1	1	U-TE	unlocated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+U-TE-RO	3	0	1	PY Na(1) 567	2	1	]ụ-te-ro	break,uncertain	https://damos.hf.uio.no/4843
+U-TE-SI	3	0	1	KN Fh(-) 364	2	2	]u-te-si	break	https://damos.hf.uio.no/345
+U-TI-NU	3	1	0	IOZa11	2	1	U-TI-NU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+VIN-MI	2	1	0	ARGZg1	1	3	VIN-MI	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+VIN-SU	2	1	0	ZA5a	1	3	VIN-SU	excluded	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+VIN-VIN	2	1	0	PKZg22	1	1	VIN-VIN	excluded,-	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+WA-DE	2	0	1	KN Le(-) 5903	2	2	]ẉạ-de	break,uncertain	https://damos.hf.uio.no/2054
+WA-DU-RI	3	0	1	KN Ga(3) 456	2	2	]⟦ẉạ-du-ri	erasure,break,uncertain	https://damos.hf.uio.no/424
+WA-JA	2	0	3	KN L-(1) 5745	2	2	]wa-ja	break	https://damos.hf.uio.no/1982
+WA-JA-PI	3	1	0	HT9b	2	1	WA-JA-PI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+WA-JO	2	0	2	KN Xd(-) 8653	1	1	]wa-jo	break	https://damos.hf.uio.no/3183
+WA-JO-I	3	0	1	PY Xa(-) 1388	1	1	]ẉạ-jo-i	break,uncertain	https://damos.hf.uio.no/5112
+WA-KE-TA	3	0	1	KN Fs(-) 4	2	5	wa-ḳẹ-ta	uncertain	https://damos.hf.uio.no/4
+WA-KO	2	0	1	KN Ak(1) 8622	2	5	]wa-ko[	break	https://damos.hf.uio.no/3159
+WA-NA	2	0	1	PY Fr(1) 1234	1	1	wa-na[	break	https://damos.hf.uio.no/4660
+WA-NA-KA-TE-RA	5	0	1	KN Lc(1) 525	1	2	'wa-na-ka-te-ra'	raised	https://damos.hf.uio.no/481
+WA-NA-KA-TO	4	0	1	PY La(1) 622	4	3	]wa-na-ka-to	break	https://damos.hf.uio.no/4706
+WA-NA-SI-JA-KE	5	0	1	PY Vn(-) 851	7	5	wa-na-si-ja-ḳẹ	uncertain	https://damos.hf.uio.no/5038
+WA-NE-U	3	0	1	PY An(-) 261	12	6	]wa-ne-u	break	https://damos.hf.uio.no/4339
+WA-NI-JO	3	0	1	PY An(5) 435	5	2	]wa-ni-jo	break	https://damos.hf.uio.no/4346
+WA-NI-KO	3	0	1	PY Jn(1) 478	4	6	]ẉạ-ni-ko	break,uncertain	https://damos.hf.uio.no/4687
+WA-NO	2	0	1	KN X-(-) 9717	1	1	]wa-no[	break	https://damos.hf.uio.no/3948
+WA-PI-TI-NA-RA2	5	1	0	PHZb5	1	1	WA-PI-TI-NA-RA₂	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+WA-RA-WO-NO	4	0	1	PY Cn(5) 600	7	6	wa-ra-wo-ṇọ⌞	uncertain,editorial	https://damos.hf.uio.no/4397
+WA-RE-U-KA-RA	5	0	1	PY Na(1) 576	1	1	wa-re-u-ka-ra[	break	https://damos.hf.uio.no/4846
+WA-SI-JO	3	0	1	TI X-(-) 15	2	2	]wa-si-jo[	break	https://damos.hf.uio.no/5656
+WA-TA	2	0	2	PY Xn(-) 1104	2	2	]ẉạ-ṭạ	break,uncertain	https://damos.hf.uio.no/5146
+WA-TA-JO	3	0	1	PY Eo(-) 211	4	14	wa-ta-j̣ọ	uncertain	https://damos.hf.uio.no/4563
+WA-TA-O	3	0	1	TH X-(-) 189	7	2	]wa-ta-o	break	https://damos.hf.uio.no/5549
+WA-TE	2	1	2	TELZb1	1	3	WA-TE	unlocated	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+WA-TI-RO	3	0	1	PY Jn(1) 431	24	2	]wa-ti-ro	break	https://damos.hf.uio.no/4686
+WA-TU-MA-RE	4	1	0	HT128a	4	1	WA-TU-MA-RE	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+WA-U-SO	3	0	1	KN Fh(-) 5479	1	3	wa-u-so[	break	https://damos.hf.uio.no/1831
+WA-WA-KO	3	0	1	TH Av(-) 102	1	2	wa-wa-ḳọ	uncertain	https://damos.hf.uio.no/5202
+WA-WO	2	0	1	TH Z-(-) 966	1	1	]ẉạ-ẉọ[	break,uncertain	https://damos.hf.uio.no/5806
+WE-A	2	0	1	KN Xf(-) 2128	2	2	we-a[	break	https://damos.hf.uio.no/1472
+WE-A2-NO	3	0	1	PY Un(4) 1322	5	2	we-a2-no[	break	https://damos.hf.uio.no/5021
+WE-E	2	0	1	KN D-(-) 9456	2	2	]we-e	break	https://damos.hf.uio.no/3729
+WE-JA	2	0	3	KN Se(-) 893	1	1	]we-ja	break	https://damos.hf.uio.no/824
+WE-JE	2	0	1	PY Er(-) 880	5	4	we-je[	break	https://damos.hf.uio.no/4585
+WE-JE-KE-A	4	0	1	PY Wa(2) 1148	2	2	we-]j̣ẹ-ke-a	break,uncertain	https://damos.hf.uio.no/5062
+WE-JO	2	0	2	PY An(6) 299	2	2	]ẉẹ-jo	break,uncertain	https://damos.hf.uio.no/4342
+WE-KA-SA	3	0	2	KN Ai(3) 1037	1	3	we-ka-sa[	break	https://damos.hf.uio.no/946
+WE-KE-I-JO	4	0	1	PY Jn(1) 927	2	6	we-ke-i-jo[	break	https://damos.hf.uio.no/4701
+WE-KE-SE	3	0	1	KN Od(1) 5540	2	2	]we-ke-se	break	https://damos.hf.uio.no/1872
+WE-KO	2	0	1	KN X-(-) 8744	2	1	]ẉẹ-ḳọ	break,uncertain	https://damos.hf.uio.no/3244
+WE-KO-WE-KA-TE	5	0	1	KN Ak(1) 626	2	6	we-ko-we-ka-te[	break	https://damos.hf.uio.no/571
+WE-MA-NA	3	0	1	KN Dv(-) 9600	3	2	]ẉẹ-ma-na	break,uncertain	https://damos.hf.uio.no/3845
+WE-RA-JO	3	0	2	PY Eb(-) 364	1	2	we-]ra-jo	break	https://damos.hf.uio.no/4488
+WE-RA-TI-JA	4	0	1	KN Ak(3) 784	1	2	]we-ra-ti-ja	break	https://damos.hf.uio.no/717
+WE-RA-TO	3	0	1	KN De(-) 1136	2	2	]̣we-ra-to	break,uncertain	https://damos.hf.uio.no/1042
+WE-RE-KI-JA	4	0	1	KN Ai(3) 1012	1	2	]ẉẹ-re-ki-ja	break,uncertain	https://damos.hf.uio.no/924
+WE-RE-NA-KO	4	0	4	TH Fq(-) 123	4	2	we-re-]ṇạ-ko	break,uncertain	https://damos.hf.uio.no/5213
+WE-RI-JO-JO	4	0	1	KN Lc(2) 7377	2	2	]ẉẹ-ri-jo-jo	break,uncertain	https://damos.hf.uio.no/2345
+WE-RO	2	0	3	KN As(1) 5932	3	7	]ẉẹ-ṛọ	break,uncertain	https://damos.hf.uio.no/2070
+WE-RO-TE	3	0	1	TH Fq(-) 169	6	5	we-ro-te[	break	https://damos.hf.uio.no/5224
+WE-SI-JO-JO	4	0	1	KN X-(-) 8625	1	2	]we-si-jo-jo	break	https://damos.hf.uio.no/3161
+WE-TO-RO	3	0	1	KN V-(-) 5575	1	2	]we-to-ro	break	https://damos.hf.uio.no/1895
+WE-WA	2	0	1	KN Xd(-) 325	1	1	we-wa[	break	https://damos.hf.uio.no/306
+WE-WA-TA	3	0	1	KN Vc(5) 7933	1	1	]we-wa-ta	break	https://damos.hf.uio.no/2744
+WI-DI-NA	3	1	0	HT28b	8	1	WI-DI-NA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+WI-DU	2	1	2	HT5	4	1	WI-DU	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+WI-JA	2	1	2	PH18a	1	1	WI-JA	excluded,both	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+WI-JA-MA	3	0	1	KN X-(-) 9189	3	2	wi-ja-ṃạ[	break,uncertain	https://damos.hf.uio.no/3489
+WI-JA-NA-TU	4	0	1	KN Ap(-) 769	2	2	]wi-ja-na-tu	break	https://damos.hf.uio.no/702
+WI-JA-SU-MA-TI-TI	6	1	0	HTZd157+156	1	1	WI-JA-SU-MA-TI-TI	part	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+WI-JA-WE	3	0	1	PY Mn(2) 1410	2	2	wi-ja-ẉẹ[	break,uncertain	https://damos.hf.uio.no/4780
+WI-JO	2	0	3	KN As(3) 1520	5	2	]wi-jo	break	https://damos.hf.uio.no/1356
+WI-JO-JO	3	0	1	KN F-(-) 726	1	2	]wi-jo-jo	break	https://damos.hf.uio.no/661
+WI-NA-TO	3	0	2	KN As(1) 604	2	11	'wi-na-to'	raised	https://damos.hf.uio.no/552
+WI-NU-RI-JO	4	0	1	PY An(4) 610	8	5	wi-nu-ri-jo[	break	https://damos.hf.uio.no/4350
+WI-PE-WA	3	0	1	KN Xd(-) 7766	1	1	]wi-pe-wa	break	https://damos.hf.uio.no/2633
+WI-PI	2	1	0	KNZc7	2	3	WI-PI	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+WI-PI-JO	3	0	1	KN X-(-) 8838	2	2	]ẉị-p̣ị-jo	break,uncertain	https://damos.hf.uio.no/3323
+WI-RI-WO	3	0	1	PY An(7) 340	3	4	wi-ri-wo[	break	https://damos.hf.uio.no/4343
+WI-SA	2	1	0	HT113	2	1	WI-SA	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+WI-SO-WO-PA-TO	5	0	1	PY Sh(-) 740	2	7	wi-so-ẉọ-pa-ṭọ⌞	uncertain,editorial	https://damos.hf.uio.no/4967
+WI-TE-JA-MU	4	1	0	PLZf1	1	3	WI-TE-JA-MU	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+WI-TE-RO	3	1	0	HT25b	4	1	WI-TE-RO	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+WI-TI-MI-JA	4	0	1	HV Lg(-) 3	5	3	wi-ti-mi-ja[	break	https://damos.hf.uio.no/5883
+WI-TO	2	0	1	KN V-(2) 337	11	2	]wi-to	break	https://damos.hf.uio.no/318
+WI-TO-TE	3	0	1	PY Wa(-) 748	1	1	]wi-to-te	break	https://damos.hf.uio.no/5052
+WO-DE-WI-JO-JO	5	0	1	KN Ga(4) 953	1	2	wo-de-ẉị-jo-jo	uncertain	https://damos.hf.uio.no/881
+WO-DO-WE-QE	4	0	1	PY Fr(4) 1223	2	2	]wo-do-we-qe	break	https://damos.hf.uio.no/4649
+WO-NE	2	0	1	KN V-(2) 117	3	2	]wo-ne	break	https://damos.hf.uio.no/113
+WO-NE-WA-TA	4	0	1	KH Ar(-) 4	2	4	ẉọ-ne-wa-ta	uncertain	https://damos.hf.uio.no/5669
+WO-NI	2	0	1	PY Fn(2) 324	12	2	]wo-ni	break	https://damos.hf.uio.no/4612
+WO-NI-JO	3	0	1	KN Ag(-) 322	1	1	]wo-ni-jo[	break	https://damos.hf.uio.no/303
+WO-NO-DA	3	0	2	KN Xd(-) 131	1	3	wo-no-da[	break	https://damos.hf.uio.no/126
+WO-NO-WA-TI-SI	5	0	2	PY Vn(1) 48	6	2	]wo-no-wa-ṭị-si	break,uncertain	https://damos.hf.uio.no/5035
+WO-PI	2	0	1	KN X-(-) 8632	2	1	ẉọ-p̣ị[	break,uncertain	https://damos.hf.uio.no/3166
+WO-QO	2	0	1	KN Bk(-) 804	2	2	]wo-qo	break	https://damos.hf.uio.no/737
+WO-QO-JO	3	0	1	KN X-(-) 9727	2	2	]ẉọ-qo-jo	break,uncertain	https://damos.hf.uio.no/3957
+WO-RA	2	0	1	KN Sp(-) 4452	1	1	[wo-]ra	break	https://damos.hf.uio.no/1526
+WO-RA-KE-RE	4	0	1	KN Vc(6) 170	1	1	wo-ra-ke-re[	break	https://damos.hf.uio.no/161
+WO-RO-MA-TA	4	0	1	PY Ub(1) 1318	2	9	⌟wo-ro-ma-ta	editorial	https://damos.hf.uio.no/4999
+WO-RO-QO-TA	4	0	1	PY Qa(-) 1305	1	1	wo-ro-qo-ta[	break	https://damos.hf.uio.no/4917
+WO-RO-TO	3	0	2	KN Do(-) 5010	2	2	ẉọ-ṛọ-ṭọ	uncertain	https://damos.hf.uio.no/1569
+WO-RO-TU-MI-NI-JO	6	0	1	PY An(3) 661	7	8	wo-ro-tu-mi-ni-j̣ọ	uncertain	https://damos.hf.uio.no/4356
+WO-TO	2	0	1	PY Cn(1) 441	3	4	]wo-to	break	https://damos.hf.uio.no/4390
+WO-TU	2	0	1	KN Xd(-) 7664	1	1	wo-tu[	break	https://damos.hf.uio.no/2563
+ZA-MA-E-WI-JA-QE	6	0	1	PY Vn(1) 493	3	7	ẓạ-ma-e-wi-ja-qe	uncertain	https://damos.hf.uio.no/5037
+ZA-RA-RO	3	0	2	KN Dd(-) 1429	2	2	]za-ra-ro	break	https://damos.hf.uio.no/1301
+ZA-SI-ZU	3	1	0	ARKH4b	8	1	ZA-SI-ZU	excluded,right	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+ZA-TE-O	3	0	1	PY An(5) 233	1	2	]ẓạ-te-ọ	break,uncertain	https://damos.hf.uio.no/4338
+ZA-WE	2	0	1	KN X-(-) 658	1	3	za-we[	break	https://damos.hf.uio.no/599
+ZA-WE-TE-RA	4	0	2	KN Ga(-) 461	1	2	?za-we-]te-ra	break,uncertain	https://damos.hf.uio.no/428
+ZA-WE-TE-RO	4	0	1	KN Gg(-) 5637	2	3	ẓạ-we-ṭẹ-ṛọ	uncertain	https://damos.hf.uio.no/1925
+ZE-I-JA-KA-RA-NA	6	0	1	PY Na(1) 70	1	1	ze-i-ja-ka-ra-na[	break	https://damos.hf.uio.no/4786
+ZE-ME-QE	3	0	1	KN L-(-) 588	1	8	ze-me-qe[	break	https://damos.hf.uio.no/538
+ZE-PU	2	0	1	KN Xd(-) 333	1	1	ze-pu[	break	https://damos.hf.uio.no/314
+ZE-PU2-RO	3	0	1	PY Ea(-) 56	2	2	ze-pu2-ro⌞	editorial	https://damos.hf.uio.no/4415
+ZE-SO-ME	3	0	1	PY Un(1) 267	3	7	ze-so-me	erasure	https://damos.hf.uio.no/5006
+ZE-TA	2	0	1	MY X-(-) 508	2	2	]ze-ta	break	https://damos.hf.uio.no/5637
+ZE-WA-SO	3	0	1	KN X-(-) 2002	1	1	ẓẹ-wa-so	uncertain	https://damos.hf.uio.no/1455
+ZO-PA	2	0	1	KH Z-(-) 8	1	2	ẓọ-p̣ạ	uncertain	https://damos.hf.uio.no/5686
+ZU-JU-PU2	3	1	0	HT25a	9	1	ZU-JU-PU₂	excluded,left	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
+ZU-RI-NI-MA	4	1	0	KNZb52	1	1	ZU-RI-NI-MA	marked	https://github.com/ryanpavlicek/pyaegean/blob/46a02e7ecccb9db095f556a62eafd8cec828a3cf/src/aegean/data/bundled/lineara/inscriptions.json
