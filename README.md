@@ -139,6 +139,16 @@ Choosing **29 = TA** rules out DI-WI-JE-WE in B29, which would require **29 = WE
 
 **A28 and A31 · “Tribute.”** The priest begins his first two lines with this word. On PY Es 729.1, DO-SO-MO is followed by PO-SE-DA-O-NE, “to Poseidon.” Stamps 38–03–10 occur in none of the other 21 matched groups.
 
+### Additional readings
+
+The readings of A30 and A26 follow directly from A1. We found no exact match for either spelling in our [tablet data](data/README.md). Possible parallels come from a later Greek word and a Mycenaean personal name.
+
+**A30 · SI-DA.** The two stamps `01–13` give the second and third syllables of both A1 and B8. We compare this reading with the later [Boeotian word *sídā*](https://digilib2.phil.muni.cz/sites/default/files/pdf/130053.pdf#page=3), “pomegranate.”
+
+**A26 · SI-DA-I-JO.** A26 repeats the last four stamps of A1, `01–13–12–02`. The Knossos tablet KN Dl 947.B has the shorter spelling **SI-DA-JO**, without a separate I between DA and JO. [Witczak and Zadka (2014, p. 114)](https://digilib2.phil.muni.cz/sites/default/files/pdf/130053.pdf#page=3) read the name on the tablet as *Sidaios*.
+
+**B15 · SI-MI-TA.** A1 gives us SI. If we accept E-RE-TA for A3 and B20, B15 reads `SI-?-TA`. We propose `33 = MI` for the middle stamp. On the Linear A tablet [HT 96a](https://lineara.eu/documents/HT-96a/), **SI-MI-TA** precedes the grain sign and the number 5. Our Linear B list has no exact match. The meaning “flour” is a conjecture.
+
 ## 5. A proposed reading of all 61 groups
 
 > The key covers **37 of the 45 stamps**. We matched **23 groups to 20 distinct words** in the basic dictionary.
@@ -452,6 +462,14 @@ The block quotations below are excerpts from Tom di Mino’s [audit report](scri
 Archaeologists have estimated the Disc’s age from its context, but the clay itself has yet to be dated directly. The layer in which the Disc was found appears to have been disturbed, and the room may have been used for textile production ([Baldacci 2024, pp. 155, 158–159](https://doi.org/10.1093/oso/9780198908746.003.0009)). Even if it was a weaving workshop, I am unsure what that tells us about the inscription.
 
 I would not rule out any particular spelling or meaning on those grounds alone. A word may have been in use long before its first appearance in the surviving texts. Both its spelling and its meaning can change over time.
+
+### 11.3 What if the Disc is undecipherable or a modern forgery?
+
+I can only explain why I find this reading plausible. The [combinatorial search](#how-the-four-core-groups-constrain-one-another) found just one way to match A1, B8, A6 and B24 to dictionary words under a single key.
+
+I also drew on less familiar words to interpret some of the other groups. In [A30](#additional-readings), for example, the key gives `SI-DA` directly, even though neither dictionary lists it as a word. My tentative interpretation, “pomegranate,” comes from its resemblance to Boeotian *sídā*.
+
+In my view, a reading supported by four or more matches under one key is more likely to be correct than a purely literary interpretation or a reading based on only two matches.
 
 ---
 
