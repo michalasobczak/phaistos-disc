@@ -449,18 +449,27 @@ Each entry gives the group, the proposed syllables, a possible meaning and a sou
 
 31 December 2026 · [@tdimino](https://github.com/tdimino) · [Pull request #1](https://github.com/michalasobczak/phaistos-disc/pull/1) · [Full report](scripts/audit/README.md) · [Code and tests](scripts/audit/INDEX.md)
 
-**How unusual is the Poseidon reading?** Tom di Mino independently reproduced the single solution for A1, B8, A6 and B24. He then kept A1 and B8 and tried every pair of other groups that connected all four through shared stamps and brought the total to exactly nine distinct signs. Reading from the center, 3 of the 36 quartets had a single solution in the basic dictionary. **Only the quartet with A6 and B24 kept its single solution when he expanded the dictionary.** The other two quartets then had 2 and 13 solutions.
+Sections 10.1–10.3 summarize Tom di Mino’s audit of [the version he tested](https://github.com/michalasobczak/phaistos-disc/tree/fd533278e6034ba8622f3d487b7ef68057e1585e). [Section 10.4](#104-authors-response) gives our own comparison with Section 9, which we added later.
 
-**Why does the review find 87 single solutions while [Section 9](#9-alternatives-to-the-four-group-poseidon-reading) lists 99?** Both searches count each direction separately. They differ in which quartets they admit.
+#### 10.1 Independent reproduction
 
-| Selection rule | Quartets tested | Single solution from the center | Single solution from the rim |
+Tom di Mino independently reproduced the single dictionary solution for A1, B8, A6 and B24 when reading from the center. His [report](scripts/audit/README.md#1-all-connected-four-group-quartets) draws attention to how we chose the groups after seeing two spellings on the Pylos tablet [PY Tn 316](https://damos.hf.uio.no/4985).
+
+> Because the Pylos pair was known before the four groups were chosen (Abstract; Round 1695), uniqueness inside those four cells still cannot establish that the nine sound values are right.
+
+Di Mino counted each intact sign sequence once. He found 5,264 sets of four sequences connected through shared signs and using at most nine distinct signs. With the basic dictionary, 44 sets had a single solution from the center and 43 from the rim. Four in each direction kept a single solution when he expanded the dictionary.
+
+He then compared the 36 sets containing A1 and B8 and exactly nine distinct signs. Three had a single solution from the center in the basic dictionary. Only the set with A6 and B24 retained that result in all three dictionaries.
+
+| Groups paired with A1 and B8 | Basic | Forms attested in Linear B | Expanded |
 | --- | ---: | ---: | ---: |
-| Section 9 · Each group shares at least two signs with the others and one pair shares at least three | 2,293 | 58 | 41 |
-| Di Mino · The four groups together use at most nine distinct signs | 5,264 | 44 | 43 |
+| A6 and B24 | 1 | 1 | 1 |
+| A16 and A26 | 1 | 1 | 2 |
+| A30 and B25 | 1 | 1 | 13 |
 
-Both searches require all four groups to be connected through shared signs. We compared the two selections and found **265 quartets in common**, including A1, B8, A6 and B24. In di Mino’s search, four quartets in each direction kept a single solution after dictionary expansion.
+#### 10.2 Limitations and objections
 
-**What do the nine values predict elsewhere?** Without assigning another sign, di Mino could read three more intact groups in full. None of the three spellings appears in the basic dictionary.
+**What do the nine values predict elsewhere?** The nine values alone give complete spellings for three more intact groups. None of the three spellings appears in the basic dictionary.
 
 | Group | Predicted spelling | Evidence in the expanded dictionary |
 | --- | --- | --- |
@@ -468,7 +477,37 @@ Both searches require all four groups to be connected through shared signs. We c
 | A30 | SI-DA | Absent |
 | B30 | E-RE | Only at [broken tablet edges](data/README.md), as `e-re[` |
 
-The review also examines the [proposed readings of all 61 groups](#5-a-proposed-reading-of-all-61-groups). For example, 9 of the 52 distinct intact sign sequences end in `-I-JO` under the proposed key, compared with 20 of the 3,311 distinct Linear B spellings in the basic dictionary. Di Mino proposes comparing this pattern with other keys and with continuous Linear B texts.
+[Other quartets](scripts/audit/README.md#2-what-the-nine-core-stamps-predict-alone) sometimes predicted a dictionary entry. In each direction, 34 quartets with a single solution determined at least one additional group. Of those, 5 from the center and 10 from the rim predicted at least one spelling in the basic dictionary.
+
+**How much depends on rare spellings?** When di Mino required at least two attestations per spelling, the Poseidon quartet had no solution. This held whether he counted Linear B alone or both scripts together. Matches for the [37-sign key](#5-a-proposed-reading-of-all-61-groups) fell from 23 to 8 of 60 intact groups. The [filter](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations) removes 2,495 of the 3,652 spellings in the combined dictionary, including both Pylos spellings.
+
+**How much does the extended key explain?** Di Mino points out that other keys can match more groups in either direction. He also shows how combining the scripts affects B11. With the nine values and `40 = RA`, five spellings fit. Choosing `RA-KU-RO-JO` depends on taking `26 = RO` from `PA-RO-SU`, attested only in Linear A in this dictionary.
+
+**Does the spelling fit Linear B?** The 37-sign key produces six pairs of syllables (`U-U`, `U-I`, `A2-U`, `O-E`, `PU-U`, `PO-E`) and the ending `-SU-I-JO` that occur in none of the 3,311 Linear B spellings in the basic dictionary. The ending `-I-JO` appears in 9 of 52 distinct intact sequences on the Disc, compared with 20 of 3,311 Linear B spellings. Di Mino also notes that the proposed readings have yet to yield a [connected grammatical analysis in Mycenaean Greek](scripts/audit/README.md#syntax-poseidons-stem-and-lexical-comparanda).
+
+**Which writing conventions apply?** Di Mino questions whether later Linear B spelling conventions apply to an earlier Cretan inscription, even if its language was Greek. For example, he notes that the Linear B sign `A2`, assigned to stamp `25`, has no known Linear A counterpart. He also cites [comparisons of seven signs](scripts/audit/README.md#background-chronology-and-graphic-comparisons) with other Cretan scripts. All seven would give different values from those in [Section 7](#7-the-45-stamps-and-their-syllables) under conventional transliteration. Several comparisons are disputed, and visual resemblance alone leaves the sound values uncertain.
+
+**Which way should we read?** From the rim, sign `02` comes first in all 19 groups where it occurs. For the stems `45-07` and `31-26`, all four distinct sequences ending in the stem carry an [oblique stroke](scripts/audit/README.md#5-reading-direction-and-oblique-strokes). None of the four with an additional `12` or `35` does. Di Mino finds no comparable pattern in the initial signs marked by those strokes when reading from the center.
+
+#### 10.3 Proposed further tests
+
+Di Mino proposes the following [tests for future work](scripts/audit/README.md#6-four-follow-up-benchmarks).
+
+1. Compare every quartet with a single solution under the same rules for prediction, dictionary expansion and extension to the rest of the Disc. Exclude duplicate copies of the four starting sequences and report counts both with and without repetitions among the remaining groups.
+2. Check how often competing keys and actual Linear B passages produce the unusual syllable pairs and the ending `-I-JO`.
+3. Shuffle syllables in the dictionaries as a control. Separately, test known Mycenaean and Cypriot syllabic passages after withholding 25–50% of their words from the dictionary.
+4. Test Linear A and Linear B separately. Try published Cretan sign comparisons as constraints and allow alternative signs for one sound, signs that mark a category and endings marked by strokes.
+
+#### 10.4 Author’s response
+
+**Why do we list 99 single solutions in [Section 9](#9-alternatives-to-the-four-group-poseidon-reading) while the audit yields 87?** Both searches use the basic dictionary, require connected groups and count the two directions separately. We selected quartets by how they share signs. Di Mino limited the total number of distinct signs.
+
+| Selection rule | Quartets tested | Single solution from the center | Single solution from the rim |
+| --- | ---: | ---: | ---: |
+| Section 9 · Each group shares at least two signs with the others and at least one pair shares three or more | 2,293 | 58 | 41 |
+| Di Mino · The four groups together use at most nine distinct signs | 5,264 | 44 | 43 |
+
+We found **265 quartets in common**. The Poseidon quartet (No. 3) qualifies for both searches. [No. 33](#which-quartets-share-stamps-in-the-same-way) shares signs in the same pattern but uses 12 distinct signs, so it falls outside the audit. This comparison explains why the counts differ. It leaves open whether the nine proposed sound values are correct.
 
 [Contents](#contents)
 
