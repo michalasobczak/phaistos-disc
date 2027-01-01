@@ -141,6 +141,25 @@ Choosing **29 = TA** rules out DI-WI-JE-WE in B29, which would require **29 = WE
 
 ### Additional readings
 
+The remaining **12 spellings** cover **13 groups**. The first ten match the [basic dictionary](data/basic.tsv). In the second column, each `?` marks a stamp that does not occur in the [core](#how-the-four-core-groups-constrain-one-another), [linked readings](#linked-readings) or [proposed readings](#proposed-readings).
+
+| Group | From other groups | Reading | On the tablet | In the prayer | New values |
+| --- | --- | --- | --- | --- | --- |
+| A4 | `?-TA-TA` | PU-TA-TA | Meaning unknown | for | 34 = PU |
+| A7 | `?-?-U` | O-KE-U | Man’s name | Your | 08 = O, 44 = KE |
+| A9 | `?-RO-?` | PA-RO-SU | List heading (Linear A) | *cloak* | 35 = PA, 31 = SU |
+| A13 | `?-ME` | TO-ME | Pronoun “to him”? | *Gifts to Hera* (A13–A11) | 11 = TO |
+| A15, A21 | `SI-?` | SI-PU₂ | Man’s name | Glory | 28 = PU₂ |
+| A18 | `?-?` | SA-MI | Woman’s name | Glory | 23 = SA, 33 = MI |
+| B9 | `?-?-?-TE` | A₂-RU-WO-TE | Place name | today | 25 = A₂, 42 = RU, 37 = WO |
+| B14 | `PO-?-?` | PO-MA-KO | Man’s name | Guide | 14 = MA, 16 = KO |
+| B15 | `SI-?-TA` | SI-MI-TA | Before the grain sign and 5 (Linear A) | *grain* | 33 = MI |
+| B19 | `DA-?-TA` | DA-O-TA | Man’s name | An *offering* (B19–B18) | 08 = O |
+| A30 | `SI-DA` | SI-DA | No exact match | O | None |
+| A26 | `SI-DA-I-JO` | SI-DA-I-JO | No exact match | King | None |
+
+A7 and B19 share `08 = O`. A18 and B15 share `33 = MI`. Counting each value once, these rows add 14 to the 23 already assigned, giving the [37 stamp values used in the prayer](#7-the-45-stamps-and-their-syllables).
+
 The readings of A30 and A26 follow directly from A1. We found no exact match for either spelling in our [tablet data](data/README.md). Possible parallels come from a later Greek word and a Mycenaean personal name.
 
 **A30 · SI-DA.** The two stamps `01–13` give the second and third syllables of both A1 and B8. We compare this reading with the later [Boeotian word *sídā*](https://digilib2.phil.muni.cz/sites/default/files/pdf/130053.pdf#page=3), “pomegranate.”
