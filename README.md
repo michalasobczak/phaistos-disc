@@ -368,23 +368,67 @@ The block quotations below are excerpts from Tom di Mino’s [audit report](scri
 
 > Among these 36 subsets, `{A1, B8, A6, B24}` is the only one that stays unique once `additional.tsv` is added. Across all 5,264 quartets, only 4 of the 44 center-to-rim and 4 of the 43 rim-to-center unique solutions survive dictionary expansion.
 
-**Our comment.** We reran the comparison from the center. A1, B8, A6 and B24 gave one solution in each of the three dictionaries.
-
 #### 10.2 Limitations and objections
 
-[The choice of the four groups](scripts/audit/README.md#1-all-connected-four-group-quartets)
+**[The Pylos pair](scripts/audit/README.md#1-all-connected-four-group-quartets)**
 
 > Because the Pylos pair was known before the four groups were chosen (Abstract; Round 1695), uniqueness inside those four cells still cannot establish that the nine sound values are right.
 
-**Our comment.** We knew `PO-SI-DA-I-JO` and `PO-SI-DA-E-JA` from [PY Tn 316](https://damos.hf.uio.no/4985) before selecting the groups. We consider the nine sound values provisional.
+**[What the Nine Core Stamps Predict Alone](scripts/audit/README.md#2-what-the-nine-core-stamps-predict-alone)**
+
+> Locking only the nine core values (`01=SI, 02=JO, 07=E, 12=I, 13=DA, 15=JA, 18=PO, 27=U, 45=RE`) and assigning no further stamps fully spells out **three** other intact groups on the Disc:
+>
+> | Group | Reading from the 9 core stamps | In `basic.tsv`? | In expanded list? |
+> | --- | --- | --- | --- |
+> | `A26` | `SI-DA-I-JO` | No | No |
+> | `A30` | `SI-DA` | No | No |
+> | `B30` | `E-RE` | No | Yes (broken `e-re[` only) |
+>
+> None of the three is a complete spelling in `basic.tsv`.
+
+**[Dictionary coverage](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations)**
+
+> Across all 61 groups under the §5 key: 23 groups (20 distinct spellings) match `basic.tsv`, 1 (`B30`) matches only `additional.tsv`, **21** spell complete strings absent from both lists, **15** remain partly unassigned, and 1 (`A8`) is damaged. Round 1689 already shows unconstrained matching hits **31/60 center-to-rim** and **30/60 rim-to-center**, so whole-Disc match totals do not separate the Poseidon key—or reading direction—from arbitrary high-scoring keys.
+
+**[Script mixing in B11](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations)**
+
+> `basic.tsv` pools **3,293** Linear B-only forms with **341** Linear A-only forms and **18** shared forms (3,311 Linear B-inclusive). On `B11`, the core plus `40 = RA` leaves 5 admissible spellings (`RA-KU-RO-JO`, `RA-MI-NI-JO`, `RA-RI-DI-JO`, `RA-SU-TI-JO`, `RA-WO-TI-JO`—matching the README's `97 → 5 → 1` once core `01 = SI` rules out `RA-WA-SI-JO`). Narrowing those 5 to `RA-KU-RO-JO` depends on importing `26 = RO` from Linear A-only `PA-RO-SU`.
+
+**[Single-occurrence spellings](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations)**
+
+> Single-occurrence spellings make up **2,495 of 3,652** entries in `basic.tsv` (68.32%) and **14 of 20** distinct matched words in §5 (70.0%). Filtering to forms attested at least twice (`1,157` combined; `1,074` with `linear_b >= 2`) leaves **0** solutions for the Poseidon quartet under either filter and drops §5 from 23/60 to **8 intact groups (6 distinct spellings)**: `DO-SO-MO` (`A28, A31`), `E-RE-TA` (`A3, B20`), `E-RE-E` (`B24`), `I-E-RE-U` (`A6`), `O-KE-U` (`A7`), and `E-PO-ME-NE-WE` (`B27`).
+
+**[Unattested spelling sequences](scripts/audit/README.md#unattested-spelling-sequences)**
+
+> Six bigrams and one three-sign ending in the §5 readings do not occur in the 3,311 Linear B-inclusive forms of `basic.tsv`.
+
+**[Frequency of final `-I-JO`](scripts/audit/README.md#frequency-of-final--i-jo)**
+
+> In `basic.tsv`, final `-I-JO` appears in **20 of 3,311** Linear B-inclusive spelling types (**0.60%**; standalone `I-JO` appears separately 4 times). Under the §5 center-to-rim key, reversing the recurring `02-12-...` sequence produces final `-I-JO` in **13 of 61** total groups (**21.31%**), **12 of 60** intact groups (**20.00%**), **9 of 52** distinct intact sequences (**17.31%**), and **4 of 38** distinct fully assigned readings (**10.53%**). The exact ratio depends on the denominator, yet the excess over Linear B spelling types survives deduplication and arises mechanically once `02 = JO` and `12 = I` are fixed in center-to-rim order.
+
+**[Syntax](scripts/audit/README.md#syntax-poseidons-stem-and-lexical-comparanda)**
+
+> The §5 readings have not yet yielded a connected Mycenaean syntactic analysis, and the article explicitly labels §6 a modern prayer rather than a grammatical translation.
+
+**[Chronology](scripts/audit/README.md#background-chronology-and-graphic-comparisons)**
+
+> If the Disc did record an early form of Greek, the forms in `basic.tsv` still do not represent spoken Greek—they reflect Linear B's later scribal conventions (dropped final consonants, a single `r/l` series, glide conventions, and specialized doublets). Matching an MM III Cretan script one-to-one against those tablet spellings assumes strong continuity in scribal conventions that deserves a separate test.
+
+**[Graphic comparisons](scripts/audit/README.md#background-chronology-and-graphic-comparisons)**
+
+> None of those seven proposed Linear A correspondences agrees with the §7 key under conventional transliteration (`08=O`, `12=I`, `19=TI`, `23=SA`, `29=TA`, `34=PU`, `35=PA`). Their phonetic implications remain open, yet testing them as constraints would show how much the result depends on unrestricted assignments.
+
+**[Reading direction and oblique strokes](scripts/audit/README.md#5-reading-direction-and-oblique-strokes)**
+
+> Reading rim-to-center (the conventional epigraphic direction; Montecchi, Streccioni, and Ferrara 2024, 272), stamp `02` stands strictly first **19/19 times**, with **13/19** opening `02-12-...`.
+>
+> Extending the project's stroke checks (Rounds 59, 733, 1041, 1199, 1446, 1456), deduplicating identical sequences on the repeated rim-to-center stems `45-07` and `31-26` gives **4/4** unsuffixed sequences with an oblique stroke against **0/4** sequences followed by `12` or `35`. Reversing to center-to-rim moves those strokes onto word-initial signs (assigned values `E`, `RO`, `O`, `SI`, `PA`, `TI`, `PO`, `DO`, plus unassigned `?` on `B3` and `B6`) with no shared pattern.
 
 #### 10.3 Proposed further tests
 
 [Spelling frequencies](scripts/audit/README.md#6-four-follow-up-benchmarks)
 
 > **Compare spelling frequencies against rival keys and known Greek texts.** Measure how often rival keys and real Linear B passages produce unattested bigrams or comparable `-I-JO` frequencies.
-
-**Our comment.** We would start by counting `-I-JO` in Linear B passages of roughly the same length as the Disc, treating repeated words the same way in both samples.
 
 [Contents](#contents)
 
