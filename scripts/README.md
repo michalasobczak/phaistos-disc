@@ -41,6 +41,10 @@ The [tests](test_find_core.py) check both directions and both dictionaries. One 
 
 To try other spellings, copy the TSV files into a separate directory and pass `--data-dir PATH`. The basic run reads `basic.tsv`. The expanded run takes the union of `basic.tsv` and `additional.tsv`. Duplicate spellings count once.
 
+## Quartet and spelling audit
+
+[audit/INDEX.md](audit/INDEX.md) and [audit/README.md](audit/README.md) add exact enumeration of all 5,264 connected ≤9-stamp quartets, predictions using only the nine core values, Linear B spelling comparisons, and unit tests (`python3 -B scripts/audit/test_audit_quartets.py`).
+
 ## Scope and sources
 
 The uniqueness result applies to these four preselected groups, the stated mapping rules and the supplied dictionaries. The search does not test meanings or establish the language of the Disc.
