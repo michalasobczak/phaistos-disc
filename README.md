@@ -197,100 +197,11 @@ Over more than two weeks of continuous analysis, we performed more than two quad
 
 ## 9. Alternatives to the four-group Poseidon reading
 
-> **How often does a different quartet also have just one reading?** We found 99 single solutions when we counted each quartet and direction separately. Among them, **No. 3** (the Poseidon quartet) and **No. 33** are the only two with the pattern of shared stamps described below. Of the two, only **No. 3** still has a single solution with the expanded dictionary.
-
-[How we counted](#how-we-counted-the-quartets) · [The closest alternatives](#which-quartets-share-stamps-in-the-same-way) · [Pairs on one tablet](#which-words-occur-on-the-same-tablet) · [All 99 readings](#all-99-readings)
-
-### How we counted the quartets
-
-For the [original quartet](#3-where-does-poseidon-come-in), the basic dictionary gave **80 pairs** for A1 and B8. Adding A6 left **11 triples**. Adding B24 left **one set of four words**. We then asked how often a single answer emerges elsewhere on the Disc.
-
-1. **Count each sequence once.** We set aside the damaged group A8. The 60 intact groups contain 52 distinct sequences of stamps. For example, A3 and B20 have the same stamps in the same order. We used A3 to represent both. Choosing four different sequences gives **270,725** sets. The groups can lie on either face and need not be neighbors. Only the stamped signs enter the count.
-2. **Look for shared stamps.** Each group had to share at least two different stamps with the other three taken together. At least one pair had to share three or more. All four groups had to be connected, directly or through another group. **2,293 sets** met these conditions.
-3. **Try both directions.** We applied the [rules in Section 2](#2-how-does-the-program-find-a-key) twice to each set. We read all four groups from the center, then reversed the order of the stamps within each group. Each time we started with an empty key. Every group had to match one whole word in the [basic dictionary](data/basic.tsv). A stamp kept the same syllable throughout the four groups, and different stamps took different syllables. We used only the spellings to find the solutions.
-
-| Starting point | No solution | Exactly one | More than one | Tests |
-| --- | ---: | ---: | ---: | ---: |
-| Center | 1,491 | **58** | 744 | 2,293 |
-| Rim | 1,364 | **41** | 888 | 2,293 |
-| Both directions combined | 2,855 | **99** | 1,632 | 4,586 |
-
-The 99 rows represent **97 different sets of groups**. Two sets have a single solution in each direction, with different words each way. Compare Nos. 7 and 72, then Nos. 38 and 80. The four groups A1, B8, A6 and B24 occur together only in No. 3.
-
-### Which quartets share stamps in the same way?
-
-For a closer comparison, we went back to the 2,293 sets and asked **which groups share each stamp**. In the Poseidon quartet, three stamps belong to A1 and B8 alone. One links A1 to A6. One runs through B8, A6 and B24. One links A6 to B24. The table shows how another quartet can have exactly those links.
-
-| Groups sharing a stamp | No. 3 · A1, B8, A6, B24 | No. 33 · A1, B8, B28, B2 |
-| --- | --- | --- |
-| First and second only | A1 and B8 · 18, 01, 13 | A1 and B8 · 18, 01, 13 |
-| First and third only | A1 and A6 · 12 | A1 and B28 · 02 |
-| Second, third and fourth | B8, A6 and B24 · 07 | B8, B28 and B2 · 07 |
-| Third and fourth only | A6 and B24 · 45 | B28 and B2 · 35 |
-
-We tried every ordering of each set. For this comparison we ignored stamps confined to one group, the order of stamps within a group and how many times a stamp occurs there. We restored all of that information when matching words. **23 of the 2,293 sets** share stamps in this pattern. With 3,652 spellings, 12 of the 23 have at least one solution. Just two give a single solution from the center. None gives a single solution from the rim.
-
-| Reading | 3,652 from center | 3,652 from rim | 5,311 from center | 5,311 from rim |
-| --- | ---: | ---: | ---: | ---: |
-| **No. 3** · A1, B8, A6, B24 | **1** | 0 | **1** | 0 |
-| **No. 33** · A1, B8, B28, B2 | **1** | 22 | 3 | 27 |
-
-In **No. 3**, A1 and B8 begin with **PO-SI-DA**. In **No. 33**, the same three stamps, `18–01–13`, give **A-KE-RE**. With the smaller dictionary, A6 and B24 force the first opening, while B28 and B2 force the second. With the larger dictionary, No. 33 admits two more solutions from the center.
-
-**What difference does one stamp make?** Of the other 22 sets, only the one with **A3 in place of B24** has the same four lengths in the same order (5, 5, 4, 3). B24 reads `07–45–07` from the center. A3 reads `07–45–29`. The last stamp in A3 is new to the quartet. Repeating the basic search from the center with an empty key gives **11 solutions** instead of one. Four retain the first three words of No. 3 and give A3 as **E-RE-DE**, **E-RE-MO**, **E-RE-PA** or **E-RE-TA**.
-
-<details>
-<summary>All 23 quartets with the same pattern of shared stamps</summary>
-
-The four groups appear in the order used in the comparison above. Each pair of counts gives solutions from the center first and from the rim second.
-
-| Groups | Stamps shared by 1 and 2 | 1 and 3 | 2, 3 and 4 | 3 and 4 | Basic | Expanded |
-| --- | --- | --- | --- | --- | ---: | ---: |
-| A1, B8, A6, A3 | 01, 13, 18 | 12 | 07 | 45 | 11 / 23 | 20 / 65 |
-| B2, A6, A10, A1 | 07, 27, 45 | 35 | 12 | 02 | 14 / 132 | 20 / 275 |
-| **A1, B8, A6, B24** | 01, 13, 18 | 12 | 07 | 45 | **1 / 0** | **1 / 0** |
-| A1, B8, A6, B30 | 01, 13, 18 | 12 | 07 | 45 | 4 / 10 | 9 / 33 |
-| A1, A23, B12, B4 | 02, 12, 18 | 01 | 27 | 25 | 0 / 0 | 0 / 0 |
-| A1, A23, B12, B22 | 02, 12, 18 | 01 | 27 | 25 | 0 / 0 | 0 / 0 |
-| **A1, B8, B28, B2** | 01, 13, 18 | 02 | 07 | 35 | 1 / 22 | 3 / 27 |
-| B8, A1, B28, B3 | 01, 13, 18 | 07 | 02 | 23 | 43 / 98 | 52 / 155 |
-| A1, B8, B28, B10 | 01, 13, 18 | 02 | 07 | 35 | 5 / 7 | 6 / 12 |
-| B2, A6, A10, A5 | 07, 27, 45 | 35 | 12 | 02 | 14 / 132 | 20 / 275 |
-| B2, A6, A10, A12 | 07, 27, 45 | 35 | 12 | 02 | 14 / 132 | 20 / 275 |
-| B2, A6, A10, A16 | 07, 27, 45 | 35 | 12 | 02 | 39 / 304 | 94 / 677 |
-| B2, A6, A10, A26 | 07, 27, 45 | 35 | 12 | 02 | 39 / 304 | 94 / 677 |
-| A6, B2, A10, A27 | 07, 27, 45 | 12 | 35 | 19 | 28 / 207 | 112 / 474 |
-| A12, A23, B12, B4 | 02, 12, 32 | 38 | 27 | 25 | 0 / 0 | 0 / 0 |
-| A12, A23, B22, B4 | 02, 12, 32 | 23 | 27 | 25 | 0 / 0 | 0 / 0 |
-| A12, A23, B25, B8 | 02, 12, 32 | 23 | 18 | 07 | 0 / 0 | 0 / 0 |
-| A12, A23, B25, B23 | 02, 12, 32 | 23 | 18 | 07 | 0 / 0 | 0 / 0 |
-| A12, A23, B25, B27 | 02, 12, 32 | 23 | 18 | 07 | 0 / 0 | 0 / 0 |
-| A17, A23, B23, B8 | 02, 12, 27 | 35 | 18 | 07 | 0 / 0 | 0 / 0 |
-| A23, A17, B23, B10 | 02, 12, 27 | 18 | 35 | 07 | 0 / 0 | 0 / 0 |
-| A17, A23, B23, B25 | 02, 12, 27 | 35 | 18 | 07 | 0 / 0 | 0 / 0 |
-| A17, A23, B23, B27 | 02, 12, 27 | 35 | 18 | 07 | 0 / 0 | 0 / 0 |
-
-</details>
-
-### Which words occur on the same tablet?
-
-We checked all six pairs in each of the 99 readings against the [source records](data/README.md#sources-and-preparation). In **17 readings** at least two words occur in full on the same tablet, even if they are on opposite faces. Those 17 readings draw on **five different pairs**. No. 9 contains two pairs, each on a different tablet.
-
-| Readings | Spellings on one tablet | Source |
-| --- | --- | --- |
-| 1–9 | PO-SI-DA-I-JO and PO-SI-DA-E-JA | [PY Tn 316, reverse 1 and front 4](https://liber.cnr.it/tablet/view/5357) |
-| 9 and 13 | E-KE-E and E-KE | [PY Ep 704.5](https://liber.cnr.it/tablet/view/4953) |
-| 10–11 | A-RA-TE-JA-O and MI-RA-TI-JA-O | [PY Ad 380](https://damos.hf.uio.no/4274) |
-| 12 | O-NA-TE-RE and TE-O-NA | [PY En 659, lines 2 and 10](https://liber.cnr.it/tablet/view/4934) |
-| 14–17 | A-KE-RE-SE and O-A-KE-RE-SE | [PY Aq 64.2–3](https://liber.cnr.it/tablet/view/4737) |
-
-**Why compare Nos. 2 and 3?** Both keep the two words from PY Tn 316 and the priest from [PY En 74.16](https://liber.cnr.it/tablet/view/4931). No. 2 adds B1, **E-RA-TE-I-JO** (“from E-ra-to”). We already know the values of signs 07, 12 and 02 from the other three groups. We need two new values for the middle signs, 40 and 22. No. 3 adds B24, **E-RE-E** (“to row”, [PY An 724, lines 4 and 6](https://liber.cnr.it/tablet/view/4729)). Every stamp in B24 already occurs in A6.
-
-We knew the pair from Pylos when we chose the [original four groups](journal/1601-1700/1695-a-sanctuary-a-goddess-and-a-priest.md). Its nine appearances in the catalog all draw on the same tablet. The counts measure how the choice of groups and dictionary affects the answer. They cannot tell us the probability that the Disc mentions Poseidon.
+We found **99 single solutions** in the basic dictionary, counting each quartet and direction separately. [Section 10.4](#104-authors-response) compares our selection criteria with those in Tom di Mino’s audit.
 
 ### All 99 readings
 
-The **396 entries** below contain **227 distinct spellings**. Each row has its own key. The first 17 rows contain the pairs listed above. The numbering does not rank the readings.
+The **396 entries** below contain **227 distinct spellings**. Each row has its own key. The numbering does not rank the readings.
 
 Each entry gives the group, the proposed syllables, a possible meaning and a source. Where the meaning is unknown, we give the context. For example, “shepherd’s name” identifies the person’s role in that record. A question mark flags an uncertain interpretation. The Linear A syllables are conventional labels. The four entries need not form a sentence.
 
@@ -507,7 +418,7 @@ Di Mino proposes the following [tests for future work](scripts/audit/README.md#6
 | Section 9 · Each group shares at least two signs with the others and at least one pair shares three or more | 2,293 | 58 | 41 |
 | Di Mino · The four groups together use at most nine distinct signs | 5,264 | 44 | 43 |
 
-We found **265 quartets in common**. The Poseidon quartet (No. 3) qualifies for both searches. [No. 33](#which-quartets-share-stamps-in-the-same-way) shares signs in the same pattern but uses 12 distinct signs, so it falls outside the audit. This comparison explains why the counts differ. It leaves open whether the nine proposed sound values are correct.
+We found **265 quartets in common**. The Poseidon quartet (No. 3) qualifies for both searches. [No. 33](#18-to-40-from-the-center) uses 12 distinct signs, so it falls outside the audit. This comparison explains why the counts differ. It leaves open whether the nine proposed sound values are correct.
 
 [Contents](#contents)
 
