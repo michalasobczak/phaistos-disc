@@ -414,6 +414,8 @@ The block quotations below are excerpts from Tom di Mino’s [audit report](scri
 
 > The §5 readings have not yet yielded a connected Mycenaean syntactic analysis, and the article explicitly labels §6 a modern prayer rather than a grammatical translation.
 
+**Author’s comment.** Yes. The prayer in §6 is a literary interpretation based on the results of the combinatorial search. I filled the gaps with phrases I consider as plausible as the proposed meaning of `SI-DA`. I did not try to reconstruct a grammar for the text or force the readings to fit one.
+
 **[Graphic comparisons](scripts/audit/README.md#background-chronology-and-graphic-comparisons)**
 
 > None of those seven proposed Linear A correspondences agrees with the §7 key under conventional transliteration (`08=O`, `12=I`, `19=TI`, `23=SA`, `29=TA`, `34=PU`, `35=PA`). Their phonetic implications remain open, yet testing them as constraints would show how much the result depends on unrestricted assignments.
