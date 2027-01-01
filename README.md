@@ -197,7 +197,7 @@ Over more than two weeks of continuous analysis, we performed more than two quad
 
 ## 9. Alternatives to the four-group Poseidon reading
 
-We found **99 single solutions** in the basic dictionary, counting each quartet and direction separately. [Section 10.4](#104-authors-response) compares our selection criteria with those in Tom di Mino’s audit.
+We found **99 single solutions** in the basic dictionary, counting each quartet and direction separately.
 
 ### All 99 readings
 
@@ -360,7 +360,7 @@ Each entry gives the group, the proposed syllables, a possible meaning and a sou
 
 31 December 2026 · [@tdimino](https://github.com/tdimino) · [Pull request #1](https://github.com/michalasobczak/phaistos-disc/pull/1) · [Full report](scripts/audit/README.md) · [Code and tests](scripts/audit/INDEX.md)
 
-Sections 10.1–10.3 summarize Tom di Mino’s audit of [the version he tested](https://github.com/michalasobczak/phaistos-disc/tree/fd533278e6034ba8622f3d487b7ef68057e1585e). [Section 10.4](#104-authors-response) gives our own comparison with Section 9, which we added later.
+Sections 10.1–10.3 summarize Tom di Mino’s audit of [the version he tested](https://github.com/michalasobczak/phaistos-disc/tree/fd533278e6034ba8622f3d487b7ef68057e1585e).
 
 #### 10.1 Independent reproduction
 
@@ -408,17 +408,6 @@ Di Mino proposes the following [tests for future work](scripts/audit/README.md#6
 2. Check how often competing keys and actual Linear B passages produce the unusual syllable pairs and the ending `-I-JO`.
 3. Shuffle syllables in the dictionaries as a control. Separately, test known Mycenaean and Cypriot syllabic passages after withholding 25–50% of their words from the dictionary.
 4. Test Linear A and Linear B separately. Try published Cretan sign comparisons as constraints and allow alternative signs for one sound, signs that mark a category and endings marked by strokes.
-
-#### 10.4 Author’s response
-
-**Why do we list 99 single solutions in [Section 9](#9-alternatives-to-the-four-group-poseidon-reading) while the audit yields 87?** Both searches use the basic dictionary, require connected groups and count the two directions separately. We selected quartets by how they share signs. Di Mino limited the total number of distinct signs.
-
-| Selection rule | Quartets tested | Single solution from the center | Single solution from the rim |
-| --- | ---: | ---: | ---: |
-| Section 9 · Each group shares at least two signs with the others and at least one pair shares three or more | 2,293 | 58 | 41 |
-| Di Mino · The four groups together use at most nine distinct signs | 5,264 | 44 | 43 |
-
-We found **265 quartets in common**. The Poseidon quartet (No. 3) qualifies for both searches. [No. 33](#18-to-40-from-the-center) uses 12 distinct signs, so it falls outside the audit. This comparison explains why the counts differ. It leaves open whether the nine proposed sound values are correct.
 
 [Contents](#contents)
 
