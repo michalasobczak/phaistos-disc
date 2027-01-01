@@ -376,7 +376,7 @@ The block quotations below are excerpts from Tom di Mino’s [audit report](scri
 
 **Author’s comment.** Yes, this was a dictionary attack.
 
-**Predictions from the nine core signs, script mixing in B11 and chronology** · [Audit §2](scripts/audit/README.md#2-what-the-nine-core-stamps-predict-alone) · [§4](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations) · [Background](scripts/audit/README.md#background-chronology-and-graphic-comparisons)
+**[Predictions from the nine core signs](scripts/audit/README.md#2-what-the-nine-core-stamps-predict-alone), [script mixing in B11](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations) and [chronology](scripts/audit/README.md#background-chronology-and-graphic-comparisons)**
 
 > Locking only the nine core values (`01=SI, 02=JO, 07=E, 12=I, 13=DA, 15=JA, 18=PO, 27=U, 45=RE`) and assigning no further stamps fully spells out **three** other intact groups on the Disc:
 >
