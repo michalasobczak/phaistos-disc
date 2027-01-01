@@ -441,6 +441,12 @@ The block quotations below are excerpts from Tom di Mino’s [audit report](scri
 
 ## 11. FAQ
 
+### 11.1 Why do you read the Disc from the center toward the rim?
+
+1. **Spacing.** I think changes in spacing can support either direction of writing. If the text ran longer than planned, the scribe might have stamped the signs closer together. If it ran shorter, the scribe might have spread them out to fill the remaining space, making some sections longer. I find both explanations equally plausible.
+
+2. **The faces.** I take the way the faces are turned on the Disc as a cue to start at the center and follow the spiral outward.
+
 ---
 
 [License](LICENSE.md) · [Dictionary sources](data/README.md#sources-and-preparation)
