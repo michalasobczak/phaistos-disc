@@ -424,6 +424,8 @@ The block quotations below are excerpts from Tom di Mino’s [audit report](scri
 >
 > Extending the project's stroke checks (Rounds 59, 733, 1041, 1199, 1446, 1456), deduplicating identical sequences on the repeated rim-to-center stems `45-07` and `31-26` gives **4/4** unsuffixed sequences with an oblique stroke against **0/4** sequences followed by `12` or `35`. Reversing to center-to-rim moves those strokes onto word-initial signs (assigned values `E`, `RO`, `O`, `SI`, `PA`, `TI`, `PO`, `DO`, plus unassigned `?` on `B3` and `B6`) with no shared pattern.
 
+**Author’s comment.** I would give the conventional rim-to-center direction decisive weight if it had led to a widely accepted reading of the Disc. In my view, it has yet to do so. I therefore consider a center-to-rim reading a viable alternative that deserves serious testing.
+
 #### 10.3 Proposed further tests
 
 [Spelling frequencies](scripts/audit/README.md#6-four-follow-up-benchmarks)
