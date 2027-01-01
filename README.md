@@ -35,7 +35,7 @@ We found **80 pairs** of words that fit A1 and B8. Adding A6 left **11 triples**
 7. [The 45 stamps and their syllables](#7-the-45-stamps-and-their-syllables)
 8. [Index of research topics](#8-index-of-research-topics)
 9. [Alternatives to the four-group Poseidon reading](#9-alternatives-to-the-four-group-poseidon-reading)
-10. [**Review**](#10-review) · [Tom di Mino on the four-group reading](#tom-di-mino-on-the-four-group-reading)
+10. [**Review** · Tom di Mino on the four-group reading](#10-review)
 
 ## 1. What exactly did we count?
 
