@@ -374,7 +374,9 @@ The block quotations below are excerpts from Tom di Mino’s [audit report](scri
 
 > Because the Pylos pair was known before the four groups were chosen (Abstract; Round 1695), uniqueness inside those four cells still cannot establish that the nine sound values are right.
 
-**[What the Nine Core Stamps Predict Alone](scripts/audit/README.md#2-what-the-nine-core-stamps-predict-alone)**
+**Author’s comment.** Yes, this was a dictionary attack.
+
+**Predictions from the nine core signs, script mixing in B11 and chronology** · [Audit §2](scripts/audit/README.md#2-what-the-nine-core-stamps-predict-alone) · [§4](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations) · [Background](scripts/audit/README.md#background-chronology-and-graphic-comparisons)
 
 > Locking only the nine core values (`01=SI, 02=JO, 07=E, 12=I, 13=DA, 15=JA, 18=PO, 27=U, 45=RE`) and assigning no further stamps fully spells out **three** other intact groups on the Disc:
 >
@@ -386,15 +388,15 @@ The block quotations below are excerpts from Tom di Mino’s [audit report](scri
 >
 > None of the three is a complete spelling in `basic.tsv`.
 
-**[Dictionary coverage](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations)**
-
-> Across all 61 groups under the §5 key: 23 groups (20 distinct spellings) match `basic.tsv`, 1 (`B30`) matches only `additional.tsv`, **21** spell complete strings absent from both lists, **15** remain partly unassigned, and 1 (`A8`) is damaged. Round 1689 already shows unconstrained matching hits **31/60 center-to-rim** and **30/60 rim-to-center**, so whole-Disc match totals do not separate the Poseidon key—or reading direction—from arbitrary high-scoring keys.
-
-**Script mixing in B11 and chronology** · [Audit §4](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations) · [Background](scripts/audit/README.md#background-chronology-and-graphic-comparisons)
-
 > `basic.tsv` pools **3,293** Linear B-only forms with **341** Linear A-only forms and **18** shared forms (3,311 Linear B-inclusive). On `B11`, the core plus `40 = RA` leaves 5 admissible spellings (`RA-KU-RO-JO`, `RA-MI-NI-JO`, `RA-RI-DI-JO`, `RA-SU-TI-JO`, `RA-WO-TI-JO`—matching the README's `97 → 5 → 1` once core `01 = SI` rules out `RA-WA-SI-JO`). Narrowing those 5 to `RA-KU-RO-JO` depends on importing `26 = RO` from Linear A-only `PA-RO-SU`.
 
 > If the Disc did record an early form of Greek, the forms in `basic.tsv` still do not represent spoken Greek—they reflect Linear B's later scribal conventions (dropped final consonants, a single `r/l` series, glide conventions, and specialized doublets). Matching an MM III Cretan script one-to-one against those tablet spellings assumes strong continuity in scribal conventions that deserves a separate test.
+
+**Author’s comment.** A word may be considerably older than its earliest written record. Proto-Indo-European [*\*melit-*](https://research.manchester.ac.uk/files/86865466/FULL_TEXT.PDF#page=120) “honey” survives in Hittite *milit-* and Mycenaean [`ME-RI`](https://damos.hf.uio.no/639) and [`ME-RI-TO`](https://damos.hf.uio.no/5012), attested in the second millennium BCE. Similarly, [*\*bʰer-*](https://iecor.clld.org/cognatesets/5036) “to carry” survives in Mycenaean [`PE-RE`](https://damos.hf.uio.no/513), Greek φέρω, Latin *ferō*, Old English *beran* and modern English *bear*. The proposed `SI-DA` in A30 resembles [Boeotian σίδᾱ](https://digilib2.phil.muni.cz/sites/default/files/pdf/130053.pdf#page=3) (*sídā*), “pomegranate”, for which Witczak and Zadka (2014) propose a Pre-Greek, possibly [Anatolian origin](https://digilib.phil.muni.cz/sites/default/files/pdf/131952.pdf#page=8). Such a word could have circulated across the eastern Mediterranean long before its first surviving Greek attestation. Both inheritance and borrowing deserve consideration, although neither independently establishes continuity of spelling or confirms our proposed readings.
+
+**[Dictionary coverage](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations)**
+
+> Across all 61 groups under the §5 key: 23 groups (20 distinct spellings) match `basic.tsv`, 1 (`B30`) matches only `additional.tsv`, **21** spell complete strings absent from both lists, **15** remain partly unassigned, and 1 (`A8`) is damaged. Round 1689 already shows unconstrained matching hits **31/60 center-to-rim** and **30/60 rim-to-center**, so whole-Disc match totals do not separate the Poseidon key—or reading direction—from arbitrary high-scoring keys.
 
 **[Single-occurrence spellings](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations)**
 
