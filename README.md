@@ -447,6 +447,12 @@ The block quotations below are excerpts from Tom di Mino’s [audit report](scri
 
 2. **The faces.** I take the way the faces are turned on the Disc as a cue to start at the center and follow the spiral outward.
 
+### 11.2 Can the Disc’s age or the place where it was found rule out a particular reading?
+
+Archaeologists have estimated the Disc’s age from its context, but the clay itself has yet to be dated directly. The layer in which the Disc was found appears to have been disturbed, and the room may have been used for textile production ([Baldacci 2024, pp. 155, 158–159](https://doi.org/10.1093/oso/9780198908746.003.0009)). Even if it was a weaving workshop, I am unsure what that tells us about the inscription.
+
+I would not rule out any particular spelling or meaning on those grounds alone. A word may have been in use long before its first appearance in the surviving texts. Both its spelling and its meaning can change over time.
+
 ---
 
 [License](LICENSE.md) · [Dictionary sources](data/README.md#sources-and-preparation)
