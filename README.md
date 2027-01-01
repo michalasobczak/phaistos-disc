@@ -396,8 +396,6 @@ The block quotations below are excerpts from Tom di Mino’s [audit report](scri
 
 > If the Disc did record an early form of Greek, the forms in `basic.tsv` still do not represent spoken Greek—they reflect Linear B's later scribal conventions (dropped final consonants, a single `r/l` series, glide conventions, and specialized doublets). Matching an MM III Cretan script one-to-one against those tablet spellings assumes strong continuity in scribal conventions that deserves a separate test.
 
-**Author’s comment.** Restricting the search to Linear B gave us the same 97 candidates for B11 and the same five after fixing `40 = RA`. The choice among those five hinges on `26 = RO` from Linear A. A word can pass from one language to another without preserving its spelling, so that assignment needs independent support.
-
 **[Single-occurrence spellings](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations)**
 
 > Single-occurrence spellings make up **2,495 of 3,652** entries in `basic.tsv` (68.32%) and **14 of 20** distinct matched words in §5 (70.0%). Filtering to forms attested at least twice (`1,157` combined; `1,074` with `linear_b >= 2`) leaves **0** solutions for the Poseidon quartet under either filter and drops §5 from 23/60 to **8 intact groups (6 distinct spellings)**: `DO-SO-MO` (`A28, A31`), `E-RE-TA` (`A3, B20`), `E-RE-E` (`B24`), `I-E-RE-U` (`A6`), `O-KE-U` (`A7`), and `E-PO-ME-NE-WE` (`B27`).
