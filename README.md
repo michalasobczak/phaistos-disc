@@ -390,9 +390,13 @@ The block quotations below are excerpts from Tom di Mino’s [audit report](scri
 
 > Across all 61 groups under the §5 key: 23 groups (20 distinct spellings) match `basic.tsv`, 1 (`B30`) matches only `additional.tsv`, **21** spell complete strings absent from both lists, **15** remain partly unassigned, and 1 (`A8`) is damaged. Round 1689 already shows unconstrained matching hits **31/60 center-to-rim** and **30/60 rim-to-center**, so whole-Disc match totals do not separate the Poseidon key—or reading direction—from arbitrary high-scoring keys.
 
-**[Script mixing in B11](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations)**
+**Script mixing in B11 and chronology** · [Audit §4](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations) · [Background](scripts/audit/README.md#background-chronology-and-graphic-comparisons)
 
 > `basic.tsv` pools **3,293** Linear B-only forms with **341** Linear A-only forms and **18** shared forms (3,311 Linear B-inclusive). On `B11`, the core plus `40 = RA` leaves 5 admissible spellings (`RA-KU-RO-JO`, `RA-MI-NI-JO`, `RA-RI-DI-JO`, `RA-SU-TI-JO`, `RA-WO-TI-JO`—matching the README's `97 → 5 → 1` once core `01 = SI` rules out `RA-WA-SI-JO`). Narrowing those 5 to `RA-KU-RO-JO` depends on importing `26 = RO` from Linear A-only `PA-RO-SU`.
+
+> If the Disc did record an early form of Greek, the forms in `basic.tsv` still do not represent spoken Greek—they reflect Linear B's later scribal conventions (dropped final consonants, a single `r/l` series, glide conventions, and specialized doublets). Matching an MM III Cretan script one-to-one against those tablet spellings assumes strong continuity in scribal conventions that deserves a separate test.
+
+**Author’s comment.** Restricting the search to Linear B gave us the same 97 candidates for B11 and the same five after fixing `40 = RA`. The choice among those five hinges on `26 = RO` from Linear A. A word can pass from one language to another without preserving its spelling, so that assignment needs independent support.
 
 **[Single-occurrence spellings](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations)**
 
@@ -409,10 +413,6 @@ The block quotations below are excerpts from Tom di Mino’s [audit report](scri
 **[Syntax](scripts/audit/README.md#syntax-poseidons-stem-and-lexical-comparanda)**
 
 > The §5 readings have not yet yielded a connected Mycenaean syntactic analysis, and the article explicitly labels §6 a modern prayer rather than a grammatical translation.
-
-**[Chronology](scripts/audit/README.md#background-chronology-and-graphic-comparisons)**
-
-> If the Disc did record an early form of Greek, the forms in `basic.tsv` still do not represent spoken Greek—they reflect Linear B's later scribal conventions (dropped final consonants, a single `r/l` series, glide conventions, and specialized doublets). Matching an MM III Cretan script one-to-one against those tablet spellings assumes strong continuity in scribal conventions that deserves a separate test.
 
 **[Graphic comparisons](scripts/audit/README.md#background-chronology-and-graphic-comparisons)**
 
