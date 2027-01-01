@@ -360,54 +360,31 @@ Each entry gives the group, the proposed syllables, a possible meaning and a sou
 
 31 December 2026 · [@tdimino](https://github.com/tdimino) · [Pull request #1](https://github.com/michalasobczak/phaistos-disc/pull/1) · [Full report](scripts/audit/README.md) · [Code and tests](scripts/audit/INDEX.md)
 
-Sections 10.1–10.3 summarize Tom di Mino’s audit of [the version he tested](https://github.com/michalasobczak/phaistos-disc/tree/fd533278e6034ba8622f3d487b7ef68057e1585e).
+The block quotations below are excerpts from Tom di Mino’s [audit report](scripts/audit/README.md) ([CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt)).
 
 #### 10.1 Independent reproduction
 
-Tom di Mino independently reproduced the single dictionary solution for A1, B8, A6 and B24 when reading from the center. His [report](scripts/audit/README.md#1-all-connected-four-group-quartets) draws attention to how we chose the groups after seeing two spellings on the Pylos tablet [PY Tn 316](https://damos.hf.uio.no/4985).
+[The 36 connected nine-stamp quartets containing `A1` and `B8`](scripts/audit/README.md#the-36-connected-nine-stamp-quartets-containing-a1-and-b8)
 
-> Because the Pylos pair was known before the four groups were chosen (Abstract; Round 1695), uniqueness inside those four cells still cannot establish that the nine sound values are right.
+> Among these 36 subsets, `{A1, B8, A6, B24}` is the only one that stays unique once `additional.tsv` is added. Across all 5,264 quartets, only 4 of the 44 center-to-rim and 4 of the 43 rim-to-center unique solutions survive dictionary expansion.
 
-Di Mino counted each intact sign sequence once. He found 5,264 sets of four sequences connected through shared signs and using at most nine distinct signs. With the basic dictionary, 44 sets had a single solution from the center and 43 from the rim. Four in each direction kept a single solution when he expanded the dictionary.
-
-He then compared the 36 sets containing A1 and B8 and exactly nine distinct signs. Three had a single solution from the center in the basic dictionary. Only the set with A6 and B24 retained that result in all three dictionaries.
-
-| Groups paired with A1 and B8 | Basic | Forms attested in Linear B | Expanded |
-| --- | ---: | ---: | ---: |
-| A6 and B24 | 1 | 1 | 1 |
-| A16 and A26 | 1 | 1 | 2 |
-| A30 and B25 | 1 | 1 | 13 |
+**Our comment.** We reran the comparison from the center. A1, B8, A6 and B24 gave one solution in each of the three dictionaries.
 
 #### 10.2 Limitations and objections
 
-**What do the nine values predict elsewhere?** The nine values alone give complete spellings for three more intact groups. None of the three spellings appears in the basic dictionary.
+[The choice of the four groups](scripts/audit/README.md#1-all-connected-four-group-quartets)
 
-| Group | Predicted spelling | Evidence in the expanded dictionary |
-| --- | --- | --- |
-| A26 | SI-DA-I-JO | Absent |
-| A30 | SI-DA | Absent |
-| B30 | E-RE | Only at [broken tablet edges](data/README.md), as `e-re[` |
+> Because the Pylos pair was known before the four groups were chosen (Abstract; Round 1695), uniqueness inside those four cells still cannot establish that the nine sound values are right.
 
-[Other quartets](scripts/audit/README.md#2-what-the-nine-core-stamps-predict-alone) sometimes predicted a dictionary entry. In each direction, 34 quartets with a single solution determined at least one additional group. Of those, 5 from the center and 10 from the rim predicted at least one spelling in the basic dictionary.
-
-**How much depends on rare spellings?** When di Mino required at least two attestations per spelling, the Poseidon quartet had no solution. This held whether he counted Linear B alone or both scripts together. Matches for the [37-sign key](#5-a-proposed-reading-of-all-61-groups) fell from 23 to 8 of 60 intact groups. The [filter](scripts/audit/README.md#4-dictionary-coverage-script-mixing-and-ablations) removes 2,495 of the 3,652 spellings in the combined dictionary, including both Pylos spellings.
-
-**How much does the extended key explain?** Di Mino points out that other keys can match more groups in either direction. He also shows how combining the scripts affects B11. With the nine values and `40 = RA`, five spellings fit. Choosing `RA-KU-RO-JO` depends on taking `26 = RO` from `PA-RO-SU`, attested only in Linear A in this dictionary.
-
-**Does the spelling fit Linear B?** The 37-sign key produces six pairs of syllables (`U-U`, `U-I`, `A2-U`, `O-E`, `PU-U`, `PO-E`) and the ending `-SU-I-JO` that occur in none of the 3,311 Linear B spellings in the basic dictionary. The ending `-I-JO` appears in 9 of 52 distinct intact sequences on the Disc, compared with 20 of 3,311 Linear B spellings. Di Mino also notes that the proposed readings have yet to yield a [connected grammatical analysis in Mycenaean Greek](scripts/audit/README.md#syntax-poseidons-stem-and-lexical-comparanda).
-
-**Which writing conventions apply?** Di Mino questions whether later Linear B spelling conventions apply to an earlier Cretan inscription, even if its language was Greek. For example, he notes that the Linear B sign `A2`, assigned to stamp `25`, has no known Linear A counterpart. He also cites [comparisons of seven signs](scripts/audit/README.md#background-chronology-and-graphic-comparisons) with other Cretan scripts. All seven would give different values from those in [Section 7](#7-the-45-stamps-and-their-syllables) under conventional transliteration. Several comparisons are disputed, and visual resemblance alone leaves the sound values uncertain.
-
-**Which way should we read?** From the rim, sign `02` comes first in all 19 groups where it occurs. For the stems `45-07` and `31-26`, all four distinct sequences ending in the stem carry an [oblique stroke](scripts/audit/README.md#5-reading-direction-and-oblique-strokes). None of the four with an additional `12` or `35` does. Di Mino finds no comparable pattern in the initial signs marked by those strokes when reading from the center.
+**Our comment.** We knew `PO-SI-DA-I-JO` and `PO-SI-DA-E-JA` from [PY Tn 316](https://damos.hf.uio.no/4985) before selecting the groups. We consider the nine sound values provisional.
 
 #### 10.3 Proposed further tests
 
-Di Mino proposes the following [tests for future work](scripts/audit/README.md#6-four-follow-up-benchmarks).
+[Spelling frequencies](scripts/audit/README.md#6-four-follow-up-benchmarks)
 
-1. Compare every quartet with a single solution under the same rules for prediction, dictionary expansion and extension to the rest of the Disc. Exclude duplicate copies of the four starting sequences and report counts both with and without repetitions among the remaining groups.
-2. Check how often competing keys and actual Linear B passages produce the unusual syllable pairs and the ending `-I-JO`.
-3. Shuffle syllables in the dictionaries as a control. Separately, test known Mycenaean and Cypriot syllabic passages after withholding 25–50% of their words from the dictionary.
-4. Test Linear A and Linear B separately. Try published Cretan sign comparisons as constraints and allow alternative signs for one sound, signs that mark a category and endings marked by strokes.
+> **Compare spelling frequencies against rival keys and known Greek texts.** Measure how often rival keys and real Linear B passages produce unattested bigrams or comparable `-I-JO` frequencies.
+
+**Our comment.** We would start by counting `-I-JO` in Linear B passages of roughly the same length as the Disc, treating repeated words the same way in both samples.
 
 [Contents](#contents)
 
