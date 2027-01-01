@@ -158,16 +158,6 @@ The remaining **12 spellings** cover **13 groups**. The first ten match the [bas
 | A30 | `SI-DA` | SI-DA | No exact match | O | None |
 | A26 | `SI-DA-I-JO` | SI-DA-I-JO | No exact match | King | None |
 
-A7 and B19 share `08 = O`. A18 and B15 share `33 = MI`. Counting each value once, these rows add 14 to the 23 already assigned, giving the [37 stamp values used in the prayer](#7-the-45-stamps-and-their-syllables).
-
-The readings of A30 and A26 follow directly from A1. We found no exact match for either spelling in our [tablet data](data/README.md). Possible parallels come from a later Greek word and a Mycenaean personal name.
-
-**A30 · SI-DA.** The two stamps `01–13` give the second and third syllables of both A1 and B8. We compare this reading with the later [Boeotian word *sídā*](https://digilib2.phil.muni.cz/sites/default/files/pdf/130053.pdf#page=3), “pomegranate.”
-
-**A26 · SI-DA-I-JO.** A26 repeats the last four stamps of A1, `01–13–12–02`. The Knossos tablet KN Dl 947.B has the shorter spelling **SI-DA-JO**, without a separate I between DA and JO. [Witczak and Zadka (2014, p. 114)](https://digilib2.phil.muni.cz/sites/default/files/pdf/130053.pdf#page=3) read the name on the tablet as *Sidaios*.
-
-**B15 · SI-MI-TA.** A1 gives us SI. If we accept E-RE-TA for A3 and B20, B15 reads `SI-?-TA`. We propose `33 = MI` for the middle stamp. On the Linear A tablet [HT 96a](https://lineara.eu/documents/HT-96a/), **SI-MI-TA** precedes the grain sign and the number 5. Our Linear B list has no exact match. The meaning “flour” is a conjecture.
-
 ## 5. A proposed reading of all 61 groups
 
 > The key covers **37 of the 45 stamps**. We matched **23 groups to 20 distinct words** in the basic dictionary.
