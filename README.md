@@ -36,6 +36,7 @@ We found **80 pairs** of words that fit A1 and B8. Adding A6 left **11 triples**
 8. [Index of research topics](#8-index-of-research-topics)
 9. [Alternatives to the four-group Poseidon reading](#9-alternatives-to-the-four-group-poseidon-reading)
 10. [**Review** · Tom di Mino on the four-group reading](#10-review)
+11. [FAQ](#11-faq)
 
 ## 1. What exactly did we count?
 
@@ -435,6 +436,10 @@ The block quotations below are excerpts from Tom di Mino’s [audit report](scri
 > **Compare spelling frequencies against rival keys and known Greek texts.** Measure how often rival keys and real Linear B passages produce unattested bigrams or comparable `-I-JO` frequencies.
 
 [Contents](#contents)
+
+---
+
+## 11. FAQ
 
 ---
 
