@@ -35,6 +35,7 @@ We found **80 pairs** of words that fit A1 and B8. Adding A6 left **11 triples**
 7. [The 45 stamps and their syllables](#7-the-45-stamps-and-their-syllables)
 8. [Index of research topics](#8-index-of-research-topics)
 9. [Alternatives to the four-group Poseidon reading](#9-alternatives-to-the-four-group-poseidon-reading)
+10. [**Review**](#10-review) · [Tom di Mino on the four-group reading](#tom-di-mino-on-the-four-group-reading)
 
 ## 1. What exactly did we count?
 
@@ -439,6 +440,37 @@ Each entry gives the group, the proposed syllables, a possible meaning and a sou
 **Sources and interpretation.** We calculated the counts from the project’s [two dictionaries](data/README.md) and its transcription of the Disc, with stamp numbers as in Jean-Pierre Olivier, [*Le disque de Phaistos*](https://doi.org/10.3406/bch.1975.2067) (1975), pp. 13–14, 26 and 29. The links in the tables identify occurrences in [DĀMOS](https://damos.hf.uio.no/) and [Linear A Explorer](https://lineara.xyz/). For the glosses we consulted the contexts of those occurrences, Francisco Aura Jorro’s [*Diccionario micénico*](https://www.cervantesvirtual.com/bib/portal/diccionariomicenico/contenido/directo.html) (1985–1993), Michael Ventris and John Chadwick’s *Documents in Mycenaean Greek* (2nd ed., 1973, ISBN 0-521-08558-6) and John G. Younger’s [*Linear A Lexicon*](https://web.archive.org/web/20231203062200id_/https://www.people.ku.edu/~jyounger/LinearA/lexicon.html).
 
 [Back to Section 9](#9-alternatives-to-the-four-group-poseidon-reading) · [Contents](#contents)
+
+---
+
+## 10. Review
+
+### Tom di Mino on the four-group reading
+
+31 December 2026 · [@tdimino](https://github.com/tdimino) · [Pull request #1](https://github.com/michalasobczak/phaistos-disc/pull/1) · [Full report](scripts/audit/README.md) · [Code and tests](scripts/audit/INDEX.md)
+
+**How unusual is the Poseidon reading?** Tom di Mino independently reproduced the single solution for A1, B8, A6 and B24. He then kept A1 and B8 and tried every pair of other groups that connected all four through shared stamps and brought the total to exactly nine distinct signs. Reading from the center, 3 of the 36 quartets had a single solution in the basic dictionary. **Only the quartet with A6 and B24 kept its single solution when he expanded the dictionary.** The other two quartets then had 2 and 13 solutions.
+
+**Why does the review find 87 single solutions while [Section 9](#9-alternatives-to-the-four-group-poseidon-reading) lists 99?** Both searches count each direction separately. They differ in which quartets they admit.
+
+| Selection rule | Quartets tested | Single solution from the center | Single solution from the rim |
+| --- | ---: | ---: | ---: |
+| Section 9 · Each group shares at least two signs with the others and one pair shares at least three | 2,293 | 58 | 41 |
+| Di Mino · The four groups together use at most nine distinct signs | 5,264 | 44 | 43 |
+
+Both searches require all four groups to be connected through shared signs. We compared the two selections and found **265 quartets in common**, including A1, B8, A6 and B24. In di Mino’s search, four quartets in each direction kept a single solution after dictionary expansion.
+
+**What do the nine values predict elsewhere?** Without assigning another sign, di Mino could read three more intact groups in full. None of the three spellings appears in the basic dictionary.
+
+| Group | Predicted spelling | Evidence in the expanded dictionary |
+| --- | --- | --- |
+| A26 | SI-DA-I-JO | Absent |
+| A30 | SI-DA | Absent |
+| B30 | E-RE | Only at [broken tablet edges](data/README.md), as `e-re[` |
+
+The review also examines the [proposed readings of all 61 groups](#5-a-proposed-reading-of-all-61-groups). For example, 9 of the 52 distinct intact sign sequences end in `-I-JO` under the proposed key, compared with 20 of the 3,311 distinct Linear B spellings in the basic dictionary. Di Mino proposes comparing this pattern with other keys and with continuous Linear B texts.
+
+[Contents](#contents)
 
 ---
 
